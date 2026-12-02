@@ -803,15 +803,17 @@
            voorrangBovenaan() zet resultaten met VOORRANG_WOORD in de titel
            vooraan; de rest blijft in de volgorde van Pagefind. Er komen geen
            resultaten bij: alleen wat al matcht met zoekterm + filters.
-           Om niet van elk resultaat de titel te hoeven laden, zoeken we eerst
-           (met dezelfde filters) op VOORRANG_WOORD; alleen van die paar
-           kandidaten wordt de titel bekeken.
+           Welke resultaten het woord in de titel hebben, weten we zonder
+           documenten te laden: tegelijk met de gewone zoekopdracht zoeken we
+           (met dezelfde filters) op VOORRANG_WOORD, en Pagefind (vanaf 1.5)
+           meldt per resultaat of dat woord in de titel stond
+           (matchedMetaFields). LET OP: niet r.data() aanroepen voor deze
+           check — dat laadt per document de volledige tekst (kan honderden
+           KB per stuk zijn) en maakt het zoeken traag.
 
            Gaat er iets mis, of kent de browser geen import maps, dan krijg
            je gewoon de normale Pagefind-volgorde. Moet vóór loadPagefind()
            draaien (zie Start onderaan). */
-        const titelCache = new Map();   // resultaat-id → titel
-
         function installeerVoorrang() {
             if (!VOORRANG_WOORD || !HTMLScriptElement.supports?.("importmap")) return;
             const imports = {};
@@ -822,8 +824,7 @@
                 const code =
                     `import * as pf from ${echt};\n` +
                     `export * from ${echt};\n` +
-                    `export const search = async (term, opts) =>\n` +
-                    `    window.voorrangBovenaan(pf, await pf.search(term, opts), opts);\n`;
+                    `export const search = (term, opts) => window.voorrangBovenaan(pf, term, opts);\n`;
                 const tussenstuk = URL.createObjectURL(new Blob([code], { type: "text/javascript" }));
                 imports[new URL(`${pad}pagefind.js`, location.href).href] = tussenstuk;
             });
@@ -833,25 +834,23 @@
             document.head.appendChild(map);
         }
 
-        window.voorrangBovenaan = async (pf, res, opts) => {
+        window.voorrangBovenaan = async (pf, term, opts) => {
+            // Beide zoekopdrachten tegelijk, zodat er geen wachttijd bijkomt.
+            const hoofd = pf.search(term, opts);
+            const titel = pf.search(VOORRANG_WOORD.toLowerCase(), { filters: opts?.filters || {} })
+                .catch(() => null);
+            const res = await hoofd;
             try {
-                if (!res?.results?.length) return res;
-                const extra = await pf.search(VOORRANG_WOORD.toLowerCase(), { filters: opts?.filters || {} });
-                const kandidaten = new Set((extra?.results || []).map(r => r.id));
-                const woord = VOORRANG_WOORD.toLowerCase();
+                const extra = await titel;
+                if (!res?.results?.length || !extra?.results?.length) return res;
 
-                const voorrang = [];
-                for (const r of res.results) {
-                    if (!kandidaten.has(r.id)) continue;
-                    if (!titelCache.has(r.id)) {
-                        const data = await r.data();
-                        titelCache.set(r.id, String(data?.meta?.title || ""));
-                    }
-                    if (titelCache.get(r.id).toLowerCase().includes(woord)) voorrang.push(r);
-                }
-                if (!voorrang.length) return res;
+                const inTitel = new Set(extra.results
+                    .filter(r => r.matchedMetaFields?.includes("title"))
+                    .map(r => r.id));
+                if (!inTitel.size) return res;
 
-                const rest = res.results.filter(r => !voorrang.includes(r));
+                const voorrang = res.results.filter(r => inTitel.has(r.id));
+                const rest = res.results.filter(r => !inTitel.has(r.id));
                 return { ...res, results: [...voorrang, ...rest] };
             } catch (e) {
                 console.warn("Voorrang in resultaten overgeslagen:", e);
