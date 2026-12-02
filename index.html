@@ -7,9 +7,9 @@
     =========================================================================
 
     WAT DOET DIT BESTAND?
-      Startpagina met per-onderwerp een Pagefind-zoekindex plus een AI-zoekknop
-      (ingebedde externe assistent). De onderwerpen en hun zoekindexen worden
-      volledig data-driven opgebouwd uit de SUBJECTS-array onderin het <script>.
+      Startpagina met per-onderwerp een Pagefind-zoekindex. De onderwerpen en
+      hun zoekindexen worden volledig data-driven opgebouwd uit de
+      SUBJECTS-array onderin het <script>.
 
     -------------------------------------------------------------------------
     EXTERNE LIBRARIES / DEPENDENCIES (updaten = de URL/verwijzing hieronder)
@@ -21,9 +21,6 @@
                                       (zie assetBundlePath() / resolveBundles()).
                                       Updaten: Pagefind-versie wordt bepaald door
                                       de deploy-workflow (npx pagefind@...).
-      AI-zoekassistent (iframe)     → externe dienst customgpt-agents.com.
-                                      Updaten: pas de iframe-src verderop in de
-                                      markup aan (zoek op "customgpt-agents").
 
     -------------------------------------------------------------------------
     CONFIGURATIE — waar pas je wat aan?
@@ -40,10 +37,11 @@
                                 worden, bv. jaren), buildFilter (facetnaam voor die
                                 builds), en filters[] (welke Pagefind-filters).
       Vertalingen/labels      → het TRANSLATIONS-object (onderin <script>).
-      AI-iframe-adres         → de iframe-src in de markup (customgpt-agents.com).
       Zoekgedrag              → er wordt ALTIJD exact gezocht (processTerm in
                                 ensureInit()). De term voor de knop "Alle
                                 Woo-dossiers" staat in ALLE_WOO_TERM.
+      Inventarislijst bovenaan→ VOORRANG_WOORD. Zie "Voorrang in de
+                                resultaten" in het <script>.
     =========================================================================
     -->
     <meta charset="UTF-8">
@@ -442,14 +440,6 @@
             text-transform: uppercase !important;
         }
 
-        /* AI iframe */
-        #ai-search-container iframe {
-            width: 100%;
-            height: 600px;
-            border: 0;
-            border-radius: 8px;
-        }
-
         /* Responsiviteit */
         @media (max-width: 400px) {
             .band { padding: 2rem 15px; }
@@ -556,7 +546,7 @@
         <div class="band band--paars">
             <div class="band__inner">
 
-                <!-- Onderwerpkeuze + AI-knop (worden door JS gevuld uit SUBJECTS) -->
+                <!-- Onderwerpkeuze (wordt door JS gevuld uit SUBJECTS) -->
                 <section class="selector-container" aria-labelledby="keuze-label">
                     <p id="keuze-label">Kies een onderwerp:</p>
                     <div class="subject-pills" role="group" aria-labelledby="keuze-label" id="subject-pills">
@@ -567,7 +557,7 @@
             </div>
         </div>
 
-        <!-- ═══ Band: zoeken + AI ══════════════════════════════════
+        <!-- ═══ Band: zoeken ═══════════════════════════════════════
              Houd deze wit: de Pagefind-resultaten zijn op wit ontworpen. -->
         <div class="band band--wit">
             <div class="band__inner">
@@ -587,19 +577,6 @@
                     <div id="subject-containers">
                         <!-- <div id="search-<id>" class="subject-search"></div> -->
                     </div>
-                </section>
-
-                <!-- Sectie: AI Zoeken -->
-                <section
-                    id="ai-search-container"
-                    class="hidden"
-                    tabindex="-1"
-                    aria-label="AI-zoekassistent"
-                    aria-hidden="true">
-
-                    <h3>Stel mij een vraag over Woo-dossiers.</h3><p>De chatbot verwijst naar de individuele documenten waarop het antwoord is gebaseerd.</p>
-                    <p class="sr-only">Het volgende gebied bevat een ingebedde AI-zoekassistent van een externe dienst.</p><br>
-                    <div id="customgpt_chat"></div> <script src="https://cdn.customgpt.ai/js/embed.js" defer div_id="customgpt_chat" p_id="100055" p_key="9848f8032a99b477085a2fa9e0694ba0"></script>
                 </section>
 
             </div>
@@ -681,6 +658,10 @@
         // Zoekterm die de knop "Alle Woo-dossiers" invult.
         const ALLE_WOO_TERM = "woo";
 
+        // Resultaten met dit woord in de titel komen bovenaan (hoofdletters
+        // maken niet uit). Leeg ("") = uit, dan blijft alles zoals Pagefind het geeft.
+        const VOORRANG_WOORD = "Inventarislijst";
+
         // Gedeelde vertalingen voor elke Pagefind-instance.
         const TRANSLATIONS = {
             placeholder:   "Doorzoek dossiers op tekst",
@@ -756,16 +737,6 @@
                 rec.id = `recent-${s.id}`;
                 containers.appendChild(rec);
             });
-
-            // AI-knop achteraan, in dezelfde groep.
-            const aiBtn = document.createElement("button");
-            aiBtn.type = "button";
-            aiBtn.className = "subject-pill";
-            aiBtn.id = "pill-ai";
-            aiBtn.setAttribute("aria-pressed", "false");
-            aiBtn.innerHTML = `<i class="bi bi-robot" aria-hidden="true"></i> Zoeken met AI`;
-            aiBtn.addEventListener("click", selectAI);
-            pills.appendChild(aiBtn);
         }
 
         /* ── Pills: actieve status ─────────────────────────────────── */
@@ -821,6 +792,73 @@
             started.add(subject.id);
         }
 
+        /* ── Voorrang in de resultaten (Inventarislijst bovenaan) ─────
+           Pagefind UI heeft geen instelling om resultaten te herschikken.
+           Daarom zetten we een klein tussenstuk tussen de UI en Pagefind:
+           een import map laat de UI ons tussenstuk laden in plaats van
+           <bundel>/pagefind.js. Dat tussenstuk geeft alles ongewijzigd door,
+           behalve search(): daar gaan de resultaten eerst door
+           voorrangBovenaan().
+
+           voorrangBovenaan() zet resultaten met VOORRANG_WOORD in de titel
+           vooraan; de rest blijft in de volgorde van Pagefind. Er komen geen
+           resultaten bij: alleen wat al matcht met zoekterm + filters.
+           Om niet van elk resultaat de titel te hoeven laden, zoeken we eerst
+           (met dezelfde filters) op VOORRANG_WOORD; alleen van die paar
+           kandidaten wordt de titel bekeken.
+
+           Gaat er iets mis, of kent de browser geen import maps, dan krijg
+           je gewoon de normale Pagefind-volgorde. Moet vóór loadPagefind()
+           draaien (zie Start onderaan). */
+        const titelCache = new Map();   // resultaat-id → titel
+
+        function installeerVoorrang() {
+            if (!VOORRANG_WOORD || !HTMLScriptElement.supports?.("importmap")) return;
+            const imports = {};
+            SUBJECTS.forEach(s => {
+                const pad = resolveBundles(s).find(b => b.primary).bundlePath;
+                // ?bron=origineel → andere URL, zodat de import map hem niet ook omleidt.
+                const echt = JSON.stringify(new URL(`${pad}pagefind.js?bron=origineel`, location.href).href);
+                const code =
+                    `import * as pf from ${echt};\n` +
+                    `export * from ${echt};\n` +
+                    `export const search = async (term, opts) =>\n` +
+                    `    window.voorrangBovenaan(pf, await pf.search(term, opts), opts);\n`;
+                const tussenstuk = URL.createObjectURL(new Blob([code], { type: "text/javascript" }));
+                imports[new URL(`${pad}pagefind.js`, location.href).href] = tussenstuk;
+            });
+            const map = document.createElement("script");
+            map.type = "importmap";
+            map.textContent = JSON.stringify({ imports });
+            document.head.appendChild(map);
+        }
+
+        window.voorrangBovenaan = async (pf, res, opts) => {
+            try {
+                if (!res?.results?.length) return res;
+                const extra = await pf.search(VOORRANG_WOORD.toLowerCase(), { filters: opts?.filters || {} });
+                const kandidaten = new Set((extra?.results || []).map(r => r.id));
+                const woord = VOORRANG_WOORD.toLowerCase();
+
+                const voorrang = [];
+                for (const r of res.results) {
+                    if (!kandidaten.has(r.id)) continue;
+                    if (!titelCache.has(r.id)) {
+                        const data = await r.data();
+                        titelCache.set(r.id, String(data?.meta?.title || ""));
+                    }
+                    if (titelCache.get(r.id).toLowerCase().includes(woord)) voorrang.push(r);
+                }
+                if (!voorrang.length) return res;
+
+                const rest = res.results.filter(r => !voorrang.includes(r));
+                return { ...res, results: [...voorrang, ...rest] };
+            } catch (e) {
+                console.warn("Voorrang in resultaten overgeslagen:", e);
+                return res;
+            }
+        };
+
 
         /* ── Meest recente documenten ─────────────────────────────
            Leest public/<onderwerp>/recent.json, dat Hugo bij elke deploy
@@ -874,13 +912,6 @@
             setActivePill(`pill-${id}`);
             currentSubjectId = id;
 
-            // Zoeksectie tonen, AI verbergen.
-            const searchSection = document.getElementById("search-section");
-            searchSection.classList.remove("hidden");
-            searchSection.removeAttribute("aria-hidden");
-            hideAI();
-
-
             // Alleen de containers van dit onderwerp tonen.
             document.querySelectorAll(".subject-search").forEach(c => {
                 c.classList.toggle("hidden", c.id !== `search-${id}`);
@@ -901,28 +932,6 @@
                     input.focus();
                 });
             }
-        }
-
-        /* ── AI openen ─────────────────────────────────────────────── */
-        function selectAI() {
-            setActivePill("pill-ai");
-            currentSubjectId = null;
-
-            const searchSection = document.getElementById("search-section");
-            searchSection.classList.add("hidden");
-            searchSection.setAttribute("aria-hidden", "true");
-            document.getElementById("search-mode-buttons").classList.add("hidden");
-
-            const ai = document.getElementById("ai-search-container");
-            ai.classList.remove("hidden");
-            ai.removeAttribute("aria-hidden");
-            ai.focus();
-        }
-
-        function hideAI() {
-            const ai = document.getElementById("ai-search-container");
-            ai.classList.add("hidden");
-            ai.setAttribute("aria-hidden", "true");
         }
 
         /* ── Zoekknoppen ───────────────────────────────────────────
@@ -1029,6 +1038,7 @@
         }
 
         /* ── Start ─────────────────────────────────────────────────── */
+        installeerVoorrang();   // vóór loadPagefind()
         buildUI();
         setupSearchModeButtons();
         currentSubjectId = SUBJECTS[0].id;   // default-onderwerp
