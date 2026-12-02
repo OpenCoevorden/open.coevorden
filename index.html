@@ -44,6 +44,8 @@
       Zoekgedrag              → er wordt ALTIJD exact gezocht (processTerm in
                                 ensureInit()). De term voor de knop "Alle
                                 Woo-dossiers" staat in ALLE_WOO_TERM.
+      Inventarislijst bovenaan→ VOORRANG_WOORD. Zie "Voorrang in de
+                                resultaten" in het <script>.
     =========================================================================
     -->
     <meta charset="UTF-8">
@@ -681,6 +683,10 @@
         // Zoekterm die de knop "Alle Woo-dossiers" invult.
         const ALLE_WOO_TERM = "woo";
 
+        // Resultaten met dit woord in de titel komen bovenaan (hoofdletters
+        // maken niet uit). Leeg ("") = uit, dan blijft alles zoals Pagefind het geeft.
+        const VOORRANG_WOORD = "Inventarislijst";
+
         // Gedeelde vertalingen voor elke Pagefind-instance.
         const TRANSLATIONS = {
             placeholder:   "Doorzoek dossiers op tekst",
@@ -820,6 +826,73 @@
             new PagefindUI(cfg);
             started.add(subject.id);
         }
+
+        /* ── Voorrang in de resultaten (Inventarislijst bovenaan) ─────
+           Pagefind UI heeft geen instelling om resultaten te herschikken.
+           Daarom zetten we een klein tussenstuk tussen de UI en Pagefind:
+           een import map laat de UI ons tussenstuk laden in plaats van
+           <bundel>/pagefind.js. Dat tussenstuk geeft alles ongewijzigd door,
+           behalve search(): daar gaan de resultaten eerst door
+           voorrangBovenaan().
+
+           voorrangBovenaan() zet resultaten met VOORRANG_WOORD in de titel
+           vooraan; de rest blijft in de volgorde van Pagefind. Er komen geen
+           resultaten bij: alleen wat al matcht met zoekterm + filters.
+           Om niet van elk resultaat de titel te hoeven laden, zoeken we eerst
+           (met dezelfde filters) op VOORRANG_WOORD; alleen van die paar
+           kandidaten wordt de titel bekeken.
+
+           Gaat er iets mis, of kent de browser geen import maps, dan krijg
+           je gewoon de normale Pagefind-volgorde. Moet vóór loadPagefind()
+           draaien (zie Start onderaan). */
+        const titelCache = new Map();   // resultaat-id → titel
+
+        function installeerVoorrang() {
+            if (!VOORRANG_WOORD || !HTMLScriptElement.supports?.("importmap")) return;
+            const imports = {};
+            SUBJECTS.forEach(s => {
+                const pad = resolveBundles(s).find(b => b.primary).bundlePath;
+                // ?bron=origineel → andere URL, zodat de import map hem niet ook omleidt.
+                const echt = JSON.stringify(new URL(`${pad}pagefind.js?bron=origineel`, location.href).href);
+                const code =
+                    `import * as pf from ${echt};\n` +
+                    `export * from ${echt};\n` +
+                    `export const search = async (term, opts) =>\n` +
+                    `    window.voorrangBovenaan(pf, await pf.search(term, opts), opts);\n`;
+                const tussenstuk = URL.createObjectURL(new Blob([code], { type: "text/javascript" }));
+                imports[new URL(`${pad}pagefind.js`, location.href).href] = tussenstuk;
+            });
+            const map = document.createElement("script");
+            map.type = "importmap";
+            map.textContent = JSON.stringify({ imports });
+            document.head.appendChild(map);
+        }
+
+        window.voorrangBovenaan = async (pf, res, opts) => {
+            try {
+                if (!res?.results?.length) return res;
+                const extra = await pf.search(VOORRANG_WOORD.toLowerCase(), { filters: opts?.filters || {} });
+                const kandidaten = new Set((extra?.results || []).map(r => r.id));
+                const woord = VOORRANG_WOORD.toLowerCase();
+
+                const voorrang = [];
+                for (const r of res.results) {
+                    if (!kandidaten.has(r.id)) continue;
+                    if (!titelCache.has(r.id)) {
+                        const data = await r.data();
+                        titelCache.set(r.id, String(data?.meta?.title || ""));
+                    }
+                    if (titelCache.get(r.id).toLowerCase().includes(woord)) voorrang.push(r);
+                }
+                if (!voorrang.length) return res;
+
+                const rest = res.results.filter(r => !voorrang.includes(r));
+                return { ...res, results: [...voorrang, ...rest] };
+            } catch (e) {
+                console.warn("Voorrang in resultaten overgeslagen:", e);
+                return res;
+            }
+        };
 
 
         /* ── Meest recente documenten ─────────────────────────────
@@ -1029,6 +1102,7 @@
         }
 
         /* ── Start ─────────────────────────────────────────────────── */
+        installeerVoorrang();   // vóór loadPagefind()
         buildUI();
         setupSearchModeButtons();
         currentSubjectId = SUBJECTS[0].id;   // default-onderwerp
