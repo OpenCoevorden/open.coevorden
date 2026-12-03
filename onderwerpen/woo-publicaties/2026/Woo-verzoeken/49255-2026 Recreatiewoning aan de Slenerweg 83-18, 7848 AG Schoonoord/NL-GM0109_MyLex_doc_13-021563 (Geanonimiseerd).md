@@ -1,9 +1,31 @@
 ---
-title: "NL-GM0109_MyLex_doc_13-021563 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_13-021563 (Geanonimiseerd).pdf"
-s3_etag: "c65b1b1149d9b4ee724c468f9aeb38af"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_13-021563 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_13-021563 (Geanonimiseerd).pdf
+s3_etag: c65b1b1149d9b4ee724c468f9aeb38af
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden verleent een persoonsgebonden gedoogbeschikking aan een
+  inwoner en diens partner voor permanente bewoning van een recreatieverblijf
+  aan de Slenerweg, omdat het verblijf aan de bouwkundige eisen voldoet en
+  aannemelijk is dat zij dit vóór 31 oktober 2003 permanent bewoonden. De
+  gemeente zal daarom niet bestuursrechtelijk handhaven wegens strijdig gebruik,
+  zolang aan de voorwaarden wordt voldaan; de beschikking vervalt onder meer bij
+  verhuizing of overlijden, bij onjuiste gegevens of als het verblijf illegaal
+  gebouwd blijkt.
+milestones:
+  - date: '2013-04-24'
+    event: Aanvraag persoonsgebonden gedoogbeschikking ingediend
+  - date: '2013-04-25'
+    event: Persoonsgebonden gedoogbeschikking verleend
+ai_processed_at: '2026-12-03T13:21:34.317Z'
+ai_status: done
 ---
 
 Postadres:

@@ -1,9 +1,27 @@
 ---
-title: "NL-GM0109_MyLex_doc_15-035487-07 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_15-035487-07 (Geanonimiseerd).pdf"
-s3_etag: "69102ee2c1a2e1c3c9f1c4444deb93f5"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_15-035487-07 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_15-035487-07
+  (Geanonimiseerd).pdf
+s3_etag: 69102ee2c1a2e1c3c9f1c4444deb93f5
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  Het raadsvoorstel van de gemeente Coevorden betreft de gewijzigde vaststelling
+  van bestemmingsplannen voor zeven recreatieterreinen, waaronder De Kamp,
+  Ermerzand, Toenakkers en WICO, naar aanleiding van zienswijzen en ambtshalve
+  wijzigingen. De raad stemde in met de beantwoording van de zienswijzen, stelde
+  de plannen zonder exploitatieplannen vast en droeg het college via een motie
+  op het beleid rond permanente bewoning te herzien en pilots voor een
+  combinatie van recreatie en permanent wonen te onderzoeken.
+milestones: []
+ai_processed_at: '2026-12-03T13:23:45.652Z'
+ai_status: done
 ---
 
 Gemeente

@@ -1,9 +1,33 @@
 ---
-title: "NL-GM0109_MyLex_doc_14-016381-05 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_14-016381-05 (Geanonimiseerd).pdf"
-s3_etag: "4abbe192e4904cae1f2ccafe2e521c3a"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_14-016381-05 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_14-016381-05
+  (Geanonimiseerd).pdf
+s3_etag: 4abbe192e4904cae1f2ccafe2e521c3a
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  Het college van burgemeester en wethouders van Coevorden behandelt de
+  actualisatie van bestemmingsplannen voor recreatieterreinen in Dalen,
+  Geesbrug, Schoonoord en Wezuperbrug, met reacties van onder meer Gasunie,
+  eigenaren, Verenigingen van Eigenaren, Woonservice Drenthe en omwonenden. Het
+  college stemt in met de ontwerpplannen en de beantwoording van inspraak- en
+  vooroverlegreacties en besluit deze ter inzage te leggen; ingediende
+  zienswijzen leiden bij vaststelling tot aanpassingen, waaronder
+  veiligheidsmaatregelen bij het gasontvangstation, familiebungalows op ’t
+  Kuierpadtien en beperkte overkappingen bij ’t Vossehol.
+milestones:
+  - date: '2014-03-17'
+    event: >-
+      College besluit in te stemmen met de ontwerpbestemmingsplannen en deze ter
+      inzage te leggen.
+ai_processed_at: '2026-12-03T13:22:20.492Z'
+ai_status: done
 ---
 
 ML Gemeente

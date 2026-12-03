@@ -1,9 +1,26 @@
 ---
-title: "NL-GM0109_MyLex_doc_13-010830 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_13-010830 (Geanonimiseerd).pdf"
-s3_etag: "9722ce9c0a35bec9c07b33d3cffb4779"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_13-010830 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_13-010830 (Geanonimiseerd).pdf
+s3_etag: 9722ce9c0a35bec9c07b33d3cffb4779
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden bevestigt de ontvangst van een aanvraag van een inwoner
+  voor een persoonsgebonden gedoogbeschikking voor diens chalet of
+  recreatiewoning. Een toezichthouder zal controleren of de woning aan de
+  minimale eisen van het Bouwbesluit voldoet, waarna de gemeente de aanvraag
+  verder beoordeelt.
+milestones:
+  - date: '2013-02-14'
+    event: Aanvraag persoonsgebonden gedoogbeschikking ingediend
+ai_processed_at: '2026-12-03T13:21:22.882Z'
+ai_status: done
 ---
 
 Dh Gemeente

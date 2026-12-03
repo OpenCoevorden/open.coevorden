@@ -1,9 +1,26 @@
 ---
-title: "NL-GM0109_MyLex_doc_13-024690-06 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_13-024690-06 (Geanonimiseerd).pdf"
-s3_etag: "9ffaa87d800789fb618d7aaeea283531"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_13-024690-06 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_13-024690-06
+  (Geanonimiseerd).pdf
+s3_etag: 9ffaa87d800789fb618d7aaeea283531
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden informeert bewoners van recreatiewoningen over
+  permanente bewoning in strijd met het bestemmingsplan en de mogelijkheid om
+  binnen zes weken een persoonsgebonden gedoogbeschikking aan te vragen.
+  Bewoners die vóór 31 oktober 2003 onafgebroken in de recreatiewoning wonen en
+  waarvan de woning aan de bouwkundige eisen voldoet, kunnen een beschikking
+  krijgen; bij geen of te late aanvraag kan de gemeente handhavend optreden.
+milestones: []
+ai_processed_at: '2026-12-03T13:21:56.354Z'
+ai_status: done
 ---
 
 FD Gemeente

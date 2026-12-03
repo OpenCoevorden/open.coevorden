@@ -1,9 +1,27 @@
 ---
-title: "358511-T013_BESTEK_OOST_ONTWERP-L01 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49071-2026 Kadastrale perceel Gemeente Coevorden sectie D nummer 4269"]
-source: "woo-publicaties/2026/Woo-verzoeken/49071-2026 Kadastrale perceel Gemeente Coevorden sectie D nummer 4269/358511-T013_BESTEK_OOST_ONTWERP-L01 (Geanonimiseerd).pdf"
-s3_etag: "a0a95d7dcb077f5bbb9aa48712a214f6"
-date: 2026-12-03
+title: 358511-T013_BESTEK_OOST_ONTWERP-L01 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - 49071-2026 Kadastrale perceel Gemeente Coevorden sectie D nummer 4269
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49071-2026 Kadastrale perceel Gemeente
+  Coevorden sectie D nummer 4269/358511-T013_BESTEK_OOST_ONTWERP-L01
+  (Geanonimiseerd).pdf
+s3_etag: a0a95d7dcb077f5bbb9aa48712a214f6
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  Dit document is een definitief besteksontwerp van Sweco voor de gemeente
+  Coevorden voor de herinrichting van het stationsgebied aan de oostzijde,
+  inclusief de stationsomgeving, een tijdelijk busstation aan de Parallelweg,
+  fietsvoorzieningen, verhardingen, groen, hoogtes en afwatering. Het ontwerp
+  bevat de voorgeschreven materialen, maatvoeringen en hellingspercentages en is
+  in versie 2.0 aangepast voor werkzaamheden aan het tijdelijke busstation en de
+  aansluiting op de Friesestraat.
+milestones: []
+ai_processed_at: '2026-12-03T13:24:42.563Z'
+ai_status: done
 ---
 
 stationsgebouw

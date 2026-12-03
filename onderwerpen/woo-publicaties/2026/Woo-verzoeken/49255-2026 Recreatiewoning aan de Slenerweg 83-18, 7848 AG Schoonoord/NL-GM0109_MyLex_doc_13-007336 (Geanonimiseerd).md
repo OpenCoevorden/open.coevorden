@@ -1,9 +1,25 @@
 ---
-title: "NL-GM0109_MyLex_doc_13-007336 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_13-007336 (Geanonimiseerd).pdf"
-s3_etag: "f13562b57c9ed01c01d7a9b3f407f901"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_13-007336 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_13-007336 (Geanonimiseerd).pdf
+s3_etag: f13562b57c9ed01c01d7a9b3f407f901
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  Een of meer geanonimiseerde aanvragers verzoeken het college van burgemeester
+  en wethouders van de gemeente Coevorden om een tijdelijke persoonsgebonden
+  gedoogbeschikking voor permanente bewoning van een recreatiewoning. Het
+  formulier bevat gegevens over inschrijving en bewijsstukken van bewoning,
+  waarbij geen bijzondere omstandigheden zijn opgegeven; een besluit op de
+  aanvraag is niet opgenomen.
+milestones: []
+ai_processed_at: '2026-12-03T13:21:12.261Z'
+ai_status: done
 ---
 
 Aanvraagformulier (tijdelijke) persoonsgebonden

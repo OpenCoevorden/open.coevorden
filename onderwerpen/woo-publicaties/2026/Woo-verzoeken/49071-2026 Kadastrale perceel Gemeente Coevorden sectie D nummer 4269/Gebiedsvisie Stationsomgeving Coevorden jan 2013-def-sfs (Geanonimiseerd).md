@@ -1,9 +1,28 @@
 ---
-title: "Gebiedsvisie Stationsomgeving Coevorden jan 2013-def-sfs (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49071-2026 Kadastrale perceel Gemeente Coevorden sectie D nummer 4269"]
-source: "woo-publicaties/2026/Woo-verzoeken/49071-2026 Kadastrale perceel Gemeente Coevorden sectie D nummer 4269/Gebiedsvisie Stationsomgeving Coevorden jan 2013-def-sfs (Geanonimiseerd).pdf"
-s3_etag: "62c623fcd92cb2f48164fe7304901989-3"
-date: 2026-12-03
+title: Gebiedsvisie Stationsomgeving Coevorden jan 2013-def-sfs (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - 49071-2026 Kadastrale perceel Gemeente Coevorden sectie D nummer 4269
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49071-2026 Kadastrale perceel Gemeente
+  Coevorden sectie D nummer 4269/Gebiedsvisie Stationsomgeving Coevorden jan
+  2013-def-sfs (Geanonimiseerd).pdf
+s3_etag: 62c623fcd92cb2f48164fe7304901989-3
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De gebiedsvisie van de gemeente Coevorden en de provincie Drenthe beschrijft
+  de integrale herontwikkeling van de stationsomgeving, inclusief het
+  stationsplein, de bereikbaarheid en het transferpunt, de verbinding met
+  bedrijventerrein De Holwert en het herstel van de historische
+  vestingstructuur. De visie vormt het ruimtelijk-strategische kader voor
+  verdere planvorming en uitvoering, waarbij onder meer het emplacement wordt
+  opgeruimd, de openbare ruimte wordt verbeterd en nog keuzes moeten worden
+  gemaakt over een brug of tunnel tussen het centrum en De Holwert.
+milestones: []
+ai_processed_at: '2026-12-03T13:25:05.726Z'
+ai_status: done
 ---
 
 Gebiedsvisie

@@ -1,9 +1,24 @@
 ---
-title: "NL-GM0109_MyLex_doc_14-442748-07 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_14-442748-07 (Geanonimiseerd).pdf"
-s3_etag: "229b20a82741320efa6989d738ee0efa"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_14-442748-07 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_14-442748-07
+  (Geanonimiseerd).pdf
+s3_etag: 229b20a82741320efa6989d738ee0efa
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden verzoekt Gedeputeerde Staten van Drenthe in te stemmen
+  met versnelde publicatie van zeven gewijzigd vastgestelde bestemmingsplannen.
+  De wijzigingen zijn ambtshalve aangebracht of volgen uit zienswijzen; volgens
+  de gemeente zijn daarbij geen provinciale belangen betrokken.
+milestones: []
+ai_processed_at: '2026-12-03T13:23:11.284Z'
+ai_status: done
 ---
 
 Postadres:

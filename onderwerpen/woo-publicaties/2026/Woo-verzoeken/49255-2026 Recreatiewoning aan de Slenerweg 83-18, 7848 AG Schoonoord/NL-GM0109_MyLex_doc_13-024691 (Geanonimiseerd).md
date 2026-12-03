@@ -1,9 +1,24 @@
 ---
-title: "NL-GM0109_MyLex_doc_13-024691 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_13-024691 (Geanonimiseerd).pdf"
-s3_etag: "2c8d2d6fe15a28ed620e7702e6ccf39d"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_13-024691 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_13-024691 (Geanonimiseerd).pdf
+s3_etag: 2c8d2d6fe15a28ed620e7702e6ccf39d
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  Rapportage van een bouwkundige controle van een recreatiewoning aan de
+  Slenerweg in verband met een aanvraag voor permanente bewoning, waarbij
+  diverse aspecten van het Bouwbesluit 2012 voor bestaande bouw zijn beoordeeld.
+  De staat van het gebouw levert volgens het rapport geen beperking op voor het
+  afgeven van de beschikking.
+milestones: []
+ai_processed_at: '2026-12-03T13:22:07.456Z'
+ai_status: done
 ---
 
 A

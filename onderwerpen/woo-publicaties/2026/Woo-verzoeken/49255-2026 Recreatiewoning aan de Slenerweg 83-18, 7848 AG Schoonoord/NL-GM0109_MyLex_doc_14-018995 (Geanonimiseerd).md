@@ -1,9 +1,22 @@
 ---
-title: "NL-GM0109_MyLex_doc_14-018995 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_14-018995 (Geanonimiseerd).pdf"
-s3_etag: "c4959037fbf9b98be04f2a9ba3cd7124"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_14-018995 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_14-018995 (Geanonimiseerd).pdf
+s3_etag: c4959037fbf9b98be04f2a9ba3cd7124
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De provincie Drenthe bevestigt aan de gemeente Coevorden de ontvangst van een
+  brief over de terinzagelegging van het ontwerpbestemmingsplan Schoonoord, Wico
+  en kondigt nadere informatie over de afhandeling aan.
+milestones: []
+ai_processed_at: '2026-12-03T13:22:40.597Z'
+ai_status: done
 ---
 
 Provinciehuis Westerbrink 1, Assen T (os92) 36 55 55

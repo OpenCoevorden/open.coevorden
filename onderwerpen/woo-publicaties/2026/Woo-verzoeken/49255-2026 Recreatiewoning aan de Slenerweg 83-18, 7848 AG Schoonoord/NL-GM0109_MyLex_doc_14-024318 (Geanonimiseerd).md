@@ -1,9 +1,25 @@
 ---
-title: "NL-GM0109_MyLex_doc_14-024318 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_14-024318 (Geanonimiseerd).pdf"
-s3_etag: "4408f82e89becf061dee2affc58e90ea"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_14-024318 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_14-024318 (Geanonimiseerd).pdf
+s3_etag: 4408f82e89becf061dee2affc58e90ea
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De provincie Drenthe beoordeelt het ontwerpbestemmingsplan Schoonoord, Wico
+  van de gemeente Coevorden, dat de actualisatie van een recreatieterrein
+  betreft. De provincie concludeert dat provinciale belangen, waaronder
+  permanente bewoning van recreatieverblijven en cultuurhistorische
+  kernkwaliteiten, voldoende zijn opgenomen en zal bij ongewijzigde vaststelling
+  geen reactieve aanwijzing geven.
+milestones: []
+ai_processed_at: '2026-12-03T13:23:00.948Z'
+ai_status: done
 ---
 
 provinciehuis Westerbrink 1, Assen

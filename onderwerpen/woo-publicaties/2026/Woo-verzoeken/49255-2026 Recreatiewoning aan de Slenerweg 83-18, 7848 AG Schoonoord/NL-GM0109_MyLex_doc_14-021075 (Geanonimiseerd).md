@@ -1,9 +1,25 @@
 ---
-title: "NL-GM0109_MyLex_doc_14-021075 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_14-021075 (Geanonimiseerd).pdf"
-s3_etag: "25683feed02fc5ac5279887a8437cbb9"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_14-021075 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_14-021075 (Geanonimiseerd).pdf
+s3_etag: 25683feed02fc5ac5279887a8437cbb9
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden informeert een inwoner over het afkoppelen van
+  hemelwater en wijst erop dat het perceel ligt in een gebied waar lozing van
+  regenwater op het vuilwaterriool niet is toegestaan. Bij voortzetting kan een
+  aanschrijving volgen en komen de kosten voor rekening van de eigenaar; de
+  rioolheffing is aangepast zodat geen heffing voor het hemelwaterdeel wordt
+  opgelegd.
+milestones: []
+ai_processed_at: '2026-12-03T13:22:50.869Z'
+ai_status: done
 ---
 
 (geanonimiseerd)

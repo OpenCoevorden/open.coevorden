@@ -1,9 +1,26 @@
 ---
-title: "NL-GM0109_MyLex_doc_15-035480 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_15-035480 (Geanonimiseerd).pdf"
-s3_etag: "90ae357feb2a95734f9ab5b9e44ee113"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_15-035480 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_15-035480 (Geanonimiseerd).pdf
+s3_etag: 90ae357feb2a95734f9ab5b9e44ee113
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De gemeenteraad van Coevorden stelde het bestemmingsplan “Schoonoord, WICO”
+  gewijzigd vast, na instemming met de beantwoording van de zienswijzen; er
+  waren geen zienswijzen ingediend. Tevens besloot de raad geen exploitatieplan
+  vast te stellen en Gedeputeerde Staten van Drenthe te verzoeken om eerdere
+  publicatie.
+milestones:
+  - date: '2015-02-03'
+    event: 'Bestemmingsplan “Schoonoord, WICO” gewijzigd vastgesteld'
+ai_processed_at: '2026-12-03T13:23:21.921Z'
+ai_status: done
 ---
 
 (geanonimiseerd)Gemeente

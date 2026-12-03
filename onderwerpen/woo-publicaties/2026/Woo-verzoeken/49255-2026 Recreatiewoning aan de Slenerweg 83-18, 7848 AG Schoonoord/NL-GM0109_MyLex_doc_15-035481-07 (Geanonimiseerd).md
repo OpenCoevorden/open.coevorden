@@ -1,9 +1,25 @@
 ---
-title: "NL-GM0109_MyLex_doc_15-035481-07 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_15-035481-07 (Geanonimiseerd).pdf"
-s3_etag: "aae58cb03606d3e88e4e59f520f01596"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_15-035481-07 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_15-035481-07
+  (Geanonimiseerd).pdf
+s3_etag: aae58cb03606d3e88e4e59f520f01596
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De gemeenteraad van Coevorden behandelt het bestemmingsplan “Gees, De Kamp”,
+  waarover twee organisaties zienswijzen indienden. De zienswijzen zijn deels
+  gegrond verklaard, waarna het plan gewijzigd is vastgesteld; daarnaast is
+  besloten geen exploitatieplan vast te stellen en om eerdere publicatie te
+  verzoeken.
+milestones: []
+ai_processed_at: '2026-12-03T13:23:33.827Z'
+ai_status: done
 ---
 
 Gemeente

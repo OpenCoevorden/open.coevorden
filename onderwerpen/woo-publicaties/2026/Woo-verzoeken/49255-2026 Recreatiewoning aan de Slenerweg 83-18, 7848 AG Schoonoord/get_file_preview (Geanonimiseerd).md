@@ -1,9 +1,25 @@
 ---
-title: "get_file_preview (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/get_file_preview (Geanonimiseerd).pdf"
-s3_etag: "87dd08c277a2baab6462732b49d276c3"
-date: 2026-12-03
+title: get_file_preview (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/get_file_preview (Geanonimiseerd).pdf
+s3_etag: 87dd08c277a2baab6462732b49d276c3
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden informeert bewoners van recreatiewoningen over
+  permanente bewoning in strijd met het bestemmingsplan en de mogelijkheid een
+  persoonsgebonden gedoogbeschikking aan te vragen. Bewoners die tijdig reageren
+  en aan de voorwaarden voldoen, waaronder langdurige bewoning en naleving van
+  het Bouwbesluit, kunnen bescherming tegen handhaving krijgen; bij uitblijven
+  van een aanvraag kan de gemeente handhavend optreden.
+milestones: []
+ai_processed_at: '2026-12-03T13:24:09.061Z'
+ai_status: done
 ---
 
 FD Gemeente

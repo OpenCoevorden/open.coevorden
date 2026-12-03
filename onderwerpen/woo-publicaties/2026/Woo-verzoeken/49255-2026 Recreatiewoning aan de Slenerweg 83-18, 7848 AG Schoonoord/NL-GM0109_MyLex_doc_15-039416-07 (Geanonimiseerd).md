@@ -1,9 +1,27 @@
 ---
-title: "NL-GM0109_MyLex_doc_15-039416-07 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord"]
-source: "woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_15-039416-07 (Geanonimiseerd).pdf"
-s3_etag: "18b17fb453dad580259a31bef6b8ca83"
-date: 2026-12-03
+title: NL-GM0109_MyLex_doc_15-039416-07 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - '49255-2026 Recreatiewoning aan de Slenerweg 83-18, 7848 AG Schoonoord'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49255-2026 Recreatiewoning aan de Slenerweg
+  83-18, 7848 AG Schoonoord/NL-GM0109_MyLex_doc_15-039416-07
+  (Geanonimiseerd).pdf
+s3_etag: 18b17fb453dad580259a31bef6b8ca83
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  Het document gaat over de actualisatie van zeven bestemmingsplannen voor
+  recreatieterreinen in de gemeente Coevorden, waarbij onder meer permanente
+  bewoning, arbeidsmigrantenhuisvesting, bouwmogelijkheden en zienswijzen van
+  grondeigenaren, bewoners, Gasunie en de coöperatie ErmerLoo worden behandeld.
+  Het college stelt de gemeenteraad voor de zienswijzen deels over te nemen, de
+  plannen gewijzigd vast te stellen, geen exploitatieplannen vast te stellen en
+  versnelde publicatie aan te vragen.
+milestones: []
+ai_processed_at: '2026-12-03T13:23:57.430Z'
+ai_status: done
 ---
 
 di Gemeente

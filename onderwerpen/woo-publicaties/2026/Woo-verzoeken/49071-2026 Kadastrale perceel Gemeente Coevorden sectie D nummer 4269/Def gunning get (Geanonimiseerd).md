@@ -1,9 +1,28 @@
 ---
-title: "Def gunning get (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","49071-2026 Kadastrale perceel Gemeente Coevorden sectie D nummer 4269"]
-source: "woo-publicaties/2026/Woo-verzoeken/49071-2026 Kadastrale perceel Gemeente Coevorden sectie D nummer 4269/Def gunning get (Geanonimiseerd).pdf"
-s3_etag: "43b7fa7e65c2365ac08362bd279f7f9c"
-date: 2026-12-03
+title: Def gunning get (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - 49071-2026 Kadastrale perceel Gemeente Coevorden sectie D nummer 4269
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/49071-2026 Kadastrale perceel Gemeente
+  Coevorden sectie D nummer 4269/Def gunning get (Geanonimiseerd).pdf
+s3_etag: 43b7fa7e65c2365ac08362bd279f7f9c
+date: 2026-12-03T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden informeert een geanonimiseerde inschrijver over de
+  definitieve, onherroepelijke gunning van de opdracht voor de herinrichting van
+  de stationsomgeving Coevorden Oostzijde (bestek 358511-3). De inschrijving
+  eindigde als eerste op basis van de laagste prijs en de opdrachtnemer wordt
+  opgedragen de werkzaamheden conform het bestek uit te voeren.
+milestones:
+  - date: '2020-04-16'
+    event: Voornemen tot gunning bekendgemaakt
+  - date: '2020-05-19'
+    event: Definitieve gunning vastgesteld; gunning onherroepelijk
+ai_processed_at: '2026-12-03T13:24:54.322Z'
+ai_status: done
 ---
 
 Gemeente
