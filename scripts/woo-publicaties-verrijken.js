@@ -34,7 +34,7 @@ wijzigen); tussen haakjes staat telkens de default. */
 // Het OpenAI-model voor samenvatting + milestones.
 // GPT-5.6 Luna is de goedkoopste route voor extractie/samenvatting en heeft een
 // context van ~1M tokens. Updaten: zet env AI_MODEL, of wijzig de default hier.
-const MODEL = process.env.AI_MODEL || "gpt-5.6-luna";
+const MODEL = process.env.AI_MODEL || "gpt-6-luna";
 
 // Verwerkingsmodus. "flex" is ongeveer de helft van het standaardtarief in ruil
 // voor variabele (soms véél langere) latency — prima voor deze batchjob, die
