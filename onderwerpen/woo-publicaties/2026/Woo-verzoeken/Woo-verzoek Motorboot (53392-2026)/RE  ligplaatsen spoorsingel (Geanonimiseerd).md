@@ -1,9 +1,25 @@
 ---
-title: "RE  ligplaatsen spoorsingel (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/RE  ligplaatsen spoorsingel (Geanonimiseerd).pdf"
-s3_etag: "692882aae109de936fd6f99fd1e1c495"
-date: 2026-12-15
+title: RE  ligplaatsen spoorsingel (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/RE 
+  ligplaatsen spoorsingel (Geanonimiseerd).pdf
+s3_etag: 692882aae109de936fd6f99fd1e1c495
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden en de provincie Drenthe bespreken wie bevoegd is om
+  ligplaatsen voor schepen bij de Spoorsingel toe te staan en liggeld te heffen,
+  en welke regels gelden voor de woonboten daar. Coevorden kondigt aan vanaf 1
+  april geen boten meer gratis te laten liggen en vraagt wat er gebeurt als ze
+  niet worden verwijderd; de provincie onderzoekt eerdere afspraken en zegt haar
+  bevindingen toe te sturen.
+milestones: []
+ai_processed_at: '2026-12-15T14:58:34.697Z'
+ai_status: done
 ---
 
 Van: < @coevorden.nl>

@@ -1,9 +1,29 @@
 ---
-title: "Ligplaats Spoorsingel  Coevorden  (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Ligplaats Spoorsingel  Coevorden  (Geanonimiseerd).pdf"
-s3_etag: "abffaef10d5416d9fb2f90b7bd436d30"
-date: 2026-12-15
+title: Ligplaats Spoorsingel  Coevorden  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot
+  (53392-2026)/Ligplaats Spoorsingel  Coevorden  (Geanonimiseerd).pdf
+s3_etag: abffaef10d5416d9fb2f90b7bd436d30
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  Een mede-eigenaar verzoekt de havenmeester van de gemeente Coevorden om de
+  ligplaats van het motorjacht in de Spoorhaven bij de Spoorsingel voort te
+  zetten nu zijn vader, die de boot jarenlang bezat en voor wie de
+  ligplaatsafspraak gold, is overleden. De verzoeker wijst op zijn
+  mede-eigenaarschap, de twaalfjarige ligplaatshistorie en de emotionele waarde
+  van de boot, en vraagt om overleg; een besluit is niet vermeld.
+milestones:
+  - date: '2026-03-17'
+    event: >-
+      Verzoek ingediend tot voortzetting van de ligplaatsregeling voor het
+      motorjacht.
+ai_processed_at: '2026-12-15T14:57:28.379Z'
+ai_status: done
 ---
 
 Van: < .com>

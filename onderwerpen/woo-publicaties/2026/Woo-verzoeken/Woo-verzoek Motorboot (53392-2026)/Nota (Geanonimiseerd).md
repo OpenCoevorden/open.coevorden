@@ -1,9 +1,22 @@
 ---
-title: "Nota (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Nota (Geanonimiseerd).pdf"
-s3_etag: "21d6485ced25c9f0c5bd057978bb11bb"
-date: 2026-12-15
+title: Nota (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Nota
+  (Geanonimiseerd).pdf
+s3_etag: 21d6485ced25c9f0c5bd057978bb11bb
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stuurde een factuur van €181 voor liggeld van een boot
+  over de periode 1 oktober 2016 tot en met 1 april 2017. De ontvanger werd
+  verzocht het bedrag binnen 30 dagen aan de gemeente te betalen.
+milestones: []
+ai_processed_at: '2026-12-15T14:58:17.184Z'
+ai_status: done
 ---
 
 Van: < @coevorden.nl>

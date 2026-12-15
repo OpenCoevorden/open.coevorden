@@ -1,9 +1,27 @@
 ---
-title: "concept (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/concept (Geanonimiseerd).pdf"
-s3_etag: "bb9bbda8618335c22103894938dc3587"
-date: 2026-12-15
+title: concept (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/concept
+  (Geanonimiseerd).pdf
+s3_etag: bb9bbda8618335c22103894938dc3587
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stemt conceptbrieven af over boten in de haven en vraagt
+  of een bedrag van €181 in de brieven moet worden verwerkt. De brieven melden
+  dat de ontvangers de komende winter gebruik mogen maken van de winterregeling
+  voor liggeld; vanaf 1 april 2017 geldt weer het zomertarief.
+milestones:
+  - date: '2016-10-25'
+    event: >-
+      Besluit: toestemming om tijdens de komende winterperiode gebruik te maken
+      van de winterregeling; vanaf 1 april 2017 geldt het zomertarief.
+ai_processed_at: '2026-12-15T14:59:49.989Z'
+ai_status: done
 ---
 
 Van: Mo coevorden.nl>

@@ -1,9 +1,22 @@
 ---
-title: "Havengeld (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Havengeld (Geanonimiseerd).pdf"
-s3_etag: "ecf12cd97ebf4fcfcccc9fbac0810051"
-date: 2026-12-15
+title: Havengeld (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot
+  (53392-2026)/Havengeld (Geanonimiseerd).pdf
+s3_etag: ecf12cd97ebf4fcfcccc9fbac0810051
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  In een e-mail binnen de gemeente Coevorden wordt een rekening van €362 voor
+  liggeld aan de Spoorsingel genoemd, berekend volgens de verordening van 2016
+  voor de periode 1 oktober 2015 tot en met 30 september 2016.
+milestones: []
+ai_processed_at: '2026-12-15T14:57:07.667Z'
+ai_status: done
 ---
 
 Van: < @coevorden.nl>

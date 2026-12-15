@@ -1,9 +1,26 @@
 ---
-title: "Ligplaats spoorsingel (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Ligplaats spoorsingel (Geanonimiseerd).pdf"
-s3_etag: "fe764217a3b22c112525115cfb299996"
-date: 2026-12-15
+title: Ligplaats spoorsingel (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot
+  (53392-2026)/Ligplaats spoorsingel (Geanonimiseerd).pdf
+s3_etag: fe764217a3b22c112525115cfb299996
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  Een familie vraagt bij de gemeente Coevorden het hele jaar door een ligplaats
+  aan de Spoorsingel voor hun plezierboot van 7,75 meter, tegen betaling van
+  jaarlijks liggeld, onder meer vanwege hun gezondheid en de nabijheid van hun
+  woning. In een e-mail staat dat de ligplaats geregeld zou worden door liggeld
+  in rekening te brengen; de afzender vraagt wanneer dit is afgehandeld.
+milestones:
+  - date: '2014-11-04'
+    event: Aanvraag ligplaats voor plezierboot ingediend.
+ai_processed_at: '2026-12-15T14:57:47.136Z'
+ai_status: done
 ---
 
 Van:

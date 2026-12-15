@@ -1,9 +1,22 @@
 ---
-title: "Boot spoorsingel msg (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Boot spoorsingel msg (Geanonimiseerd).pdf"
-s3_etag: "1035383def4338e2068e8b014f7aabbb"
-date: 2026-12-15
+title: Boot spoorsingel msg (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Boot
+  spoorsingel msg (Geanonimiseerd).pdf
+s3_etag: 1035383def4338e2068e8b014f7aabbb
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  Een medewerker van de gemeente Coevorden schrijft aan een geanonimiseerde
+  ontvanger over een boot aan de Spoorsingel. Na overleg met de teamleider is
+  besloten geen verdere kortingen te geven.
+milestones: []
+ai_processed_at: '2026-12-15T14:53:54.394Z'
+ai_status: done
 ---
 
 Van: Mo coevorden.nl>

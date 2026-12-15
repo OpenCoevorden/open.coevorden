@@ -1,9 +1,28 @@
 ---
-title: "FW Ligplaats Spoorsingel Coevorden (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/FW Ligplaats Spoorsingel Coevorden (Geanonimiseerd).pdf"
-s3_etag: "29654182a9404254670e34bedd65188a"
-date: 2026-12-15
+title: FW Ligplaats Spoorsingel Coevorden (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/FW
+  Ligplaats Spoorsingel Coevorden (Geanonimiseerd).pdf
+s3_etag: 29654182a9404254670e34bedd65188a
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  Een inwoner vraagt de gemeente Coevorden om verlenging van het gratis liggen
+  van een boot in de Spoorsingel, dat eerder voor diens ouders was bedoeld. De
+  gemeente wijst verlenging af omdat dit niet eerlijk zou zijn tegenover andere
+  booteigenaren; de inwoner vraagt vervolgens om een gesprek over andere
+  mogelijkheden.
+milestones:
+  - date: '2026-03-17'
+    event: Verzoek ingediend om het gratis liggen in de Spoorsingel te verlengen.
+  - date: '2026-03-20'
+    event: Verlenging van het gratis liggen geweigerd.
+ai_processed_at: '2026-12-15T14:55:10.063Z'
+ai_status: done
 ---
 
 Van: < @coevorden.nl>

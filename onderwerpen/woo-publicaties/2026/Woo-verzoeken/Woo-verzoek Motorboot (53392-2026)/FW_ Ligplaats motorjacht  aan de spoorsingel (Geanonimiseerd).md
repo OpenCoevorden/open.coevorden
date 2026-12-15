@@ -1,9 +1,33 @@
 ---
-title: "FW_ Ligplaats motorjacht  aan de spoorsingel (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/FW_ Ligplaats motorjacht  aan de spoorsingel (Geanonimiseerd).pdf"
-s3_etag: "78ba539c48da3116fea308ea9b1c806c"
-date: 2026-12-15
+title: FW_ Ligplaats motorjacht  aan de spoorsingel (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/FW_
+  Ligplaats motorjacht  aan de spoorsingel (Geanonimiseerd).pdf
+s3_etag: 78ba539c48da3116fea308ea9b1c806c
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden en de zoon van een motorjachteigenaar wisselen mails uit
+  over de boot aan de Spoorsingel, die de zoon wil leegmaken en waarvoor hij een
+  ligplaats en tijdelijke voortzetting vraagt. De gemeente bood eenmalig aan de
+  huur voor september kwijt te schelden en rekende winterstalling aan, maar
+  stelde intern dat geen maatwerk mogelijk is en dat de Verordening liggeld
+  geldt; eerdere afspraken zijn niet overdraagbaar.
+milestones:
+  - date: '2025-06-04'
+    event: >-
+      Verzoek om toestemming om het motorjacht voorlopig aan de Spoorsingel te
+      laten liggen.
+  - date: '2026-09-07'
+    event: >-
+      Gemeente biedt een eenmalige coulanceregeling aan voor de huur van
+      september en de winterstalling.
+ai_processed_at: '2026-12-15T14:56:00.392Z'
+ai_status: done
 ---
 
 Van: Dj MR coevorden.nl>

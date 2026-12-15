@@ -1,9 +1,22 @@
 ---
-title: "Factuur (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Factuur (Geanonimiseerd).pdf"
-s3_etag: "e90f115173e9bc1d4a54b9c07253b705"
-date: 2026-12-15
+title: Factuur (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Factuur
+  (Geanonimiseerd).pdf
+s3_etag: e90f115173e9bc1d4a54b9c07253b705
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stuurde een factuur van €362 voor liggeld voor een
+  woonschip in de Passantenhaven. De ontvanger werd verzocht het bedrag binnen
+  30 dagen aan de gemeente te betalen.
+milestones: []
+ai_processed_at: '2026-12-15T14:56:52.236Z'
+ai_status: done
 ---
 
 Van: < @coevorden.nl>

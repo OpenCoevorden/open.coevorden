@@ -1,9 +1,31 @@
 ---
-title: "FW Betreft Aanvulling op mijn eerder ingediende bezwaarschrift inzake de ligplaats van motorjacht (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/FW Betreft Aanvulling op mijn eerder ingediende bezwaarschrift inzake de ligplaats van motorjacht (Geanonimiseerd).pdf"
-s3_etag: "2f026c4b10f41927bc442a79cd6ac370"
-date: 2026-12-15
+title: >-
+  FW Betreft Aanvulling op mijn eerder ingediende bezwaarschrift inzake de
+  ligplaats van motorjacht (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/FW
+  Betreft Aanvulling op mijn eerder ingediende bezwaarschrift inzake de
+  ligplaats van motorjacht (Geanonimiseerd).pdf
+s3_etag: 2f026c4b10f41927bc442a79cd6ac370
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  Een motorjachteigenaar vult bij het college van B&W van Coevorden zijn bezwaar
+  aan over de ligplaats van zijn familieboot in de Spoorhaven en vraagt om
+  onderzoek naar historische afspraken en betalingen, waaronder toezeggingen van
+  de havenmeester en contact met de provincie Drenthe; hij vraagt hiervoor ook
+  via een Woo-verzoek om informatie. Hij wil de boot behouden en verzoekt om een
+  betaalbare maatwerkregeling voor stalling en beperkt zomergebruik, maar in de
+  e-mailwisseling is nog geen uitkomst van het bezwaar vermeld.
+milestones:
+  - date: '2026-09-10'
+    event: Aanvulling op het bestaande bezwaarschrift ingediend.
+ai_processed_at: '2026-12-15T14:54:50.408Z'
+ai_status: done
 ---
 
 Van: MN @ coevorden.nl> (geanonimiseerd) (geanonimiseerd)

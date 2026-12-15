@@ -1,9 +1,23 @@
 ---
-title: "Facturen (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Facturen (Geanonimiseerd).pdf"
-s3_etag: "e6d45f43b413cb6e4d13baeb8f232f8b"
-date: 2026-12-15
+title: Facturen (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Facturen
+  (Geanonimiseerd).pdf
+s3_etag: e6d45f43b413cb6e4d13baeb8f232f8b
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  Het document bevat een betalingsoverzicht van een geanonimiseerde
+  belastingplichtige, met een definitieve aanslag uit 2004 en facturen van
+  Coevorden en uit verkoop uit 2016 en 2017, inclusief bedragen en vervaldata.
+  Een uiteindelijke afrekening of uitkomst wordt niet vermeld.
+milestones: []
+ai_processed_at: '2026-12-15T14:56:35.361Z'
+ai_status: done
 ---
 
 p100008796 / ALG

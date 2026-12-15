@@ -1,9 +1,27 @@
 ---
-title: "FW_ vervolg bezwaar liggeld boot  (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/FW_ vervolg bezwaar liggeld boot  (Geanonimiseerd).pdf"
-s3_etag: "f5c42c79a6a04fdc94d0816cfc5459e0"
-date: 2026-12-15
+title: FW_ vervolg bezwaar liggeld boot  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/FW_
+  vervolg bezwaar liggeld boot  (Geanonimiseerd).pdf
+s3_etag: f5c42c79a6a04fdc94d0816cfc5459e0
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden informeert de indiener van bezwaar tegen het liggeld dat
+  de boot Rival tot eind juni kan blijven liggen zonder kosten en na 1 juli
+  liggeld verschuldigd is als de boot er nog ligt. De gemeente zal later dat
+  jaar uitspraak doen op het bezwaar.
+milestones:
+  - date: '2026-05-11'
+    event: >-
+      Termijn gegeven tot eind juni om de boot te verwijderen; tot die tijd
+      wordt geen liggeld geheven.
+ai_processed_at: '2026-12-15T14:56:16.139Z'
+ai_status: done
 ---
 
 Van: < @coevorden.nl>

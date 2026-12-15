@@ -1,9 +1,28 @@
 ---
-title: "RE Ligplaats motorjacht aan de spoorsingel (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/RE Ligplaats motorjacht aan de spoorsingel (Geanonimiseerd).pdf"
-s3_etag: "11506e46730315076eeba89d6efb8ba1"
-date: 2026-12-15
+title: RE Ligplaats motorjacht aan de spoorsingel (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/RE
+  Ligplaats motorjacht aan de spoorsingel (Geanonimiseerd).pdf
+s3_etag: 11506e46730315076eeba89d6efb8ba1
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  Een familielid vraagt de gemeente Coevorden toestemming om het motorjacht Maan
+  voorlopig aan de Spoorsingel te laten liggen, omdat het schip veel betekent
+  voor de voormalige eigenaar en de familie het onderhoud verzorgt. Een
+  gemeentemedewerker merkt later op dat de boot er opnieuw ligt en vraagt wat de
+  bedoeling is; een besluit over de ligplaats blijkt niet uit de e-mails.
+milestones:
+  - date: '2025-06-04'
+    event: >-
+      Aanvraag ingediend om het motorjacht voorlopig op de huidige ligplaats te
+      laten liggen.
+ai_processed_at: '2026-12-15T14:58:48.507Z'
+ai_status: done
 ---
 
 Van: MM @ coevorden.nl> (geanonimiseerd) (geanonimiseerd)

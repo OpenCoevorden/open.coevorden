@@ -1,9 +1,22 @@
 ---
-title: "Spoorsingel met u gedeeld (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Spoorsingel met u gedeeld (Geanonimiseerd).pdf"
-s3_etag: "aa55132cc6a57ff58ae63940af3e12e9"
-date: 2026-12-15
+title: Spoorsingel met u gedeeld (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot
+  (53392-2026)/Spoorsingel met u gedeeld (Geanonimiseerd).pdf
+s3_etag: aa55132cc6a57ff58ae63940af3e12e9
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  Een medewerker via @coevorden.nl deelt met een andere medewerker een bestand
+  met de naam ‘spoorsingel’ via Microsoft 365; de uitnodiging geldt voor de
+  ontvanger en personen die al toegang hebben.
+milestones: []
+ai_processed_at: '2026-12-15T14:59:35.670Z'
+ai_status: done
 ---
 
 Van: < @coevorden.nl>

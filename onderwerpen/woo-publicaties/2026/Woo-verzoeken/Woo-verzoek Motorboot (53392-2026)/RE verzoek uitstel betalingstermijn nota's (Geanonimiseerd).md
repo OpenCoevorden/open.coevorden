@@ -1,9 +1,31 @@
 ---
-title: "RE verzoek uitstel betalingstermijn nota's (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/RE verzoek uitstel betalingstermijn nota's (Geanonimiseerd).pdf"
-s3_etag: "5380daaca0258ae794706d144abf196a"
-date: 2026-12-15
+title: RE verzoek uitstel betalingstermijn nota's (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/RE
+  verzoek uitstel betalingstermijn nota's (Geanonimiseerd).pdf
+s3_etag: 5380daaca0258ae794706d144abf196a
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  De provincie en gemeente Coevorden bespreken de ligplaatsproblematiek rond een
+  plezierboot aan de kade van de Spoorsingel en de gemeentelijke heffing van
+  liggeld. Namens de booteigenaar is gevraagd de betalingstermijn van
+  openstaande nota’s op te schorten en de boot voorlopig te laten liggen totdat
+  overleg heeft plaatsgevonden; een besluit op dat verzoek blijkt niet uit de
+  tekst.
+milestones:
+  - date: '2017-09-18'
+    event: Verzoek om uitstel van betalingstermijn voor liggeldnota’s.
+  - date: '2017-09-19'
+    event: >-
+      Verzoek om voorlopig af te zien van liggeldheffing en de boot aan de kade
+      te laten liggen.
+ai_processed_at: '2026-12-15T14:59:04.948Z'
+ai_status: done
 ---
 
 Van: Mo drenthe.nl> (geanonimiseerd) (geanonimiseerd)

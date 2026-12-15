@@ -1,9 +1,22 @@
 ---
-title: "FW Uw gescande bijlage (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/FW Uw gescande bijlage (Geanonimiseerd).pdf"
-s3_etag: "f79fe181b2b4360a87937faab847c312"
-date: 2026-12-15
+title: FW Uw gescande bijlage (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/FW Uw
+  gescande bijlage (Geanonimiseerd).pdf
+s3_etag: f79fe181b2b4360a87937faab847c312
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  Medewerkers van de gemeente Coevorden wisselen een gescande brief/bijlage uit.
+  De digitale versie is aan de zaak toegevoegd en de fysieke brief is in het
+  bakje van de ontvanger gelegd.
+milestones: []
+ai_processed_at: '2026-12-15T14:55:42.414Z'
+ai_status: done
 ---
 
 Van: < @coevorden.nl>

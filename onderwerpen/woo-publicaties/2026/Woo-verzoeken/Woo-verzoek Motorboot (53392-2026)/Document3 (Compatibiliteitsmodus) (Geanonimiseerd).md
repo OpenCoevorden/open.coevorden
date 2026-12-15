@@ -1,9 +1,24 @@
 ---
-title: "Document3 (Compatibiliteitsmodus) (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Document3 (Compatibiliteitsmodus) (Geanonimiseerd).pdf"
-s3_etag: "2c5ac300bb2e3b186e28b081cbb82f52"
-date: 2026-12-15
+title: Document3 (Compatibiliteitsmodus) (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot
+  (53392-2026)/Document3 (Compatibiliteitsmodus) (Geanonimiseerd).pdf
+s3_etag: 2c5ac300bb2e3b186e28b081cbb82f52
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden informeert een booteigenaar dat voor het innemen van een
+  ligplaats aan de Spoorsingel in de zomer liggeld verschuldigd is volgens de
+  Verordening liggelden passantenhaven Coevorden 2016; de eerder afgesproken
+  afwijkende regeling gold alleen voor de winterperiode. De eigenaar kan de boot
+  laten liggen en betalen of deze verplaatsen.
+milestones: []
+ai_processed_at: '2026-12-15T14:54:09.218Z'
+ai_status: done
 ---
 
 Van: MM @ coevorden.nl> (geanonimiseerd) (geanonimiseerd)

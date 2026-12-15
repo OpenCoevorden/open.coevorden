@@ -1,9 +1,24 @@
 ---
-title: "verslag 18 oktober 2017 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/verslag 18 oktober 2017 (Geanonimiseerd).pdf"
-s3_etag: "debfd12fbf44bd2e5c9aaeb8039fdb8e"
-date: 2026-12-15
+title: verslag 18 oktober 2017 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/verslag
+  18 oktober 2017 (Geanonimiseerd).pdf
+s3_etag: debfd12fbf44bd2e5c9aaeb8039fdb8e
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden en de provincie Drenthe bespraken de ligplaatsen en
+  heffing voor een plezierboot in de gemeentelijke passantenhaven aan de
+  Spoorsingel. Afgesproken is de zaak en het verschuldigde bedrag te beoordelen
+  met het oog op correctie of niet-invordering, en voorstellen voor aanpassing
+  van de verordening en tarieven voor te bereiden.
+milestones: []
+ai_processed_at: '2026-12-15T15:00:21.793Z'
+ai_status: done
 ---
 
 Van: A MM ecoevorden.nl-

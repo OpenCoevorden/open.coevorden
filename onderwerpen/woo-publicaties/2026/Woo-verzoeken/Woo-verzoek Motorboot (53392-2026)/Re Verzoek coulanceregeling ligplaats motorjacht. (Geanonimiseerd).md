@@ -1,9 +1,29 @@
 ---
-title: "Re Verzoek coulanceregeling ligplaats motorjacht. (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Motorboot (53392-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Re Verzoek coulanceregeling ligplaats motorjacht. (Geanonimiseerd).pdf"
-s3_etag: "54d1c8159b5cb4d9d47354d46b531e8f"
-date: 2026-12-15
+title: Re Verzoek coulanceregeling ligplaats motorjacht. (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Motorboot (53392-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Motorboot (53392-2026)/Re
+  Verzoek coulanceregeling ligplaats motorjacht. (Geanonimiseerd).pdf
+s3_etag: 54d1c8159b5cb4d9d47354d46b531e8f
+date: 2026-12-15T00:00:00.000Z
+summary: >-
+  Een booteigenaar vraagt de gemeente Coevorden om uit coulance de ligplaats van
+  diens motorjacht in de spoorhaven tegen €300 per jaar te laten voortzetten,
+  verwijzend naar een eerdere langdurige regeling en de hoge huidige tarieven.
+  Gemeentemedewerkers dragen het verzoek over aan het betreffende team om te
+  behandelen en spreken af de brief voorlopig af te wachten; er is nog geen
+  inhoudelijke beslissing genomen.
+milestones:
+  - date: '2026-04-04'
+    event: >-
+      Verzoek om een coulanceregeling voor de ligplaats van een motorjacht
+      ingediend.
+ai_processed_at: '2026-12-15T14:59:21.680Z'
+ai_status: done
 ---
 
 Van: < @coevorden.nl>
