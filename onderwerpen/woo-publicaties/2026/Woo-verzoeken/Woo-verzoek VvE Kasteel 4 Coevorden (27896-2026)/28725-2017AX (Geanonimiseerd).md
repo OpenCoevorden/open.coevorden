@@ -1,9 +1,28 @@
 ---
-title: "28725-2017AX (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AX (Geanonimiseerd).pdf"
-s3_etag: "8cdf94643c45b5b72c951434118f154d"
-date: 2026-12-18
+title: 28725-2017AX (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AX (Geanonimiseerd).pdf
+s3_etag: 8cdf94643c45b5b72c951434118f154d
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Voor de aanvraag omgevingsvergunning voor de renovatie van het postkantoor in
+  Coevorden zijn aanvullende stukken ingediend, waaronder
+  bouwbesluitberekeningen, plattegronden en berekeningen voor ventilatie en
+  daglicht. Een vergunningmedewerker van de gemeente Coevorden vraagt de
+  betrokken ontwerper of de op 14 januari ingediende bouwbesluitberekeningen nog
+  actueel zijn en of de ruimtes inhoudelijk zijn gewijzigd; in de e-mail staat
+  geen inhoudelijk antwoord op die vraag.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag omgevingsvergunning ingediend
+ai_processed_at: '2026-12-18T06:30:40.904Z'
+ai_status: done
 ---
 
 Van: nn (geanonimiseerd)

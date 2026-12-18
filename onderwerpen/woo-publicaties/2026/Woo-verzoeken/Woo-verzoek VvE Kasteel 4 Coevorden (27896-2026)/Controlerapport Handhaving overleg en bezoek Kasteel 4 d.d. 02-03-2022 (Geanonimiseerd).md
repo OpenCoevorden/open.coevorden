@@ -1,9 +1,29 @@
 ---
-title: "Controlerapport Handhaving overleg en bezoek Kasteel 4 d.d. 02-03-2022 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Controlerapport Handhaving overleg en bezoek Kasteel 4 d.d. 02-03-2022 (Geanonimiseerd).pdf"
-s3_etag: "0e9a51c389bce7a0d30b34983fbab114"
-date: 2026-12-18
+title: >-
+  Controlerapport Handhaving overleg en bezoek Kasteel 4 d.d. 02-03-2022
+  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Controlerapport Handhaving overleg en bezoek Kasteel 4 d.d.
+  02-03-2022 (Geanonimiseerd).pdf
+s3_etag: 0e9a51c389bce7a0d30b34983fbab114
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het opnamerapport beschrijft het toezicht van de gemeente Coevorden en de
+  Rijksdienst voor het Cultureel Erfgoed op werkzaamheden aan een rijksmonument
+  aan Kasteel 4, waarbij onder meer voegwerk zonder vergunning was verwijderd en
+  plannen afweken van de vergunning uit 2018. Met de opdrachtgever en aannemer
+  is afgesproken de oude en actuele tekeningen te vergelijken en zo nodig een
+  nieuwe vergunning aan te vragen; de toezichthouder heeft bovendien verboden
+  verder te gaan met het maken van twee extra ramen zonder toestemming.
+milestones: []
+ai_processed_at: '2026-12-18T07:26:41.067Z'
+ai_status: done
 ---
 
 Opnamerapport Handhaving

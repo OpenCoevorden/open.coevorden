@@ -1,9 +1,24 @@
 ---
-title: "31002-2018AY (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AY (Geanonimiseerd).pdf"
-s3_etag: "b71321433780aecd6dabbc45799236e0"
-date: 2026-12-18
+title: 31002-2018AY (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AY (Geanonimiseerd).pdf
+s3_etag: b71321433780aecd6dabbc45799236e0
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Bouwkundig Ontwerp- en Adviesburo Heijnen stelde voor de herontwikkeling van
+  het voormalige waterschapsgebouw in Coevorden tot vijf appartementen een
+  energieprestatieberekening op, bestemd voor de gemeente Coevorden. De
+  berekende EPC is 0,39 en voldoet daarmee aan de nieuwbouweis van maximaal 0,4
+  volgens NEN 7120.
+milestones: []
+ai_processed_at: '2026-12-18T06:56:40.132Z'
+ai_status: done
 ---
 
 Bouwkundig Ontwerp- en Adviesburo Heijnen Kleine Veld 37 7751 BG Dalen Tel: 0524-553000 www.BOAHeijnen.n nfo @BOAHeijnen.nl

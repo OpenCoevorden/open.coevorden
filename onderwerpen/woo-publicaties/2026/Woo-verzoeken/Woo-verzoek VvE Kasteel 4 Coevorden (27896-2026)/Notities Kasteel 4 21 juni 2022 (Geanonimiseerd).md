@@ -1,9 +1,25 @@
 ---
-title: "Notities Kasteel 4 21 juni 2022 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Notities Kasteel 4 21 juni 2022 (Geanonimiseerd).pdf"
-s3_etag: "27eedc3d64d14953d32602452a74af16"
-date: 2026-12-18
+title: Notities Kasteel 4 21 juni 2022 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Notities Kasteel 4 21 juni 2022 (Geanonimiseerd).pdf
+s3_etag: 27eedc3d64d14953d32602452a74af16
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het overleg gaat over de onvolledige aanvraag en bouwwerkzaamheden aan
+  Rijksmonument Kasteel 4, waarbij de overheid de eigenaar en diens betrokken
+  partijen aanspreekt op het behoud van het monument. De aanvraag wordt buiten
+  behandeling gesteld, er kan tot 15 juli 2022 een nieuwe aanvraag worden
+  ingediend en een monumentendeskundige moet eventuele schade vaststellen; bij
+  aantoonbare verslechtering kan aangifte worden gedaan.
+milestones: []
+ai_processed_at: '2026-12-18T07:29:02.723Z'
+ai_status: done
 ---
 
 Notities overleg Kasteel 4 15:00 21 juni 2022

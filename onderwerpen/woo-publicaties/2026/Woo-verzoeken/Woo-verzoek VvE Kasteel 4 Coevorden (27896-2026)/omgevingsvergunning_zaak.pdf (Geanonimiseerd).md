@@ -1,9 +1,26 @@
 ---
-title: "omgevingsvergunning_zaak.pdf (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/omgevingsvergunning_zaak.pdf (Geanonimiseerd).pdf"
-s3_etag: "c6da20576eeb5bbeb5509c7242ad3cbc"
-date: 2026-12-18
+title: omgevingsvergunning_zaak.pdf (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/omgevingsvergunning_zaak.pdf (Geanonimiseerd).pdf
+s3_etag: c6da20576eeb5bbeb5509c7242ad3cbc
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bijlage bij een omgevingsvergunning behandelt ontbrekende gegevens over
+  onderhoud en restauratie van een monumentaal gebouw, waaronder aangepaste
+  tekeningen, schadeopnames en werkomschrijvingen; de aanvrager verwijst
+  hiervoor naar bijgevoegde stukken. De kozijnen, boeien en goten blijven kleur
+  9010 en de buitenkleuren volgen de situatie bij aankoop in 2016; wegens
+  brandveiligheid worden de plafonds verlaagd en brandvertragend afgewerkt, na
+  overleg met de Rijksdienst voor het Cultureel Erfgoed.
+milestones: []
+ai_processed_at: '2026-12-18T07:42:52.291Z'
+ai_status: done
 ---
 
 BIJLAGE ontbrekende gegevens behorende bij de omgevingsvergunning zaak

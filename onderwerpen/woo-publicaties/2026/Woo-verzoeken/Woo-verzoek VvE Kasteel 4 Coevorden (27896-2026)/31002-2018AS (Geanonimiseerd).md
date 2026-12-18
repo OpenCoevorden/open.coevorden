@@ -1,9 +1,23 @@
 ---
-title: "31002-2018AS (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AS (Geanonimiseerd).pdf"
-s3_etag: "89d03829005fc4080df46b0e6a6968d1"
-date: 2026-12-18
+title: 31002-2018AS (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AS (Geanonimiseerd).pdf
+s3_etag: 89d03829005fc4080df46b0e6a6968d1
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document betreft een architectonische tekening van de herontwikkeling van
+  het voormalige waterschapsgebouw, in opdracht van Peter van Dijk uit
+  Coevorden. De tekening heeft betrekking op de vloeren van de eerste en tweede
+  verdieping en het dak.
+milestones: []
+ai_processed_at: '2026-12-18T06:54:25.751Z'
+ai_status: done
 ---
 
 vo

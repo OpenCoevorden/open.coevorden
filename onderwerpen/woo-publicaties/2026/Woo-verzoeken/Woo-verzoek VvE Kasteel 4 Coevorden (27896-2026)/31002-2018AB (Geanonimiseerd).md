@@ -1,9 +1,33 @@
 ---
-title: "31002-2018AB (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AB (Geanonimiseerd).pdf"
-s3_etag: "3623976097fbd787727c120d7836e454"
-date: 2026-12-18
+title: 31002-2018AB (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AB (Geanonimiseerd).pdf
+s3_etag: 3623976097fbd787727c120d7836e454
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Peter van Dijk Coevorden B.V. vroeg om het voormalige waterschapsgebouw aan
+  Kasteel 4 in Coevorden te renoveren en te herontwikkelen tot vijf
+  appartementen, wat afwijkt van het bestemmingsplan door onder meer bouwen
+  buiten het bouwvlak en overschrijding van de toegestane hoogte. Burgemeester
+  en wethouders van Coevorden concludeerden dat de afwijking kon worden
+  toegestaan: er is onvoldoende markt voor kantoren, het aantal woningen past
+  binnen het gemeentelijke woonplan en het bouwplan schaadt de omgeving niet
+  onevenredig.
+milestones:
+  - date: '2018-10-23'
+    event: >-
+      Aanvraag ingediend voor renovatie en herontwikkeling tot vijf
+      appartementen.
+  - date: '2019-02-21'
+    event: Besluit genomen om af te wijken van het bestemmingsplan.
+ai_processed_at: '2026-12-18T06:48:58.612Z'
+ai_status: done
 ---
 
 ARCHIEFEXEMPLAAR VERZONDEN £ +

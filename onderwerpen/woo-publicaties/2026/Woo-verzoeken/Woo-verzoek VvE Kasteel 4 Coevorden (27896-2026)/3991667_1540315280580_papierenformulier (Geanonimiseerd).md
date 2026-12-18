@@ -1,9 +1,25 @@
 ---
-title: "3991667_1540315280580_papierenformulier (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/3991667_1540315280580_papierenformulier (Geanonimiseerd).pdf"
-s3_etag: "b6326e7941d35574956b8a7d629d0f74"
-date: 2026-12-18
+title: 3991667_1540315280580_papierenformulier (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/3991667_1540315280580_papierenformulier (Geanonimiseerd).pdf
+s3_etag: b6326e7941d35574956b8a7d629d0f74
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Peter van Dijk Coevorden B.V. heeft bij de gemeente Coevorden een aanvraag
+  ingediend voor de herontwikkeling van het voormalige waterschapsgebouw aan
+  Kasteel 4A. Het plan betreft renovatie tot woningen, met een nieuwe
+  buitengevel en extra bouwlaag; de geraamde projectkosten bedragen €400.000.
+milestones:
+  - date: '2018-10-23'
+    event: Aanvraag omgevingsvergunning ingediend.
+ai_processed_at: '2026-12-18T07:15:07.203Z'
+ai_status: done
 ---
 
 Gegevens bevoegd gezag

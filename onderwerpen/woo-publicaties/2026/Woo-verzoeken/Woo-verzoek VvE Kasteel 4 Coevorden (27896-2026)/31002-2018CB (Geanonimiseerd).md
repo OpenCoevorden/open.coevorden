@@ -1,9 +1,22 @@
 ---
-title: "31002-2018CB (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018CB (Geanonimiseerd).pdf"
-s3_etag: "757b266a2678b239e111ae0054ba9a22"
-date: 2026-12-18
+title: 31002-2018CB (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018CB (Geanonimiseerd).pdf
+s3_etag: 757b266a2678b239e111ae0054ba9a22
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document betreft de gevels, doorsneden en materiaal- en kleurkeuzes voor
+  de herontwikkeling van het voormalige waterschapsgebouw. Opdrachtgever is
+  Peter van Dijk uit Coevorden; het betreft een bouwaanvraag.
+milestones: []
+ai_processed_at: '2026-12-18T07:03:20.374Z'
+ai_status: done
 ---
 
 Voorgevel

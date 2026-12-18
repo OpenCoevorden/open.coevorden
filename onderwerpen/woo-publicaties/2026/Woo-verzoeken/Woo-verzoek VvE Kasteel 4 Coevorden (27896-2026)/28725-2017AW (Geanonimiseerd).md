@@ -1,9 +1,25 @@
 ---
-title: "28725-2017AW (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AW (Geanonimiseerd).pdf"
-s3_etag: "fc7314795a50eb893733a6bdaf488793"
-date: 2026-12-18
+title: 28725-2017AW (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AW (Geanonimiseerd).pdf
+s3_etag: fc7314795a50eb893733a6bdaf488793
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Een verkeersbeleidsmedewerker van de gemeente Coevorden beoordeelt de
+  parkeerbehoefte voor de beoogde 10 appartementen aan Kasteel 4 en adviseert
+  daarnaast over fietsenstallingen. Voor de dure categorie zijn 16
+  autoparkeerplaatsen nodig, waarvan 3 voor bezoekers; met 16 plaatsen in de
+  parkeerkelder en 2 op eigen terrein voldoet de ontwikkelaar aan de
+  parkeernorm, en voor fietsen worden stallingen aanbevolen.
+milestones: []
+ai_processed_at: '2026-12-18T06:30:18.953Z'
+ai_status: done
 ---
 
 ((ggeeaannoonniimmiisseeeerrdd))

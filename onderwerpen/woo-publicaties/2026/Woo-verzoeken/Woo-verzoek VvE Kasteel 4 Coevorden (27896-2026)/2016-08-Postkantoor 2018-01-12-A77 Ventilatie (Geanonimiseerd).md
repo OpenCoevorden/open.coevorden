@@ -1,9 +1,22 @@
 ---
-title: "2016-08-Postkantoor 2018-01-12-A77 Ventilatie (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/2016-08-Postkantoor 2018-01-12-A77 Ventilatie (Geanonimiseerd).pdf"
-s3_etag: "3d91c0e54ed128969684cc28612a4874"
-date: 2026-12-18
+title: 2016-08-Postkantoor 2018-01-12-A77 Ventilatie (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/2016-08-Postkantoor 2018-01-12-A77 Ventilatie
+  (Geanonimiseerd).pdf
+s3_etag: 3d91c0e54ed128969684cc28612a4874
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwtekeningen van een nieuw gebouw, met een plattegrond
+  van de begane grond, de tweede verdieping en het dak.
+milestones: []
+ai_processed_at: '2026-12-18T06:10:57.471Z'
+ai_status: done
 ---
 
 8

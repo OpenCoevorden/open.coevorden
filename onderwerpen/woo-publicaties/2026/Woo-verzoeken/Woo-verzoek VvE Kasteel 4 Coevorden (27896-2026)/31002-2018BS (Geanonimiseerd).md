@@ -1,9 +1,25 @@
 ---
-title: "31002-2018BS (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018BS (Geanonimiseerd).pdf"
-s3_etag: "59cec7e37af53433ebbb9b27dae0dc70"
-date: 2026-12-18
+title: 31002-2018BS (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018BS (Geanonimiseerd).pdf
+s3_etag: 59cec7e37af53433ebbb9b27dae0dc70
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De welstands-/monumentencommissie van Coevorden beoordeelde het plan om het
+  voormalige waterschapsgebouw aan Kasteel 4 te renoveren en te herontwikkelen
+  tot vijf appartementen. Zij kon zich in hoofdlijnen vinden in het aangepaste
+  ontwerp, maar vroeg om verdere aanpassingen aan onder meer de gevels, de
+  bouwdelen en de oever; formeel luidde het advies voorlopig negatief omdat het
+  plan niet voldoet aan redelijke eisen van welstand.
+milestones: []
+ai_processed_at: '2026-12-18T07:01:02.539Z'
+ai_status: done
 ---
 
 Gemeente Coevorden

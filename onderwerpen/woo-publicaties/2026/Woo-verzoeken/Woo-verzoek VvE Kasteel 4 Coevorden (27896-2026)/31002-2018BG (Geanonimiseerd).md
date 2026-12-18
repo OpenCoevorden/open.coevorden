@@ -1,9 +1,27 @@
 ---
-title: "31002-2018BG (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018BG (Geanonimiseerd).pdf"
-s3_etag: "93a1163bc68d984dd6c48a82d752ebe2-2"
-date: 2026-12-18
+title: 31002-2018BG (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018BG (Geanonimiseerd).pdf
+s3_etag: 93a1163bc68d984dd6c48a82d752ebe2-2
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Dit document is de constructieve berekening van Goudstikker-de Vries B.V. voor
+  de herontwikkeling van het postkantoor in Coevorden tot appartementen, in
+  opdracht van Peter van Dijk Coevorden B.V. en op basis van tekeningen van ROOM
+  + SCHÄFER architecten. De berekening concludeert dat de constructie en
+  bestaande fundering in hoofdzaak voldoen; de balkonconstructie moet nog nader
+  worden uitgewerkt en brandwerende voorzieningen zijn vereist.
+milestones:
+  - date: '2019-02-21'
+    event: Besluit van B&W Coevorden (nr. 41 002/2018).
+ai_processed_at: '2026-12-18T06:57:50.781Z'
+ai_status: done
 ---
 
 VERZONDEN 2 | FEB 2019

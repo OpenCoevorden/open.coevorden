@@ -1,9 +1,25 @@
 ---
-title: "31002-2018CK (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018CK (Geanonimiseerd).pdf"
-s3_etag: "cae6dc34dffbd4a31bdf56b64ba8d028"
-date: 2026-12-18
+title: 31002-2018CK (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018CK (Geanonimiseerd).pdf
+s3_etag: cae6dc34dffbd4a31bdf56b64ba8d028
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het Oversticht adviseerde het college van B&W van Coevorden over de aanvraag
+  van Peter van Dijk Coevorden B.V. voor renovatie en herontwikkeling van het
+  voormalige waterschapsgebouw aan Kasteel 4. De welstands-/monumentencommissie
+  vond het plan met een platte dakopbouw en tekortkomingen in de gevels strijdig
+  met het beeldkwaliteitplan en schadelijk voor monumentale waarden; zij gaf een
+  negatief advies en ziet een gewijzigde aanvraag tegemoet.
+milestones: []
+ai_processed_at: '2026-12-18T07:05:38.255Z'
+ai_status: done
 ---
 
 Gemeente Coevorden

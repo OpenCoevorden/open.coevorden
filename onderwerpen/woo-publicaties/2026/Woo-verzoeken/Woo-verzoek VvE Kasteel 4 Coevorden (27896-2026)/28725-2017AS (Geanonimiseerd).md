@@ -1,9 +1,30 @@
 ---
-title: "28725-2017AS (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AS (Geanonimiseerd).pdf"
-s3_etag: "8827206f0599f76bbaf5961db2a0300a"
-date: 2026-12-18
+title: 28725-2017AS (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AS (Geanonimiseerd).pdf
+s3_etag: 8827206f0599f76bbaf5961db2a0300a
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden vraagt Peter van Dijk Coevorden B.V. om aanvullende
+  gegevens voor de omgevingsvergunning voor de renovatie en herontwikkeling van
+  het voormalige rijksmonumentale postkantoor aan Kasteel 4 tot vijf
+  appartementen, waaronder gegevens over ruimtelijke afwijking, sloop,
+  monumentenzorg en bouwkundige en technische aspecten. De beslistermijn is
+  opgeschort totdat de gegevens zijn ontvangen; als de aanvraag niet uiterlijk
+  13 februari 2018 compleet is, kan deze buiten behandeling worden gesteld.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag omgevingsvergunning ingediend.
+  - date: '2017-12-19'
+    event: Beslistermijn opgeschort wegens verzoek om aanvullende gegevens.
+ai_processed_at: '2026-12-18T06:29:02.072Z'
+ai_status: done
 ---
 
 Gemeente

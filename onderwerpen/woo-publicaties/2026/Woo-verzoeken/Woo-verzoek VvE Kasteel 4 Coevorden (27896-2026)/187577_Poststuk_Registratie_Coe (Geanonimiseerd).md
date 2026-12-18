@@ -1,9 +1,25 @@
 ---
-title: "187577_Poststuk_Registratie_Coe (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/187577_Poststuk_Registratie_Coe (Geanonimiseerd).pdf"
-s3_etag: "44771e0c9580064b9af10edbe841a2e3"
-date: 2026-12-18
+title: 187577_Poststuk_Registratie_Coe (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/187577_Poststuk_Registratie_Coe (Geanonimiseerd).pdf
+s3_etag: 44771e0c9580064b9af10edbe841a2e3
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De welstands-/monumentencommissie adviseert het college van Coevorden over de
+  renovatie en herontwikkeling van het voormalige rijksmonumentale postkantoor
+  aan Kasteel 4, waarbij onder meer de nieuwe entree, de middenrisaliet en de
+  achteraanbouw aandachtspunten zijn. De commissie vindt dat het plan de
+  monumentale waarden onaanvaardbaar aantast en niet voldoet aan redelijke eisen
+  van welstand, en ziet daarom graag een gewijzigde aanvraag tegemoet.
+milestones: []
+ai_processed_at: '2026-12-18T06:06:52.117Z'
+ai_status: done
 ---
 
 or) Het Oversticht pe oe ded

@@ -1,9 +1,28 @@
 ---
-title: "Verslag Bouwplaats bezoek Kasteel 4 Coevorden 21-02-2022 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Verslag Bouwplaats bezoek Kasteel 4 Coevorden 21-02-2022 (Geanonimiseerd).pdf"
-s3_etag: "82b391c38cbe984d4a6fa7c01656f392"
-date: 2026-12-18
+title: Verslag Bouwplaats bezoek Kasteel 4 Coevorden 21-02-2022 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Verslag Bouwplaats bezoek Kasteel 4 Coevorden 21-02-2022
+  (Geanonimiseerd).pdf
+s3_etag: 82b391c38cbe984d4a6fa7c01656f392
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het verslag beschrijft een bouwplaatsbezoek aan de restauratie van het
+  voormalige postkantoor aan Kasteel 4 in Coevorden, waarbij vertegenwoordigers
+  van de gemeente Coevorden, de Rijksdienst voor het Cultureel Erfgoed en Totaal
+  Groep Groningen betrokken waren. De RCE adviseert onder meer de gevel niet te
+  hydrofoberen of verder te stralen, passend voegwerk toe te passen, historische
+  kleuren te onderzoeken, ernstig beschadigde natuursteenblokken te vervangen,
+  monumentale dakpannen zoveel mogelijk terug te leggen en de smeedijzeren
+  muurankers te behandelen.
+milestones: []
+ai_processed_at: '2026-12-18T07:35:38.126Z'
+ai_status: done
 ---
 
 Bouwplaats bezoek Kasteel 4 Coevorden (Voormalig postkantoor).

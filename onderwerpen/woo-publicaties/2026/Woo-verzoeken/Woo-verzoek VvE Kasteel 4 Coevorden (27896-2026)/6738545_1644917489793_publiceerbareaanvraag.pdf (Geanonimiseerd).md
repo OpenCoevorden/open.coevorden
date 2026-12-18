@@ -1,9 +1,28 @@
 ---
-title: "6738545_1644917489793_publiceerbareaanvraag.pdf (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/6738545_1644917489793_publiceerbareaanvraag.pdf (Geanonimiseerd).pdf"
-s3_etag: "c9ad99476e24b2b715f990a512cff9a6"
-date: 2026-12-18
+title: 6738545_1644917489793_publiceerbareaanvraag.pdf (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/6738545_1644917489793_publiceerbareaanvraag.pdf
+  (Geanonimiseerd).pdf
+s3_etag: c9ad99476e24b2b715f990a512cff9a6
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De aanvraag betreft revisiestukken voor bouwwerkzaamheden aan het bestaande
+  pand aan Kasteel 4 in Coevorden, dat volgens de aanvraag momenteel als
+  postkantoor wordt gebruikt. De stukken zijn ingediend bij de gemeente
+  Coevorden; de bijlagen stonden in behandeling.
+milestones:
+  - date: '2022-02-15'
+    event: >-
+      Aanvraag omgevingsvergunning ingediend voor revisiestukken Kasteel 4,
+      Coevorden.
+ai_processed_at: '2026-12-18T07:16:26.585Z'
+ai_status: done
 ---
 
 Datum aanvraag: 15 februari 2022 _Aanvraagnummer: 6738545

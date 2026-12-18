@@ -1,9 +1,27 @@
 ---
-title: "NL-GM0109_MyLex_doc_15-035487-07 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Slenerweg 83-64 te Schoonoord (55604-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Slenerweg 83-64 te Schoonoord (55604-2026)/NL-GM0109_MyLex_doc_15-035487-07 (Geanonimiseerd).pdf"
-s3_etag: "748337d496ea28ab1620b5e4fb02d769"
-date: 2026-12-18
+title: NL-GM0109_MyLex_doc_15-035487-07 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Slenerweg 83-64 te Schoonoord (55604-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Slenerweg 83-64 te Schoonoord
+  (55604-2026)/NL-GM0109_MyLex_doc_15-035487-07 (Geanonimiseerd).pdf
+s3_etag: 748337d496ea28ab1620b5e4fb02d769
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het college van Coevorden stelde de gemeenteraad voor om de bestemmingsplannen
+  voor zeven recreatieparken gewijzigd vast te stellen, na behandeling van
+  zienswijzen van onder meer parkondernemers, bewoners en Gasunie; de plannen
+  regelen onder andere bestaande rechten en permanente bewoning, zonder nieuwe
+  woonbestemming. De raad werd ook gevraagd geen exploitatieplannen vast te
+  stellen en eerdere publicatie aan te vragen, terwijl een motie het college
+  opriep het beleid over permanente bewoning te herzien, bewonersinitiatieven
+  als pilots te ondersteunen en handhaving tijdelijk op te schorten.
+milestones: []
+ai_processed_at: '2026-12-18T07:56:25.670Z'
+ai_status: done
 ---
 
 Gemeente

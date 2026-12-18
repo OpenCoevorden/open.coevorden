@@ -1,9 +1,26 @@
 ---
-title: "tmp8F3F (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmp8F3F (Geanonimiseerd).pdf"
-s3_etag: "9031da43ccc600befecf076cbc37952b"
-date: 2026-12-18
+title: tmp8F3F (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmp8F3F (Geanonimiseerd).pdf
+s3_etag: 9031da43ccc600befecf076cbc37952b
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden, de architect en betrokken uitvoerders bespreken de
+  detaillering van nieuwe buitenkozijnen voor het voormalige postkantoor aan
+  Kasteel 4, waarbij ook deskundigheid van de Rijksdienst voor het Cultureel
+  Erfgoed wordt betrokken. De kozijnen mogen pas worden gemaakt en geplaatst na
+  een positief advies van de monumentencommissie; daarvoor moet een
+  detailtekening of profielvoorbeeld ter beoordeling worden ingediend en bij
+  akkoord aan de vergunning worden toegevoegd.
+milestones: []
+ai_processed_at: '2026-12-18T07:46:25.289Z'
+ai_status: done
 ---
 
 (geanonimiseerd) (geanonimiseerd)

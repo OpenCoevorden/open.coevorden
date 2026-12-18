@@ -1,9 +1,35 @@
 ---
-title: "31002-2018BL (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018BL (Geanonimiseerd).pdf"
-s3_etag: "b62b0336685bfa2a22b2634932232771"
-date: 2026-12-18
+title: 31002-2018BL (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018BL (Geanonimiseerd).pdf
+s3_etag: b62b0336685bfa2a22b2634932232771
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het Oversticht beoordeelde het plan van Peter van Dijk Coevorden B.V. voor de
+  renovatie en herontwikkeling van het voormalige waterschapsgebouw aan Kasteel
+  4 in Coevorden tot vijf appartementen. Het plan voldoet aan de welstandseisen,
+  met als aandachtspunten dat de kademuur als groen talud wordt aangepast en bij
+  de definitieve aanvraag de aangepaste tekening en een steenmonster worden
+  ingediend.
+milestones:
+  - date: '2017-09-25'
+    event: Principe-uitspraak
+  - date: '2017-12-15'
+    event: Welstandsadviesaanvraag ingekomen
+  - date: '2018-04-12'
+    event: Definitieve uitspraak welstands-/monumentencommissie
+  - date: '2018-10-01'
+    event: Principe-uitspraak
+  - date: '2018-10-22'
+    event: Tweede principe-uitspraak
+ai_processed_at: '2026-12-18T06:59:45.860Z'
+ai_status: done
 ---
 
 HET OVERSTICHT

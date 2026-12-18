@@ -1,9 +1,24 @@
 ---
-title: "31002-2018AN (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AN (Geanonimiseerd).pdf"
-s3_etag: "0f9b2aae9b8359afd9e6d61e6f449c11"
-date: 2026-12-18
+title: 31002-2018AN (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AN (Geanonimiseerd).pdf
+s3_etag: 0f9b2aae9b8359afd9e6d61e6f449c11
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bouwtekening toont de nieuwe gevels en doorsneden voor de herontwikkeling
+  van het voormalige waterschapsgebouw in Coevorden, met onder meer materiaal-
+  en kleurkeuzes zoals genuanceerd bruine gevelsteen, hardsteen, hout en
+  antracietgrijze onderdelen. De opdrachtgever is Peter van Dijk uit Coevorden;
+  de tekening is opgesteld voor de fase bouwaanvraag.
+milestones: []
+ai_processed_at: '2026-12-18T06:51:55.423Z'
+ai_status: done
 ---
 
 Zeken gevel

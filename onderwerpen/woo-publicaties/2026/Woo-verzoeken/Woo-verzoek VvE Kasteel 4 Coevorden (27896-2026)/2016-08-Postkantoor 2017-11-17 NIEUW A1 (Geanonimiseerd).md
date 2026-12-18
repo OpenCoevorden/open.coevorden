@@ -1,9 +1,24 @@
 ---
-title: "2016-08-Postkantoor 2017-11-17 NIEUW A1 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/2016-08-Postkantoor 2017-11-17 NIEUW A1 (Geanonimiseerd).pdf"
-s3_etag: "586d87714bb0153df9d405e2699da508"
-date: 2026-12-18
+title: 2016-08-Postkantoor 2017-11-17 NIEUW A1 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/2016-08-Postkantoor 2017-11-17 NIEUW A1 (Geanonimiseerd).pdf
+s3_etag: 586d87714bb0153df9d405e2699da508
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwtekeningen en technische plannen voor de ontwikkeling
+  en verbouwing van het voormalige postkantoor in Coevorden, waaronder
+  plattegronden, gevels, doorsneden, riolering en materiaalkeuzes. De plannen
+  zijn opgesteld door een ontwerp- en bouwadviesbureau voor een geanonimiseerde
+  opdrachtgever en maken deel uit van een bouwaanvraag.
+milestones: []
+ai_processed_at: '2026-12-18T06:08:38.871Z'
+ai_status: done
 ---
 
 (geanonimiseerd) (geanonimiseerd) (geanonimiseerd) (geanonimiseerd)

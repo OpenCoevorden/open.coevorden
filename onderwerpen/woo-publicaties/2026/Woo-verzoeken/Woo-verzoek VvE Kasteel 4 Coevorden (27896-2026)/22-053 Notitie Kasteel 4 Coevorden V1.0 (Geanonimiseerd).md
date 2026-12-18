@@ -1,9 +1,25 @@
 ---
-title: "22-053 Notitie Kasteel 4 Coevorden V1.0 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/22-053 Notitie Kasteel 4 Coevorden V1.0 (Geanonimiseerd).pdf"
-s3_etag: "c302b5f28681b2822eab63e65b7bd563"
-date: 2026-12-18
+title: 22-053 Notitie Kasteel 4 Coevorden V1.0 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/22-053 Notitie Kasteel 4 Coevorden V1.0 (Geanonimiseerd).pdf
+s3_etag: c302b5f28681b2822eab63e65b7bd563
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Totaal Groep Groningen heeft Brandveiligheidsadvies Nederland (BVAN)
+  ingeschakeld voor een uitvoeringscontrole bij de verbouwing van het
+  rijksmonument aan Kasteel 4 in Coevorden tot appartementen. De visuele
+  inspectie bracht aandachtspunten aan het licht voor de brandwerendheid van
+  wanden, aansluitingen, lateien, schouw en schachten, en voor de brandklasse
+  van de trapvloerbedekking.
+milestones: []
+ai_processed_at: '2026-12-18T06:19:33.481Z'
+ai_status: done
 ---
 
 Brandveiligheidsadvies Nederland

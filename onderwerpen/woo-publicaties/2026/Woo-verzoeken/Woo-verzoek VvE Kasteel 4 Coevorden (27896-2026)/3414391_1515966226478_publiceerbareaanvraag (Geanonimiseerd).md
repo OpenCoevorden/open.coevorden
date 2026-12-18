@@ -1,9 +1,28 @@
 ---
-title: "3414391_1515966226478_publiceerbareaanvraag (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/3414391_1515966226478_publiceerbareaanvraag (Geanonimiseerd).pdf"
-s3_etag: "07fc30387cbc3229eed4079d757e65b3"
-date: 2026-12-18
+title: 3414391_1515966226478_publiceerbareaanvraag (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/3414391_1515966226478_publiceerbareaanvraag (Geanonimiseerd).pdf
+s3_etag: 07fc30387cbc3229eed4079d757e65b3
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De aanvraag betreft de renovatie van het voormalige postkantoor aan de Kasteel
+  4 in Coevorden, waarbij het gebouw behouden blijft en wordt verbouwd tot
+  appartementen. De aanvrager vraagt de gemeente Coevorden om toestemming voor
+  de bouwwerkzaamheden en afwijking van de ruimtelijke regels voor de
+  woonbestemming in een beschermd stadsgezicht.
+milestones:
+  - date: '2018-01-14'
+    event: >-
+      Aanvraag ingediend voor renovatie van het voormalige postkantoor in
+      Coevorden.
+ai_processed_at: '2026-12-18T07:14:46.007Z'
+ai_status: done
 ---
 
 Gegevens bevoegd gezag

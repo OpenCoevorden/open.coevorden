@@ -1,9 +1,26 @@
 ---
-title: "31002-2018EE (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018EE (Geanonimiseerd).pdf"
-s3_etag: "36e104c85f379f08501c5ddc3282f98c"
-date: 2026-12-18
+title: 31002-2018EE (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018EE (Geanonimiseerd).pdf
+s3_etag: 36e104c85f379f08501c5ddc3282f98c
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden en architectenbureau ROOM + SCHÄFER bespreken de
+  ontbrekende stukken voor de vergunningaanvraag voor de herontwikkeling van het
+  voormalige waterschapsgebouw tot woningen. Integrale toegankelijkheidsgegevens
+  zijn niet nodig voor het private woongebouw; brandveiligheid wordt verder
+  beoordeeld en bouwplaatsinrichting en bescherming van de naastgelegen
+  rijksmonumenten kunnen als vergunningsvoorwaarden worden opgenomen, waarna de
+  architect de aanvullingen uiterlijk 1 februari zou aanleveren.
+milestones: []
+ai_processed_at: '2026-12-18T07:12:07.419Z'
+ai_status: done
 ---
 
 Van: EN <erensarchitecten.nl> (geanonimiseerd) (geanonimiseerd) (geanonimiseerd) (geanonimiseerd)

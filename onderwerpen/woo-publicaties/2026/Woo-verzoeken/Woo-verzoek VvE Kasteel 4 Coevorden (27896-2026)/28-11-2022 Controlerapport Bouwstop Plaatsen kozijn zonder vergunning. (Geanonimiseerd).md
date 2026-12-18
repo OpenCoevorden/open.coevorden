@@ -1,9 +1,27 @@
 ---
-title: "28-11-2022 Controlerapport Bouwstop Plaatsen kozijn zonder vergunning. (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28-11-2022 Controlerapport Bouwstop Plaatsen kozijn zonder vergunning. (Geanonimiseerd).pdf"
-s3_etag: "409bd5273e450dd2e3d21a92e2dfdf8f"
-date: 2026-12-18
+title: >-
+  28-11-2022 Controlerapport Bouwstop Plaatsen kozijn zonder vergunning.
+  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28-11-2022 Controlerapport Bouwstop Plaatsen kozijn zonder
+  vergunning. (Geanonimiseerd).pdf
+s3_etag: 409bd5273e450dd2e3d21a92e2dfdf8f
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden constateerde bij Kasteel 4 dat Peter van Dijk Projects &
+  Investments kozijnen in de gevel had laten plaatsen zonder omgevingsvergunning
+  en het pand in gebruik had genomen zonder dit gereed te melden; de eigenaar is
+  volgens het rapport de Vereniging van Eigenaren. De toezichthouder adviseerde
+  de werkzaamheden volledig stil te leggen.
+milestones: []
+ai_processed_at: '2026-12-18T06:21:18.726Z'
+ai_status: done
 ---
 
 Gemeente

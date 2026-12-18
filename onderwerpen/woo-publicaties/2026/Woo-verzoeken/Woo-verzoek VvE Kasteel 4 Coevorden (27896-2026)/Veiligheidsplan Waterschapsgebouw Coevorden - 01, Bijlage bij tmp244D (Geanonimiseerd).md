@@ -1,9 +1,28 @@
 ---
-title: "Veiligheidsplan Waterschapsgebouw Coevorden - 01, Bijlage bij tmp244D (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Veiligheidsplan Waterschapsgebouw Coevorden - 01, Bijlage bij tmp244D (Geanonimiseerd).pdf"
-s3_etag: "3434ae622d69926957ce82848f08c0ba"
-date: 2026-12-18
+title: >-
+  Veiligheidsplan Waterschapsgebouw Coevorden - 01, Bijlage bij tmp244D
+  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Veiligheidsplan Waterschapsgebouw Coevorden - 01, Bijlage bij
+  tmp244D (Geanonimiseerd).pdf
+s3_etag: 3434ae622d69926957ce82848f08c0ba
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het veiligheidsplan betreft de verbouwing van het voormalige waterschapsgebouw
+  aan Kasteel 4 in Coevorden door vergunninghouder Peter van Dijk Coevorden BV
+  en aannemer Totaal Groep Groningen. Het beschrijft maatregelen om de omgeving
+  en derden te beschermen, waaronder steigers rond het pand, afzettingen bij
+  kraangebruik en werktijden van 07.00 tot 19.00 uur; een goedkeuringsuitkomst
+  is niet vermeld.
+milestones: []
+ai_processed_at: '2026-12-18T07:35:12.290Z'
+ai_status: done
 ---
 
 Veiligheidsplan

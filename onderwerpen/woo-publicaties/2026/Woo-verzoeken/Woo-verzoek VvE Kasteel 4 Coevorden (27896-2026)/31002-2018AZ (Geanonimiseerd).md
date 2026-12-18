@@ -1,9 +1,23 @@
 ---
-title: "31002-2018AZ (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AZ (Geanonimiseerd).pdf"
-s3_etag: "bc733698ef7262ccee50bca58ad4715b"
-date: 2026-12-18
+title: 31002-2018AZ (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AZ (Geanonimiseerd).pdf
+s3_etag: bc733698ef7262ccee50bca58ad4715b
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een documentenlijst van Goudstikker | de Vries voor de
+  ontwikkeling van een waterschapsgebouw in Coevorden, in het kader van een
+  aanvraag omgevingsvergunning. De lijst vermeldt definitieve
+  constructietekeningen en een statische berekening, gedateerd 16 januari 2019.
+milestones: []
+ai_processed_at: '2026-12-18T06:56:57.391Z'
+ai_status: done
 ---
 
 Emmen

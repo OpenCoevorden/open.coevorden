@@ -1,9 +1,26 @@
 ---
-title: "tmpF81 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmpF81 (Geanonimiseerd).pdf"
-s3_etag: "56baaca8ed011dd6e722966c12925533"
-date: 2026-12-18
+title: tmpF81 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmpF81 (Geanonimiseerd).pdf
+s3_etag: 56baaca8ed011dd6e722966c12925533
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De architect en aannemer willen de nieuwe buitenkozijnen van het voormalige
+  postkantoor aan Kasteel 4 in Coevorden detailleren met advies van een
+  erfgoeddeskundige, met aandacht voor zowel de monumentale waarde als de
+  woonfunctie. De gemeente Coevorden vraagt of de voorgestelde uitwerking
+  afwijkt van de vergunning; zo ja, dan moeten detailtekeningen via de
+  klantmanager aan de monumentencommissie worden voorgelegd, en er is nog geen
+  besluit genomen.
+milestones: []
+ai_processed_at: '2026-12-18T07:51:35.741Z'
+ai_status: done
 ---
 
 (geanonimiseerd) (geanonimiseerd) Van: MM @rensarchitecten.nl>

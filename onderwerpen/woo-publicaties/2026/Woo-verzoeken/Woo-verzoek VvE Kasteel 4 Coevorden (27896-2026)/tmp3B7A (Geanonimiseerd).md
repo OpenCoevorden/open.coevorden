@@ -1,9 +1,28 @@
 ---
-title: "tmp3B7A (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmp3B7A (Geanonimiseerd).pdf"
-s3_etag: "7c9b1a82133d12d82382ebf28d98e545"
-date: 2026-12-18
+title: tmp3B7A (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmp3B7A (Geanonimiseerd).pdf
+s3_etag: 7c9b1a82133d12d82382ebf28d98e545
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Totaal Groep Groningen B.V. stuurde een aangepaste versie van het
+  veiligheidsplan voor de verbouwing van het voormalige waterschapsgebouw aan
+  Kasteel 4 in Coevorden, waarvoor Peter van Dijk Coevorden B.V.
+  vergunninghouder is. De wijzigingen betreffen de verplaatsing van de bouwkeet
+  en materiaalopslag en de toevoeging van een tandheugellift op de
+  bouwplaatstekening; het plan beschrijft daarnaast maatregelen om de bouw
+  veilig uit te voeren.
+milestones:
+  - date: '2020-04-21'
+    event: Aangepaste versie van het veiligheidsplan ingediend.
+ai_processed_at: '2026-12-18T07:44:41.928Z'
+ai_status: done
 ---
 
 (geanonimiseerd) Van: BM e:otaalgroepgroningen. nl Verzonden: 21-04-2020 08:33

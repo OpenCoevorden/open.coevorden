@@ -1,9 +1,25 @@
 ---
-title: "6738545_1654256151398_advies_tbv_verzakking_uitbouw.pdf (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/6738545_1654256151398_advies_tbv_verzakking_uitbouw.pdf (Geanonimiseerd).pdf"
-s3_etag: "acc82066134f359adb1d55bfb64b6e6a"
-date: 2026-12-18
+title: 6738545_1654256151398_advies_tbv_verzakking_uitbouw.pdf (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/6738545_1654256151398_advies_tbv_verzakking_uitbouw.pdf
+  (Geanonimiseerd).pdf
+s3_etag: acc82066134f359adb1d55bfb64b6e6a
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bouwtechnische tekeningen van ingenieursbureau Goudstikker-de Vries B.V.
+  beschrijven werkzaamheden aan de entree en kruipruimte van een gebouw,
+  waaronder drie boorpalen, een betonbalk van 300 × 300 mm en het vullen van de
+  kruipruimte en een opening met schuimbeton. Ook staat aangegeven dat de houten
+  balken blijven zitten.
+milestones: []
+ai_processed_at: '2026-12-18T07:16:47.458Z'
+ai_status: done
 ---
 
 hdd

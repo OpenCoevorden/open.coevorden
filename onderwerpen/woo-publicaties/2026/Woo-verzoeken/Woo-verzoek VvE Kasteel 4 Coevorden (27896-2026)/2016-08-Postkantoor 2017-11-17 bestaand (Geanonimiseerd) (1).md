@@ -1,9 +1,24 @@
 ---
-title: "2016-08-Postkantoor 2017-11-17 bestaand (Geanonimiseerd) (1)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/2016-08-Postkantoor 2017-11-17 bestaand (Geanonimiseerd) (1).pdf"
-s3_etag: "ef37da0aeb59f3ec14cc1b6b774f941e"
-date: 2026-12-18
+title: 2016-08-Postkantoor 2017-11-17 bestaand (Geanonimiseerd) (1)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/2016-08-Postkantoor 2017-11-17 bestaand (Geanonimiseerd) (1).pdf
+s3_etag: ef37da0aeb59f3ec14cc1b6b774f941e
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwtekeningen van de bestaande situatie van het voormalige
+  postkantoor in Coevorden, waaronder plattegronden, doorsneden, perspectieven
+  en principedetails, als onderdeel van de ontwikkeling van het pand. De
+  tekeningen zijn opgesteld voor een bouwaanvraag; een besluit of uitkomst is
+  niet opgenomen.
+milestones: []
+ai_processed_at: '2026-12-18T06:09:04.401Z'
+ai_status: done
 ---
 
 vrdnms Fa cedams là 5

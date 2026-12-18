@@ -1,9 +1,29 @@
 ---
-title: "31002-2018DZ (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018DZ (Geanonimiseerd).pdf"
-s3_etag: "dd869af5dbf743bef7fa0773a7adaa9d"
-date: 2026-12-18
+title: 31002-2018DZ (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018DZ (Geanonimiseerd).pdf
+s3_etag: dd869af5dbf743bef7fa0773a7adaa9d
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Peter van Dijk Coevorden B.V., met Room + Schäfer architecten als betrokken
+  architectenbureau, diende bij de gemeente Coevorden een aanvulling in op
+  aanvraag 31002-2018 voor sloop in een beschermd stadsgezicht aan de
+  Kasteel-locatie in Coevorden, in verband met de verbouwing van het voormalige
+  waterschapspand. Het document bevat de aanvraag; een besluit of uitkomst is
+  niet vermeld.
+milestones:
+  - date: '2019-02-01'
+    event: >-
+      Aanvraag ingediend voor aanvulling op aanvraag 31002-2018 (slopen in
+      beschermd stadsgezicht).
+ai_processed_at: '2026-12-18T07:10:09.524Z'
+ai_status: done
 ---
 
 Datum aanvraag: 1 februari 2019

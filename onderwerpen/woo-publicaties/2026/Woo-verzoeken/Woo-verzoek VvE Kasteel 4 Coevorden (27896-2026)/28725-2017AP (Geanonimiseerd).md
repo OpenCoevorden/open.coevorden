@@ -1,9 +1,23 @@
 ---
-title: "28725-2017AP (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AP (Geanonimiseerd).pdf"
-s3_etag: "a019b02e5a4396534ba6a432b8a4f35c"
-date: 2026-12-18
+title: 28725-2017AP (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AP (Geanonimiseerd).pdf
+s3_etag: a019b02e5a4396534ba6a432b8a4f35c
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat een overzicht van historische venstertypen, waaronder
+  vijf-, vier- en driedelige vensters en Empire-schuiframen, gekoppeld aan
+  perioden vanaf de 18de eeuw tot en met de 20ste eeuw. Er worden geen betrokken
+  partijen of uitkomst genoemd.
+milestones: []
+ai_processed_at: '2026-12-18T06:27:55.556Z'
+ai_status: done
 ---
 
 2 1 FEB 201821

@@ -1,9 +1,25 @@
 ---
-title: "28725-2017DF (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017DF (Geanonimiseerd).pdf"
-s3_etag: "1708d5fa190a8895bd4a208935a2aa38"
-date: 2026-12-18
+title: 28725-2017DF (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017DF (Geanonimiseerd).pdf
+s3_etag: 1708d5fa190a8895bd4a208935a2aa38
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een bouwaanvraag met een bouwkundige tekening voor de
+  ontwikkeling van het postkantoor in Coevorden, gericht aan het college van
+  burgemeester en wethouders. De aanvrager is in de tekst geanonimiseerd; een
+  besluit of uitkomst staat er niet in.
+milestones:
+  - date: '2018-08-06'
+    event: Bouwaanvraag ingediend
+ai_processed_at: '2026-12-18T06:48:18.991Z'
+ai_status: done
 ---
 
 El ä

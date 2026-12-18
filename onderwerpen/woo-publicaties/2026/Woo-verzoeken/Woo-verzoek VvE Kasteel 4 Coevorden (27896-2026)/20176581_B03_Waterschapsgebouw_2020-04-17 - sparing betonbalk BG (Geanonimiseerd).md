@@ -1,9 +1,28 @@
 ---
-title: "20176581_B03_Waterschapsgebouw_2020-04-17 - sparing betonbalk BG (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/20176581_B03_Waterschapsgebouw_2020-04-17 - sparing betonbalk BG (Geanonimiseerd).pdf"
-s3_etag: "b49a3adb38116fef0ea27648bc0548be-2"
-date: 2026-12-18
+title: >-
+  20176581_B03_Waterschapsgebouw_2020-04-17 - sparing betonbalk BG
+  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/20176581_B03_Waterschapsgebouw_2020-04-17 - sparing betonbalk BG
+  (Geanonimiseerd).pdf
+s3_etag: b49a3adb38116fef0ea27648bc0548be-2
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat de constructieve berekening van Goudstikker-de Vries voor
+  het maken van een sparing in een bestaande betonbalk op de begane grond van
+  het Waterschapsgebouw in Coevorden, ten behoeve van een nieuwe lift;
+  opdrachtgever is Peter van Dijk Coevorden B.V. en architect is ROOM + SCHÄFER.
+  De berekening concludeert dat de balk en wapening voldoen met versterking door
+  twee UNP160-profielen, die tegen de bestaande kolommen worden bevestigd.
+milestones: []
+ai_processed_at: '2026-12-18T06:16:54.421Z'
+ai_status: done
 ---
 
 ALMERE

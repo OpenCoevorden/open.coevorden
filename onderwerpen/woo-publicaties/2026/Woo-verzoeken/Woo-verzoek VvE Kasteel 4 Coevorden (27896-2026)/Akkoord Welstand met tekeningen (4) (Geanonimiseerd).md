@@ -1,9 +1,24 @@
 ---
-title: "Akkoord Welstand met tekeningen (4) (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Akkoord Welstand met tekeningen (4) (Geanonimiseerd).pdf"
-s3_etag: "94902603d0d424569b3d462ad407ec74"
-date: 2026-12-18
+title: Akkoord Welstand met tekeningen (4) (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Akkoord Welstand met tekeningen (4) (Geanonimiseerd).pdf
+s3_etag: 94902603d0d424569b3d462ad407ec74
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het Oversticht beoordeelde het plan van Coevorden B.V., ontworpen door Room
+  ontwerp en bouwadvies, voor de renovatie en herontwikkeling van het voormalige
+  postkantoor aan Kasteel 4 in Coevorden tot vijf appartementen. Na aanpassing
+  van de entreepartij is het plan akkoord bevonden en voldoet het aan de
+  welstandseisen.
+milestones: []
+ai_processed_at: '2026-12-18T07:20:52.173Z'
+ai_status: done
 ---
 
 HET OVERSTICHT

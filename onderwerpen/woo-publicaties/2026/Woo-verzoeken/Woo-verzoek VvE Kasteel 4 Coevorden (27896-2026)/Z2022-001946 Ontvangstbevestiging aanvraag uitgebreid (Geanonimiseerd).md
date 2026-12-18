@@ -1,9 +1,28 @@
 ---
-title: "Z2022-001946 Ontvangstbevestiging aanvraag uitgebreid (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Z2022-001946 Ontvangstbevestiging aanvraag uitgebreid (Geanonimiseerd).pdf"
-s3_etag: "75844f877ce2736910734b115127326c"
-date: 2026-12-18
+title: Z2022-001946 Ontvangstbevestiging aanvraag uitgebreid (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Z2022-001946 Ontvangstbevestiging aanvraag uitgebreid
+  (Geanonimiseerd).pdf
+s3_etag: 75844f877ce2736910734b115127326c
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden bevestigt aan Peter van Dijk Coevorden B.V. de ontvangst
+  van een aanvraag voor werkzaamheden aan een monument aan Kasteel 4 in
+  Coevorden. De aanvraag wordt behandeld via de uitgebreide
+  voorbereidingsprocedure; er is nog geen besluit genomen.
+milestones:
+  - date: '2022-02-15'
+    event: >-
+      Aanvraag omgevingsvergunning ingediend voor werkzaamheden aan het monument
+      op Kasteel 4 te Coevorden.
+ai_processed_at: '2026-12-18T07:39:10.915Z'
+ai_status: done
 ---
 
 FD Gemeente Postadres:

@@ -1,9 +1,28 @@
 ---
-title: "3320517_1510935626071_publiceerbareaanvraag (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/3320517_1510935626071_publiceerbareaanvraag (Geanonimiseerd).pdf"
-s3_etag: "85079cb2a94a574f061236194b0d1db9"
-date: 2026-12-18
+title: 3320517_1510935626071_publiceerbareaanvraag (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/3320517_1510935626071_publiceerbareaanvraag (Geanonimiseerd).pdf
+s3_etag: 85079cb2a94a574f061236194b0d1db9
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De aanvraag betreft de herontwikkeling van het voormalige postkantoor aan
+  Kasteel 4 in Coevorden, een beschermd gemeentelijk monument, tot vijf
+  appartementen, met werkzaamheden aan onder meer daken, gevels, kozijnen,
+  constructie en interieur. De aanvraag is ingediend bij de gemeente Coevorden;
+  in het document staat geen besluit over de vergunning.
+milestones:
+  - date: '2017-11-17'
+    event: >-
+      Aanvraag ingediend voor renovatie van het voormalige postkantoor tot vijf
+      appartementen.
+ai_processed_at: '2026-12-18T07:14:08.403Z'
+ai_status: done
 ---
 
 Referentienummer Datum ontvangst

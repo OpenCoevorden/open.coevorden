@@ -1,9 +1,23 @@
 ---
-title: "31002-2018EB (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018EB (Geanonimiseerd).pdf"
-s3_etag: "550d02bea1c483a933a51a0e8eb19321"
-date: 2026-12-18
+title: 31002-2018EB (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018EB (Geanonimiseerd).pdf
+s3_etag: 550d02bea1c483a933a51a0e8eb19321
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stuurde Peter Van Dijk van Projects & Investments een
+  planschadeovereenkomst voor de vergunning van het waterschapsgebouw aan
+  Kasteel 4 in Coevorden. Van Dijk stemde per e-mail in en gaf aan de
+  overeenkomst na zijn vakantie te ondertekenen.
+milestones: []
+ai_processed_at: '2026-12-18T07:10:51.926Z'
+ai_status: done
 ---
 
 Van: Peter Van Dijk Projects & Investments | NN <

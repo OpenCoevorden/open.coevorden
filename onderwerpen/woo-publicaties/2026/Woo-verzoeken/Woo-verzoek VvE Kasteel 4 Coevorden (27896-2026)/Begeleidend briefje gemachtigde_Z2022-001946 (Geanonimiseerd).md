@@ -1,9 +1,24 @@
 ---
-title: "Begeleidend briefje gemachtigde_Z2022-001946 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Begeleidend briefje gemachtigde_Z2022-001946 (Geanonimiseerd).pdf"
-s3_etag: "f224407ea9250bef129b3eb142861980"
-date: 2026-12-18
+title: Begeleidend briefje gemachtigde_Z2022-001946 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Begeleidend briefje gemachtigde_Z2022-001946 (Geanonimiseerd).pdf
+s3_etag: f224407ea9250bef129b3eb142861980
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stuurt gemachtigde pdb/design B.V. ter kennisneming een
+  kopie van een brief in verband met omgevingsvergunningaanvraag OLO-nummer
+  6738545.
+milestones:
+  - date: '2022-02-15'
+    event: Aanvraag ingediend
+ai_processed_at: '2026-12-18T07:21:53.108Z'
+ai_status: done
 ---
 
 Postadres:

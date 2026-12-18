@@ -1,9 +1,27 @@
 ---
-title: "_$T_e6bd5429-d047-4b88-8aff-ed90d20cff64 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/_$T_e6bd5429-d047-4b88-8aff-ed90d20cff64 (Geanonimiseerd).pdf"
-s3_etag: "357821b803f07419df6d57afa66cb63c"
-date: 2026-12-18
+title: _$T_e6bd5429-d047-4b88-8aff-ed90d20cff64 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/_$T_e6bd5429-d047-4b88-8aff-ed90d20cff64 (Geanonimiseerd).pdf
+s3_etag: 357821b803f07419df6d57afa66cb63c
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden is voornemens een omgevingsvergunning te verlenen voor
+  de renovatie en herontwikkeling van het rijksmonumentale voormalige
+  postkantoor aan Kasteel 4 tot vijf appartementen. Het ontwerpbesluit lag ter
+  inzage en belanghebbenden konden zienswijzen indienen.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag omgevingsvergunning ontvangen
+  - date: '2018-03-06'
+    event: Ontwerpbesluit tot verlening omgevingsvergunning ter inzage gelegd
+ai_processed_at: '2026-12-18T07:40:37.642Z'
+ai_status: done
 ---
 
 KENNISGEVING

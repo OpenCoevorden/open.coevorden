@@ -1,9 +1,23 @@
 ---
-title: "28725-2017CL (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CL (Geanonimiseerd).pdf"
-s3_etag: "934575b3f821f023e7dc05dd5ffb30d6"
-date: 2026-12-18
+title: 28725-2017CL (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CL (Geanonimiseerd).pdf
+s3_etag: 934575b3f821f023e7dc05dd5ffb30d6
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Dit document bevat bouwtekeningen en een overzicht van de gebruiksoppervlakten
+  voor de ontwikkeling van het postkantoor in Coevorden. De opdrachtgever is
+  Coevorden; de tekeningen tonen de nieuwe indeling van de kelder, begane grond
+  en verdiepingen.
+milestones: []
+ai_processed_at: '2026-12-18T06:41:39.513Z'
+ai_status: done
 ---
 
 de

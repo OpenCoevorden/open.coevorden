@@ -1,9 +1,24 @@
 ---
-title: "tmp244D (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmp244D (Geanonimiseerd).pdf"
-s3_etag: "3ab3a8eac9527cc2e08a78c2dbc78113"
-date: 2026-12-18
+title: tmp244D (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmp244D (Geanonimiseerd).pdf
+s3_etag: 3ab3a8eac9527cc2e08a78c2dbc78113
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Totaal Groep Groningen B.V. informeert de gemeente Coevorden over een
+  aangepaste tekening bij het veiligheidsplan voor de verbouwing van het
+  voormalige waterschapsgebouw aan Kasteel 4. De bouwkeet en materiaalopslag
+  zijn verplaatst en een tandheugellift is toegevoegd; de tekst van het plan is
+  ongewijzigd.
+milestones: []
+ai_processed_at: '2026-12-18T07:43:16.724Z'
+ai_status: done
 ---
 
 Van: BM :otaalgroepgroningen.nl

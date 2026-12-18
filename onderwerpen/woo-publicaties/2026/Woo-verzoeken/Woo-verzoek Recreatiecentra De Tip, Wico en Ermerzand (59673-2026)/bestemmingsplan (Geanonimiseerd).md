@@ -1,9 +1,25 @@
 ---
-title: "bestemmingsplan (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)/bestemmingsplan (Geanonimiseerd).pdf"
-s3_etag: "767a45dda00dbd0f152c415d9ceed5b1"
-date: 2026-12-18
+title: bestemmingsplan (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - 'Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en
+  Ermerzand (59673-2026)/bestemmingsplan (Geanonimiseerd).pdf
+s3_etag: 767a45dda00dbd0f152c415d9ceed5b1
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stelde voor recreatiecentra De Tip, Wico en Ermerzand
+  een facetbestemmingsplan vast dat recreatiewoningen tot 80 m² toestaat, met
+  onder meer een minimale onderlinge afstand van 20 meter en een verbod op
+  permanente bewoning, behoudens aangewezen bestaande bewoners en hun
+  rechtsopvolgers. Na overleg met provinciale en andere instanties en een
+  inspraakronde zonder zienswijzen is het plan conform het ontwerp vastgesteld.
+milestones: []
+ai_processed_at: '2026-12-18T07:58:16.653Z'
+ai_status: done
 ---
 
 Gemeente

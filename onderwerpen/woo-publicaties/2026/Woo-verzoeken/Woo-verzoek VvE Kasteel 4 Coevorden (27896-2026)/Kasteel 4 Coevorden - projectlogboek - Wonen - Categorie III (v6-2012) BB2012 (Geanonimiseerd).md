@@ -1,9 +1,29 @@
 ---
-title: "Kasteel 4 Coevorden - projectlogboek - Wonen - Categorie III (v6-2012) BB2012 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Kasteel 4 Coevorden - projectlogboek - Wonen - Categorie III (v6-2012) BB2012 (Geanonimiseerd).pdf"
-s3_etag: "b2e2318e09d7093f203af5cac8af4330"
-date: 2026-12-18
+title: >-
+  Kasteel 4 Coevorden - projectlogboek - Wonen - Categorie III (v6-2012) BB2012
+  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Kasteel 4 Coevorden - projectlogboek - Wonen - Categorie III
+  (v6-2012) BB2012 (Geanonimiseerd).pdf
+s3_etag: b2e2318e09d7093f203af5cac8af4330
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een toezichtlogboek van de gemeente Coevorden voor een
+  woningbouwproject, met aantekeningen van bouwplaatsbezoeken en overleg met de
+  uitvoerende partijen en een specialist brandpreventie. De toezichthouder
+  bespreekt onder meer de eigendomsverhoudingen rond de achtertuin en grachtwal,
+  enigszins afwijkend metselwerk en het risico op waterinloop bij inpandige
+  balkons; een noodoverstort is voorgesteld, maar de architect wil die niet
+  toepassen.
+milestones: []
+ai_processed_at: '2026-12-18T07:28:12.412Z'
+ai_status: done
 ---
 
 Di Gemeente

@@ -1,9 +1,28 @@
 ---
-title: "31002-2018DX (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018DX (Geanonimiseerd).pdf"
-s3_etag: "3c26131bc0ab1251a2d5f5926730ed30"
-date: 2026-12-18
+title: 31002-2018DX (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018DX (Geanonimiseerd).pdf
+s3_etag: 3c26131bc0ab1251a2d5f5926730ed30
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden bevestigt de ontvangst van een aanvraag voor een
+  omgevingsvergunning voor de renovatie en herontwikkeling van het voormalige
+  waterschapsgebouw aan Kasteel 4 tot vijf appartementen. De aanvraag is
+  geregistreerd onder nummer 31002-2018 en wordt volgens de reguliere
+  voorbereidingsprocedure behandeld; er is nog geen inhoudelijk besluit genomen.
+milestones:
+  - date: '2018-10-23'
+    event: >-
+      Aanvraag omgevingsvergunning ingediend voor renovatie en herontwikkeling
+      naar vijf appartementen.
+ai_processed_at: '2026-12-18T07:09:30.045Z'
+ai_status: done
 ---
 
 ARCHIEFEKENPLAAR

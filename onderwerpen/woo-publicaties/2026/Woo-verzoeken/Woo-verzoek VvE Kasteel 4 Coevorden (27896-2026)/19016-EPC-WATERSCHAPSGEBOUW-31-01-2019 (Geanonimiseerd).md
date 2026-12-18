@@ -1,9 +1,25 @@
 ---
-title: "19016-EPC-WATERSCHAPSGEBOUW-31-01-2019 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/19016-EPC-WATERSCHAPSGEBOUW-31-01-2019 (Geanonimiseerd).pdf"
-s3_etag: "3512befc1dce136b9ea2632b76db55c4"
-date: 2026-12-18
+title: 19016-EPC-WATERSCHAPSGEBOUW-31-01-2019 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/19016-EPC-WATERSCHAPSGEBOUW-31-01-2019 (Geanonimiseerd).pdf
+s3_etag: 3512befc1dce136b9ea2632b76db55c4
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Bouwkundig Ontwerp- en Adviesburo Heijnen werkte voor de herontwikkeling van
+  het voormalige waterschapsgebouw in Coevorden tot vijf appartementen een
+  energieprestatieberekening uit; de gemeente adviseerde daarbij te toetsen aan
+  de nieuwbouweisen. Met onder meer een warmtepomp, balansventilatie en
+  zonnepanelen komt de berekende EPC uit op 0,39, waarmee het gebouw voldoet aan
+  de grenswaarde van 0,40.
+milestones: []
+ai_processed_at: '2026-12-18T06:07:24.603Z'
+ai_status: done
 ---
 
 Bouwkundig Ontwerp-

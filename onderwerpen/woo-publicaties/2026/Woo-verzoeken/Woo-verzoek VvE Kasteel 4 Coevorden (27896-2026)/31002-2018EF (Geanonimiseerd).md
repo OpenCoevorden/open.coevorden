@@ -1,9 +1,29 @@
 ---
-title: "31002-2018EF (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018EF (Geanonimiseerd).pdf"
-s3_etag: "976a8d31e450fad5aba5d3e6dc732b5d"
-date: 2026-12-18
+title: 31002-2018EF (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018EF (Geanonimiseerd).pdf
+s3_etag: 976a8d31e450fad5aba5d3e6dc732b5d
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Veiligheidsregio Drenthe beoordeelt de aanvraag omgevingsvergunning voor de
+  verbouwing van een kantoor naar appartementen aan Kasteel 4 in Coevorden.
+  Omdat het plan op meerdere punten niet voldoet aan het Bouwbesluit 2012,
+  adviseert de brandweer de vergunning niet te verlenen en het bouwplan aan te
+  passen, onder meer op het gebied van brandcompartimentering, vluchtroutes,
+  noodverlichting en rookmelders.
+milestones:
+  - date: '2018-01-23'
+    event: >-
+      Aanvraag omgevingsvergunning ingediend voor verbouw van kantoor naar
+      appartementen.
+ai_processed_at: '2026-12-18T07:12:31.849Z'
+ai_status: done
 ---
 
 NZ, BRANDWEER

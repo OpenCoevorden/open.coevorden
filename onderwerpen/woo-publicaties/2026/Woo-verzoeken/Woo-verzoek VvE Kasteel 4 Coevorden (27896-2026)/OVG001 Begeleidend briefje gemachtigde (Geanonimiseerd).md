@@ -1,9 +1,22 @@
 ---
-title: "OVG001 Begeleidend briefje gemachtigde (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/OVG001 Begeleidend briefje gemachtigde (Geanonimiseerd).pdf"
-s3_etag: "df167041e2dd9ba677c102266d778a01"
-date: 2026-12-18
+title: OVG001 Begeleidend briefje gemachtigde (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/OVG001 Begeleidend briefje gemachtigde (Geanonimiseerd).pdf
+s3_etag: df167041e2dd9ba677c102266d778a01
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stuurt Room Ontwerp en Bouwadvies op 21 februari 2019
+  een bijgevoegde kopie van een brief ter kennisneming. De brief is namens het
+  college van burgemeester en wethouders verzonden.
+milestones: []
+ai_processed_at: '2026-12-18T07:29:16.854Z'
+ai_status: done
 ---
 
 Postadres:

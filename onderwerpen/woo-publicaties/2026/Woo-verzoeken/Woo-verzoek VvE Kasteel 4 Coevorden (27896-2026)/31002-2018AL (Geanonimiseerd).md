@@ -1,9 +1,26 @@
 ---
-title: "31002-2018AL (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AL (Geanonimiseerd).pdf"
-s3_etag: "2e1b39e18bcaf1ecbe677bc7fc8ccd8e"
-date: 2026-12-18
+title: 31002-2018AL (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AL (Geanonimiseerd).pdf
+s3_etag: 2e1b39e18bcaf1ecbe677bc7fc8ccd8e
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwtekeningen van de kelder en begane grond voor de
+  herontwikkeling van het voormalige Waterschapsgebouw in Coevorden, in opdracht
+  van Peter van Dijk en opgesteld door Room + Schäfer architecten. De tekeningen
+  voor de bouwaanvraag zijn voorzien van een akkoordstempel van de gemeente
+  Coevorden.
+milestones:
+  - date: '2019-02-21'
+    event: Bouwtekeningen goedgekeurd en verzonden.
+ai_processed_at: '2026-12-18T06:50:56.718Z'
+ai_status: done
 ---
 
 jg nt

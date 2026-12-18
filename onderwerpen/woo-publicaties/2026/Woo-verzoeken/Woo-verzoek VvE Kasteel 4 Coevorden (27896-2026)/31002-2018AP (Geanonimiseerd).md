@@ -1,9 +1,25 @@
 ---
-title: "31002-2018AP (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AP (Geanonimiseerd).pdf"
-s3_etag: "c648a2b9c30efae719a53f852962f1c5"
-date: 2026-12-18
+title: 31002-2018AP (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AP (Geanonimiseerd).pdf
+s3_etag: c648a2b9c30efae719a53f852962f1c5
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwbesluitberekeningen voor de herontwikkeling van het
+  voormalige waterschapsgebouw, in opdracht van Peter van Dijk in Coevorden en
+  opgesteld door architectenbureau Room + Schafer. De berekeningen betreffen
+  onder meer gebruiks- en verblijfsoppervlakten, glas en ventilatie; de
+  gecontroleerde oppervlakteverhouding voldoet met 65% aan de eis van minimaal
+  55%.
+milestones: []
+ai_processed_at: '2026-12-18T06:52:48.400Z'
+ai_status: done
 ---
 
 EEE ee ON TO Even

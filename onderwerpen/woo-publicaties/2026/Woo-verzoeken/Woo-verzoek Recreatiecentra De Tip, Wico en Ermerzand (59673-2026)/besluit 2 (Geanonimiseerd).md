@@ -1,9 +1,23 @@
 ---
-title: "besluit 2 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)/besluit 2 (Geanonimiseerd).pdf"
-s3_etag: "8e5256217a77c8ba9e176110c6515841"
-date: 2026-12-18
+title: besluit 2 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - 'Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en
+  Ermerzand (59673-2026)/besluit 2 (Geanonimiseerd).pdf
+s3_etag: 8e5256217a77c8ba9e176110c6515841
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeenteraad van Coevorden stelde op voorstel van burgemeester en
+  wethouders het facetbestemmingsplan voor recreatiecentra De Tip, Wico en
+  Ermerzand vast conform het ontwerp. Tegen het ontwerp waren geen zienswijzen
+  ingediend.
+milestones: []
+ai_processed_at: '2026-12-18T07:57:55.780Z'
+ai_status: done
 ---
 
 gemeente

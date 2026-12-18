@@ -1,9 +1,29 @@
 ---
-title: "Kennisgeving definitief besluit (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Kennisgeving definitief besluit (Geanonimiseerd).pdf"
-s3_etag: "fcbb3981fb54235320c130a8f9b31051"
-date: 2026-12-18
+title: Kennisgeving definitief besluit (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Kennisgeving definitief besluit (Geanonimiseerd).pdf
+s3_etag: fcbb3981fb54235320c130a8f9b31051
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Burgemeester en wethouders van Coevorden hebben een omgevingsvergunning
+  verleend voor de renovatie en herontwikkeling van het rijksmonumentale
+  voormalige postkantoor aan Kasteel 4 tot vijf appartementen. De kennisgeving
+  is een rectificatie; belanghebbenden kunnen binnen zes weken beroep instellen
+  bij de Rechtbank Noord-Nederland en eventueel een voorlopige voorziening
+  aanvragen.
+milestones:
+  - date: '2018-08-06'
+    event: Omgevingsvergunning verleend; besluit verzonden.
+  - date: '2018-11-17'
+    event: Aanvraag ontvangen.
+ai_processed_at: '2026-12-18T07:28:46.362Z'
+ai_status: done
 ---
 
 KENNISGEVING

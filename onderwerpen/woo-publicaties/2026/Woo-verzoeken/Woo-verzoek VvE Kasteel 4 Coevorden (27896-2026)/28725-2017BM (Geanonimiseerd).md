@@ -1,9 +1,25 @@
 ---
-title: "28725-2017BM (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017BM (Geanonimiseerd).pdf"
-s3_etag: "fe6302e9592de8802de8b5f59845ee02-3"
-date: 2026-12-18
+title: 28725-2017BM (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017BM (Geanonimiseerd).pdf
+s3_etag: fe6302e9592de8802de8b5f59845ee02-3
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Dit bouwhistorisch onderzoek, uitgevoerd in opdracht van de huidige eigenaar
+  van het voormalige postkantoor aan het Kasteel 4 in Coevorden, brengt de
+  bouwgeschiedenis en monumentale waarden van het rijksmonument in kaart in
+  verband met de verbouwing tot appartementen. Het gebouw dateert grotendeels
+  uit 1892 en de uitbreiding uit 1923; het is grotendeels gaaf en heeft hoge
+  monumentale waarde, met aanbeveling om kleuronderzoek uit te voeren.
+milestones: []
+ai_processed_at: '2026-12-18T06:34:17.218Z'
+ai_status: done
 ---
 
 Het Postkantoor

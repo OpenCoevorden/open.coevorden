@@ -1,9 +1,26 @@
 ---
-title: "tmp7BD7 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmp7BD7 (Geanonimiseerd).pdf"
-s3_etag: "66ef07a75ef7e768ddaa62ba2f1b5b29"
-date: 2026-12-18
+title: tmp7BD7 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmp7BD7 (Geanonimiseerd).pdf
+s3_etag: 66ef07a75ef7e768ddaa62ba2f1b5b29
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Totaal Groep Groningen stuurde de gemeente Coevorden veiligheidsplannen voor
+  de verbouwing van het voormalige postkantoor en het voormalige
+  waterschapsgebouw aan Kasteel 4. Nadat de bouwinspecteur tekortkomingen had
+  benoemd, leverde de aannemer aangepaste plannen aan en lichtte toe dat per
+  gebouw een afzonderlijke tekening is gebruikt en dat de kraan- en hijszones
+  nog afhankelijk zijn van het gekozen kraantype; een goedkeuring blijkt niet
+  uit de correspondentie.
+milestones: []
+ai_processed_at: '2026-12-18T07:45:59.222Z'
+ai_status: done
 ---
 
 (geanonimiseerd) (geanonimiseerd)

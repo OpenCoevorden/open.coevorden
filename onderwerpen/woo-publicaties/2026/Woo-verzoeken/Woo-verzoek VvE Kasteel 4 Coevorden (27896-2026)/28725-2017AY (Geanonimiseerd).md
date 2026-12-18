@@ -1,9 +1,25 @@
 ---
-title: "28725-2017AY (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AY (Geanonimiseerd).pdf"
-s3_etag: "cbe5447ce87391848bf4422f0aedb168"
-date: 2026-12-18
+title: 28725-2017AY (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AY (Geanonimiseerd).pdf
+s3_etag: cbe5447ce87391848bf4422f0aedb168
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Een oud-collega adviseert de gemeente Coevorden bij de verbouwing van Kasteel
+  4 om de historische uitstraling te behouden, met aandacht voor dakpannen,
+  kozijnuitvoering en de toegankelijkheid van het balkon. De vergunningenmanager
+  antwoordt dat de dakpannen niet worden vernieuwd en dat dit in de definitieve
+  vergunning goed wordt vastgelegd; de kozijnen en balkonontsluiting worden nog
+  nader bekeken.
+milestones: []
+ai_processed_at: '2026-12-18T06:30:58.739Z'
+ai_status: done
 ---
 
 Van: nn

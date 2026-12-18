@@ -1,9 +1,26 @@
 ---
-title: "6738545_1654256226052_bouwhistorisch_rapport_postkantoor.pdf (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/6738545_1654256226052_bouwhistorisch_rapport_postkantoor.pdf (Geanonimiseerd).pdf"
-s3_etag: "8a8b4d528d97a8891e3ec791caefed7f-3"
-date: 2026-12-18
+title: 6738545_1654256226052_bouwhistorisch_rapport_postkantoor.pdf (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/6738545_1654256226052_bouwhistorisch_rapport_postkantoor.pdf
+  (Geanonimiseerd).pdf
+s3_etag: 8a8b4d528d97a8891e3ec791caefed7f-3
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een bouwhistorisch onderzoek naar het voormalige postkantoor
+  aan het Kasteel 4 in Coevorden, ontworpen door rijksbouwmeester C.H. Peters en
+  in opdracht van eigenaar Peter van Dijk onderzocht vanwege de voorgenomen
+  verbouwing tot appartementen. Het gebouw is grotendeels gaaf en heeft een hoge
+  monumentale waarde; het rapport beveelt onder meer aanvullend kleuronderzoek
+  aan.
+milestones: []
+ai_processed_at: '2026-12-18T07:19:47.645Z'
+ai_status: done
 ---
 
 Alle rechten voorbehouden. Niets uit deze uitgave mag worden

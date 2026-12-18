@@ -1,9 +1,26 @@
 ---
-title: "31002-2018ED (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018ED (Geanonimiseerd).pdf"
-s3_etag: "8202e35b014dcfd7773daa1af30033d3"
-date: 2026-12-18
+title: 31002-2018ED (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018ED (Geanonimiseerd).pdf
+s3_etag: 8202e35b014dcfd7773daa1af30033d3
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Bouwkundig adviesbureau Heijnen en architectenbureau Room + Schäfer bespreken
+  de brandveiligheid bij de herontwikkeling van het Waterschapsgebouw in
+  Coevorden aan de hand van een eerder advies van de Veiligheidsregio Drenthe.
+  Volgens de besproken beoordeling is geen brandoverslagberekening via de gevel
+  nodig vanwege het metselwerk of de betonnen balkonplaat; aangepaste
+  definitieve tekeningen worden nog ter beoordeling aan de veiligheidsregio
+  voorgelegd.
+milestones: []
+ai_processed_at: '2026-12-18T07:11:35.488Z'
+ai_status: done
 ---
 
 Van: ing. BE

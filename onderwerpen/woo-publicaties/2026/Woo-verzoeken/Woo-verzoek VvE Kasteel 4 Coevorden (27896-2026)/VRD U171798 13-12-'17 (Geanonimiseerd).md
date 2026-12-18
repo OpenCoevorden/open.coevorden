@@ -1,9 +1,26 @@
 ---
-title: "VRD U171798 13-12-'17 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/VRD U171798 13-12-'17 (Geanonimiseerd).pdf"
-s3_etag: "123e4c3b448cfd7d4e41505b06ef5bd4"
-date: 2026-12-18
+title: VRD U171798 13-12-'17 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/VRD U171798 13-12-'17 (Geanonimiseerd).pdf
+s3_etag: 123e4c3b448cfd7d4e41505b06ef5bd4
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Brandweer Drenthe adviseert over de aanvraag van Peter van Dijk Coevorden B.V.
+  om het voormalige postkantoor aan Kasteel 4 in Coevorden te verbouwen tot vijf
+  appartementen. Omdat het plan op meerdere punten niet voldoet aan de
+  brandveiligheidseisen van het Bouwbesluit 2012, adviseert de brandweer de
+  omgevingsvergunning niet te verlenen totdat het plan is aangepast.
+milestones:
+  - date: '2017-12-06'
+    event: Aanvraag omgevingsvergunning ingediend
+ai_processed_at: '2026-12-18T07:34:16.273Z'
+ai_status: done
 ---
 
 A, BRANDWEER

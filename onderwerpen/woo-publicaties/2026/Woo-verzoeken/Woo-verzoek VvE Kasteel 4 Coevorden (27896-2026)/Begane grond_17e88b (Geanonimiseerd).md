@@ -1,9 +1,24 @@
 ---
-title: "Begane grond_17e88b (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Begane grond_17e88b (Geanonimiseerd).pdf"
-s3_etag: "8efffb5621d476029d915c2aa6cc23e3"
-date: 2026-12-18
+title: Begane grond_17e88b (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Begane grond_17e88b (Geanonimiseerd).pdf
+s3_etag: 8efffb5621d476029d915c2aa6cc23e3
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het logboek van Phoenix BIO BV beschrijft bij project 45 App Coevorden twee
+  gecombineerde leidingdoorvoeringen door een massieve vloer, afgedicht met het
+  Oryx Grafite FR-systeem. Beide oplossingen zijn op 26 november 2020
+  goedgekeurd; het document vermeldt ook certificaten en bijbehorende
+  productdocumentatie.
+milestones: []
+ai_processed_at: '2026-12-18T07:21:29.019Z'
+ai_status: done
 ---
 
 LOGBOOK

@@ -1,9 +1,25 @@
 ---
-title: "28725-2017CN (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CN (Geanonimiseerd).pdf"
-s3_etag: "8e2df3209b05052895045c9cf3bc8cfc"
-date: 2026-12-18
+title: 28725-2017CN (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CN (Geanonimiseerd).pdf
+s3_etag: 8e2df3209b05052895045c9cf3bc8cfc
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwplannen voor de ontwikkeling en verbouwing van het
+  voormalige postkantoor in Coevorden, opgesteld door ROOM Ontwerp en
+  Bouwadvies. De plannen zijn bestemd voor een bouwaanvraag bij de gemeente
+  Coevorden; de overige betrokken partijen zijn in de tekst niet leesbaar.
+milestones:
+  - date: '2010-08-05'
+    event: Bouwaanvraag verzonden
+ai_processed_at: '2026-12-18T06:42:35.765Z'
+ai_status: done
 ---
 
 En we

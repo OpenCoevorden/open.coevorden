@@ -1,9 +1,29 @@
 ---
-title: "Brief toezending ondertekende PSO (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Brief toezending ondertekende PSO (Geanonimiseerd).pdf"
-s3_etag: "e3e10821fb86060d72671fd9c52f7ca8"
-date: 2026-12-18
+title: Brief toezending ondertekende PSO (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Brief toezending ondertekende PSO (Geanonimiseerd).pdf
+s3_etag: e3e10821fb86060d72671fd9c52f7ca8
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stuurt Peter van Dijk Coevorden B.V. de ondertekende
+  planschadeverhaalsovereenkomst voor de vergunning om het voormalige
+  waterschapsgebouw aan Kasteel 4 te renoveren en te herontwikkelen tot vijf
+  appartementen. De overeenkomst is ondertekend en aan de aanvrager toegezonden.
+milestones:
+  - date: '2018-10-23'
+    event: Aanvraag ingediend.
+  - date: '2019-02-21'
+    event: >-
+      Vergunning verleend voor renovatie en herontwikkeling van het voormalige
+      waterschapsgebouw naar vijf appartementen.
+ai_processed_at: '2026-12-18T07:25:24.269Z'
+ai_status: done
 ---
 
 FD Gemeente

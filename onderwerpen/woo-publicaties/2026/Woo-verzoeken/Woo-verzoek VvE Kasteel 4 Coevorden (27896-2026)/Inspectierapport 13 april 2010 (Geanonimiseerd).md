@@ -1,9 +1,24 @@
 ---
-title: "Inspectierapport 13 april 2010 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Inspectierapport 13 april 2010 (Geanonimiseerd).pdf"
-s3_etag: "f878075ae863ec98b0b19edfcb81c30d"
-date: 2026-12-18
+title: Inspectierapport 13 april 2010 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Inspectierapport 13 april 2010 (Geanonimiseerd).pdf
+s3_etag: f878075ae863ec98b0b19edfcb81c30d
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een hersteladviesrapport over de bouwkundige staat van een
+  woning, met inspectiepunten en aanbevelingen voor onder meer dak, gevels,
+  kozijnen, metselwerk en hemelwaterafvoer. De betrokken partijen zijn de
+  eigenaar/opdrachtgever en de inspecteur; het rapport brengt de benodigde
+  herstel- en onderhoudswerkzaamheden in kaart.
+milestones: []
+ai_processed_at: '2026-12-18T07:27:54.786Z'
+ai_status: done
 ---
 
 " aipuatQapuiaoxd

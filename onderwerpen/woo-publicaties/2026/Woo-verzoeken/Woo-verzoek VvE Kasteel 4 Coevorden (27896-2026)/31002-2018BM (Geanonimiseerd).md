@@ -1,9 +1,23 @@
 ---
-title: "31002-2018BM (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018BM (Geanonimiseerd).pdf"
-s3_etag: "5adf30e0037302054da28db6da757744"
-date: 2026-12-18
+title: 31002-2018BM (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018BM (Geanonimiseerd).pdf
+s3_etag: 5adf30e0037302054da28db6da757744
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat de kelder- en beganegrondplannen voor de herontwikkeling
+  van het voormalige waterschapsgebouw, als onderdeel van een bouwaanvraag. De
+  tekeningen zijn opgesteld door Room + Schafer architecten BNA in opdracht van
+  de opdrachtgever.
+milestones: []
+ai_processed_at: '2026-12-18T07:00:04.647Z'
+ai_status: done
 ---
 
 EN

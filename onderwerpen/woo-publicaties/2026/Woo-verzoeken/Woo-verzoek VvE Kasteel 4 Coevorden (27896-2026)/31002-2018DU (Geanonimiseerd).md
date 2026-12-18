@@ -1,9 +1,27 @@
 ---
-title: "31002-2018DU (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018DU (Geanonimiseerd).pdf"
-s3_etag: "7006958099f01480cec716925a4098ca"
-date: 2026-12-18
+title: 31002-2018DU (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018DU (Geanonimiseerd).pdf
+s3_etag: 7006958099f01480cec716925a4098ca
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden informeert Peter van Dijk Coevorden B.V. dat de aanvraag
+  om het voormalige waterschapsgebouw aan Kasteel 4 te renoveren en te
+  herontwikkelen tot vijf appartementen in strijd is met het bestemmingsplan,
+  maar ruimtelijk aanvaardbaar wordt geacht. De gemeente is bereid mee te werken
+  aan afwijking van het bestemmingsplan, mits de aanvrager de
+  planschadeverhaalsovereenkomst ondertekent en de verhoogde leges betaalt.
+milestones:
+  - date: '2018-10-23'
+    event: Aanvraag omgevingsvergunning ingediend
+ai_processed_at: '2026-12-18T07:08:28.631Z'
+ai_status: done
 ---
 
 Gemeente

@@ -1,9 +1,27 @@
 ---
-title: "27-06-2022 Wijzigingen Kasteel 4 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/27-06-2022 Wijzigingen Kasteel 4 (Geanonimiseerd).pdf"
-s3_etag: "1cb281ba3769941e6e456a6b359f3910"
-date: 2026-12-18
+title: 27-06-2022 Wijzigingen Kasteel 4 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/27-06-2022 Wijzigingen Kasteel 4 (Geanonimiseerd).pdf
+s3_etag: 1cb281ba3769941e6e456a6b359f3910
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document somt werkzaamheden aan een pand op die volgens de tekst zonder
+  Wabo-vergunning zijn uitgevoerd, waaronder gevel-, dak- en schoorsteenwerk en
+  wijzigingen aan muren, kozijnen en appartementenindelingen. Daarnaast worden
+  afwijkingen genoemd van de tekeningen en vergunning in zaak 28725-2017,
+  waarvoor op 6 augustus 2018 een besluit is genomen; betrokken partijen en een
+  inhoudelijke uitkomst worden niet vermeld.
+milestones:
+  - date: '2018-08-06'
+    event: Besluit in zaak 28725-2017
+ai_processed_at: '2026-12-18T06:20:49.071Z'
+ai_status: done
 ---
 
 Wabo activiteiten waar geen vergunning voor is maar wel is uitgevoerd:

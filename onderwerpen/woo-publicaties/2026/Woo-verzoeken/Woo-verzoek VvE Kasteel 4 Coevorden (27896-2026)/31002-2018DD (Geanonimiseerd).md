@@ -1,9 +1,25 @@
 ---
-title: "31002-2018DD (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018DD (Geanonimiseerd).pdf"
-s3_etag: "5cd71a888352be48c12a182850ffcdbc"
-date: 2026-12-18
+title: 31002-2018DD (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018DD (Geanonimiseerd).pdf
+s3_etag: 5cd71a888352be48c12a182850ffcdbc
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het Oversticht beoordeelde het vooroverleg voor de verbouwing van een
+  kantoorpand achter het monument aan Kasteel 4 in Coevorden tot appartementen,
+  ontworpen door Room; een uitbouw valt buiten het bouwblok en vereist nog een
+  procedure. De commissie kon het plan op basis van het aangeleverde materiaal
+  niet goed beoordelen vanwege vragen over de uitwerking en de relatie met het
+  monument, en vroeg de ontwerper om een toelichting.
+milestones: []
+ai_processed_at: '2026-12-18T07:07:30.747Z'
+ai_status: done
 ---
 
 HET OVERSTICHT

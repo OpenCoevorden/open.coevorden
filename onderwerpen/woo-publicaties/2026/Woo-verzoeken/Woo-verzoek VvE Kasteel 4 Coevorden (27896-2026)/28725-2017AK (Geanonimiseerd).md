@@ -1,9 +1,23 @@
 ---
-title: "28725-2017AK (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AK (Geanonimiseerd).pdf"
-s3_etag: "aaa360d89fea0cde3eab6e982ef961bf"
-date: 2026-12-18
+title: 28725-2017AK (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AK (Geanonimiseerd).pdf
+s3_etag: aaa360d89fea0cde3eab6e982ef961bf
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een tekeningenlijst voor de herontwikkeling van het voormalige
+  postkantoor in Coevorden, in opdracht van Peter van Dijk Coevorden BV. De
+  lijst bevat bestaande en nieuwe bouwtekeningen en technische plannen voor de
+  bouwaanvraag.
+milestones: []
+ai_processed_at: '2026-12-18T06:26:34.117Z'
+ai_status: done
 ---
 
 VERZUNDEN 0 6 AUG 2018

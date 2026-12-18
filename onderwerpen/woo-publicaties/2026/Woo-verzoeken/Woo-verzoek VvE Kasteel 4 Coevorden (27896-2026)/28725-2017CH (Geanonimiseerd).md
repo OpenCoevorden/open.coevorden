@@ -1,9 +1,24 @@
 ---
-title: "28725-2017CH (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CH (Geanonimiseerd).pdf"
-s3_etag: "ffaa93d5eb1ee7364360586367f3bd97"
-date: 2026-12-18
+title: 28725-2017CH (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CH (Geanonimiseerd).pdf
+s3_etag: ffaa93d5eb1ee7364360586367f3bd97
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwtekeningen en een monumentenwaardestelling voor de
+  ontwikkeling van het voormalige postkantoor in Coevorden, met een vergelijking
+  van de oorspronkelijke en huidige situatie en plannen voor onder meer
+  kozijnen, vloeren, trappen en dakramen. Het betreft een bouwaanvraag uit 2017;
+  de stukken noemen geen besluit of uitkomst.
+milestones: []
+ai_processed_at: '2026-12-18T06:40:17.918Z'
+ai_status: done
 ---
 
 CH.

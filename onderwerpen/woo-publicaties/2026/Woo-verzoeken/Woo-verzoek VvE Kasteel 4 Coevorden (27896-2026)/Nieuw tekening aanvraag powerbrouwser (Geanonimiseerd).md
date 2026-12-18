@@ -1,9 +1,17 @@
 ---
-title: "Nieuw tekening aanvraag powerbrouwser (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Nieuw tekening aanvraag powerbrouwser (Geanonimiseerd).pdf"
-s3_etag: "4c99a0319e52f12321a745f345b4f78f"
-date: 2026-12-18
+title: Nieuw tekening aanvraag powerbrouwser (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Nieuw tekening aanvraag powerbrouwser (Geanonimiseerd).pdf
+s3_etag: 4c99a0319e52f12321a745f345b4f78f
+date: 2026-12-18T00:00:00.000Z
+ai_status: no_content
+ai_processed_at: '2026-12-18T07:28:46.364Z'
 ---
 
 voorgevel

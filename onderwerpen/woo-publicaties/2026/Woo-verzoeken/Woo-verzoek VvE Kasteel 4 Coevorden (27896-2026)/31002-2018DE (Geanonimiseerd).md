@@ -1,9 +1,23 @@
 ---
-title: "31002-2018DE (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018DE (Geanonimiseerd).pdf"
-s3_etag: "09442e543da1068bbe5981d75380eab6"
-date: 2026-12-18
+title: 31002-2018DE (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018DE (Geanonimiseerd).pdf
+s3_etag: 09442e543da1068bbe5981d75380eab6
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat een schetsontwerp voor de herontwikkeling van het
+  voormalige postkantoor/waterschapgebouw in Coevorden, in opdracht van Peter
+  van Dijk. De tekeningen tonen onder meer een nieuwe kelder met
+  parkeervoorzieningen en de bestaande en voorgestelde verdiepingsindelingen.
+milestones: []
+ai_processed_at: '2026-12-18T07:07:48.932Z'
+ai_status: done
 ---
 
 eg„ML

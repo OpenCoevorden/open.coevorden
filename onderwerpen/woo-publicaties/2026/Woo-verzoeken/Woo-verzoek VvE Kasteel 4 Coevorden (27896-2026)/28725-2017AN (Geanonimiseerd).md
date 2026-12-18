@@ -1,9 +1,25 @@
 ---
-title: "28725-2017AN (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AN (Geanonimiseerd).pdf"
-s3_etag: "7f3bbe1f8dd3861b4133382a2f7be9f1"
-date: 2026-12-18
+title: 28725-2017AN (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AN (Geanonimiseerd).pdf
+s3_etag: 7f3bbe1f8dd3861b4133382a2f7be9f1
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  AIVN Adviseurs & Ingenieurs onderzocht in opdracht van Room Ontwerp en
+  Bouwadvies het risico op brandoverslag tussen de woningen bij de verbouwing
+  van het voormalige postkantoor aan de Kasteel 4 in Coevorden. De berekende
+  warmtestralingsflux bleef onder de grenswaarde van 15 kW/m², zodat volgens het
+  rapport geen aanvullende brandwerende voorzieningen bij de gevelopeningen
+  nodig zijn.
+milestones: []
+ai_processed_at: '2026-12-18T06:27:38.549Z'
+ai_status: done
 ---
 
 15 JUL 2018

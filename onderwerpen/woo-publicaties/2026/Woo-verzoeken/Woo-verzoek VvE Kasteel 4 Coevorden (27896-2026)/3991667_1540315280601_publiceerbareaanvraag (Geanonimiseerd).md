@@ -1,9 +1,28 @@
 ---
-title: "3991667_1540315280601_publiceerbareaanvraag (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/3991667_1540315280601_publiceerbareaanvraag (Geanonimiseerd).pdf"
-s3_etag: "ac19e160f6c0d7072422fd9e5c280d78"
-date: 2026-12-18
+title: 3991667_1540315280601_publiceerbareaanvraag (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/3991667_1540315280601_publiceerbareaanvraag (Geanonimiseerd).pdf
+s3_etag: ac19e160f6c0d7072422fd9e5c280d78
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De aanvraag betreft de herontwikkeling van het voormalige waterschapsgebouw
+  aan Kasteel 4A in Coevorden, dat laatstelijk als dependance van het
+  gemeentehuis diende. De aanvrager wil het bestaande pand renoveren met een
+  nieuwe buitengevel en extra bouwlaag voor gebruik als woning; de aanvraag is
+  ingediend bij de gemeente Coevorden.
+milestones:
+  - date: '2018-10-23'
+    event: >-
+      Aanvraag bouwvergunning ingediend voor herontwikkeling van het voormalige
+      waterschapsgebouw.
+ai_processed_at: '2026-12-18T07:15:26.826Z'
+ai_status: done
 ---
 
 Gegevens bevoegd gezag

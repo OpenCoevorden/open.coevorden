@@ -1,9 +1,28 @@
 ---
-title: "31002-2018BC (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018BC (Geanonimiseerd).pdf"
-s3_etag: "898e7b3047c4f28661e20e94a758f79f"
-date: 2026-12-18
+title: 31002-2018BC (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018BC (Geanonimiseerd).pdf
+s3_etag: 898e7b3047c4f28661e20e94a758f79f
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat 3D-architectuurtekeningen van de fundering en verdiepingen
+  voor de ontwikkeling van het Waterschapsgebouw in Coevorden, opgesteld door
+  Goudstikker | de Vries voor Peter van Dijk Coevorden B.V. De tekeningen horen
+  bij een brief of besluit van het college van burgemeester en wethouders van
+  Coevorden van 21 februari 2019 over een omgevingsvergunning.
+milestones:
+  - date: '2019-01-19'
+    event: Aanvraag omgevingsvergunning ingediend
+  - date: '2019-02-21'
+    event: Besluit omgevingsvergunning genomen
+ai_processed_at: '2026-12-18T06:57:24.347Z'
+ai_status: done
 ---
 
 (*H )

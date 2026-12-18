@@ -1,9 +1,27 @@
 ---
-title: "Bevindingen bezoek 21-2-2022 Rijksdienst Cultureel Erfgoed (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Bevindingen bezoek 21-2-2022 Rijksdienst Cultureel Erfgoed (Geanonimiseerd).pdf"
-s3_etag: "5fbd861146f42173db4cebf2839b2944"
-date: 2026-12-18
+title: Bevindingen bezoek 21-2-2022 Rijksdienst Cultureel Erfgoed (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Bevindingen bezoek 21-2-2022 Rijksdienst Cultureel Erfgoed
+  (Geanonimiseerd).pdf
+s3_etag: 5fbd861146f42173db4cebf2839b2944
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden en de Rijksdienst voor het Cultureel Erfgoed bespreken
+  de restauratie van het voormalige postkantoor aan Kasteel 4, een
+  rijksmonument, met aandacht voor voegwerk, natuursteen, kleuren, dakpannen en
+  muurankers. De RCE adviseert onder meer de gevel niet te hydrofoberen, passend
+  kalkmortelvoegwerk toe te passen en waar mogelijk bestaande materialen te
+  behouden; de gemeente moet beoordelen of de werkzaamheden vergunningplichtig
+  zijn.
+milestones: []
+ai_processed_at: '2026-12-18T07:23:43.099Z'
+ai_status: done
 ---
 
 (geanonimiseerd) (geanonimiseerd) Van: EM eeoevorden.nl> (geanonimiseerd) (geanonimiseerd)

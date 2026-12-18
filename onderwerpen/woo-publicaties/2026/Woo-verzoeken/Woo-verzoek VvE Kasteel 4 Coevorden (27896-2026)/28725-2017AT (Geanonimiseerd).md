@@ -1,9 +1,26 @@
 ---
-title: "28725-2017AT (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AT (Geanonimiseerd).pdf"
-s3_etag: "24ca9bbb995a115bd6876fc5e41b5c77"
-date: 2026-12-18
+title: 28725-2017AT (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AT (Geanonimiseerd).pdf
+s3_etag: 24ca9bbb995a115bd6876fc5e41b5c77
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden bevestigt de ontvangst van de aanvraag van Peter van
+  Dijk Coevorden B.V. voor renovatie en herontwikkeling van het rijksmonumentale
+  voormalige postkantoor aan Kasteel 4 tot vijf appartementen. De aanvraag wordt
+  behandeld volgens de uitgebreide voorbereidingsprocedure; dit is een
+  ontvangstbevestiging en nog geen inhoudelijk besluit over de vergunning.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag omgevingsvergunning ingediend
+ai_processed_at: '2026-12-18T06:29:20.061Z'
+ai_status: done
 ---
 
 IEEYEMPLAAR Gemeente

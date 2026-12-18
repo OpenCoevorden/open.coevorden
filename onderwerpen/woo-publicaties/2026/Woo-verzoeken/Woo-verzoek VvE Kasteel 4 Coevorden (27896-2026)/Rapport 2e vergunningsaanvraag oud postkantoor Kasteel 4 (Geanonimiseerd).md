@@ -1,9 +1,38 @@
 ---
-title: "Rapport 2e vergunningsaanvraag oud postkantoor Kasteel 4 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Rapport 2e vergunningsaanvraag oud postkantoor Kasteel 4 (Geanonimiseerd).pdf"
-s3_etag: "4332a493d2e5510fe861f70b05ef48d7"
-date: 2026-12-18
+title: Rapport 2e vergunningsaanvraag oud postkantoor Kasteel 4 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Rapport 2e vergunningsaanvraag oud postkantoor Kasteel 4
+  (Geanonimiseerd).pdf
+s3_etag: 4332a493d2e5510fe861f70b05ef48d7
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het rapport behandelt de tweede vergunningsaanvraag voor de verbouwing van het
+  oude postkantoor aan Kasteel 4 in Coevorden tot appartementen en vergelijkt de
+  voorgestelde wijzigingen met de vergunning uit 2018. De opdrachtgever en PDB
+  Design leggen onder meer wijzigingen aan de nokvorst, schoorsteen, kozijnen,
+  dakkapel en achtergevel voor en vragen om beoordeling of goedkeuring van de
+  gemeente, welstand en de Rijksdienst voor het Cultureel Erfgoed.
+milestones:
+  - date: '2018-08-06'
+    event: >-
+      Bouwvergunning afgegeven voor de verbouwing van het oude postkantoor tot
+      appartementen.
+  - date: '2022-02-15'
+    event: Aanvullingsaanvraag ingediend.
+  - date: '2022-07-05'
+    event: >-
+      Aanvullingsaanvraag niet-ontvankelijk verklaard; gemeente verzocht een
+      nieuwe aanvraag in te dienen.
+  - date: '2022-08-26'
+    event: Nieuwe aanvraag ingediend.
+ai_processed_at: '2026-12-18T07:32:45.612Z'
+ai_status: done
 ---
 
 Rapport 2e vergunningsaanvraag oud postkantoor kasteel 4 te

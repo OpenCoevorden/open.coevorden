@@ -1,9 +1,28 @@
 ---
-title: "tmpE5BF (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmpE5BF (Geanonimiseerd).pdf"
-s3_etag: "2b60c1d88e76d846d04750a9ea27795b"
-date: 2026-12-18
+title: tmpE5BF (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmpE5BF (Geanonimiseerd).pdf
+s3_etag: 2b60c1d88e76d846d04750a9ea27795b
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Totaal Groep Groningen, de architect, de gemeente Coevorden en een
+  vertegenwoordiger van Cultureel Erfgoed bereiden overleg voor over de nieuwe
+  buitenkozijnen van het voormalige postkantoor, waarbij historische uitstraling
+  en eisen voor de woonfunctie moeten worden gecombineerd. Het overleg is
+  gepland op 11 juni 2020; daarnaast meldt de gemeentelijke bouwinspecteur een
+  klacht van een buurman over lawaai en stof en vraagt of die al met de aannemer
+  is besproken.
+milestones:
+  - date: '2018-08-06'
+    event: Omgevingsvergunning verleend voor transformatie naar vijf appartementen.
+ai_processed_at: '2026-12-18T07:50:32.594Z'
+ai_status: done
 ---
 
 Van: MN <

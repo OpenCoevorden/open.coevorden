@@ -1,9 +1,25 @@
 ---
-title: "28725-2017AM (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AM (Geanonimiseerd).pdf"
-s3_etag: "888f0ca40e277c395d3ffec8dd71dbdf"
-date: 2026-12-18
+title: 28725-2017AM (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AM (Geanonimiseerd).pdf
+s3_etag: 888f0ca40e277c395d3ffec8dd71dbdf
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat de invoergegevens en resultaten van
+  brandoverslagberekeningen volgens NEN 6068 voor woningen op de eerste
+  verdieping van de ontwikkeling van het voormalige postkantoor in Coevorden,
+  uitgevoerd met Pintegraal voor AIVN B.V. De berekende warmtestralingswaarden
+  zijn per brandscenario en gevelopening weergegeven en alle resultaten zijn als
+  ‘Ok’ gemarkeerd.
+milestones: []
+ai_processed_at: '2026-12-18T06:27:20.314Z'
+ai_status: done
 ---
 
 é

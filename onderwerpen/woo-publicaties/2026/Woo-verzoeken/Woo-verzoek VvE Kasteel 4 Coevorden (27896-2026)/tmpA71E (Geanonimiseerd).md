@@ -1,9 +1,25 @@
 ---
-title: "tmpA71E (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmpA71E (Geanonimiseerd).pdf"
-s3_etag: "a3afe2bfba5944d96550f2443a1d22e0"
-date: 2026-12-18
+title: tmpA71E (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmpA71E (Geanonimiseerd).pdf
+s3_etag: a3afe2bfba5944d96550f2443a1d22e0
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Totaal Groep Groningen stuurde namens vergunninghouder Peter van Dijk
+  Coevorden BV een veiligheidsplan voor de verbouwing van het voormalige
+  postkantoor aan Kasteel 4 in Coevorden. Het plan beschrijft onder meer een
+  steiger rondom het gebouw, stempeling bij werkzaamheden aan de
+  staalconstructie en werktijden op werkdagen en zaterdag van 07.00 tot 19.00
+  uur; een goedkeuring wordt niet vermeld.
+milestones: []
+ai_processed_at: '2026-12-18T07:48:51.418Z'
+ai_status: done
 ---
 
 Van: BM :otaalgroepgroningen.nl

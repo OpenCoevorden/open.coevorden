@@ -1,9 +1,23 @@
 ---
-title: "28725-2017CF (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CF (Geanonimiseerd).pdf"
-s3_etag: "854512579db016985141fc7850bc8a3b"
-date: 2026-12-18
+title: 28725-2017CF (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CF (Geanonimiseerd).pdf
+s3_etag: 854512579db016985141fc7850bc8a3b
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een bouwtekening met een principedoorsnede van het bestaande
+  gebouw voor de ontwikkeling van het postkantoor in Coevorden. De tekening is
+  opgesteld voor een bouwaanvraag bij het college van burgemeester en wethouders
+  van Coevorden.
+milestones: []
+ai_processed_at: '2026-12-18T06:39:20.502Z'
+ai_status: done
 ---
 
 one ren

@@ -1,9 +1,23 @@
 ---
-title: "31002-2018BP (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018BP (Geanonimiseerd).pdf"
-s3_etag: "f0664ad77687814e4c55bfe83fd6e997"
-date: 2026-12-18
+title: 31002-2018BP (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018BP (Geanonimiseerd).pdf
+s3_etag: f0664ad77687814e4c55bfe83fd6e997
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bouwtekening toont de plattegronden van de eerste en tweede verdieping voor
+  de herontwikkeling van het voormalige Waterschapsgebouw. Peter van Dijk uit
+  Coevorden is de opdrachtgever; ROOM + SCHÄFER is vermeld als
+  architectenbureau.
+milestones: []
+ai_processed_at: '2026-12-18T07:00:44.244Z'
+ai_status: done
 ---
 
 5 8 G 5 ® ®) ER

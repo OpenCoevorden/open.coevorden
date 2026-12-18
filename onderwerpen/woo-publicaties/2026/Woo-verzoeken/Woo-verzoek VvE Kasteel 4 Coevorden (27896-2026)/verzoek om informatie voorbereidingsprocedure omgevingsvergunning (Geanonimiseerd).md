@@ -1,9 +1,33 @@
 ---
-title: "verzoek om informatie voorbereidingsprocedure omgevingsvergunning (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/verzoek om informatie voorbereidingsprocedure omgevingsvergunning (Geanonimiseerd).pdf"
-s3_etag: "b113faa60f5f346c8e62923ecba35ccf"
-date: 2026-12-18
+title: >-
+  verzoek om informatie voorbereidingsprocedure omgevingsvergunning
+  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/verzoek om informatie voorbereidingsprocedure omgevingsvergunning
+  (Geanonimiseerd).pdf
+s3_etag: b113faa60f5f346c8e62923ecba35ccf
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Een inwoner vraagt de gemeente Coevorden om de specifieke redenen voor de
+  uitgebreide voorbereidingsprocedure bij de omgevingsvergunning van Peter van
+  Dijk Projects & Investments voor renovatie en herontwikkeling van het
+  voormalige postkantoor/Waterschapsgebouw aan Kasteel 4, een rijksmonument dat
+  vijf plus vijf appartementen moet gaan bevatten. Ook vraagt de inwoner of die
+  redenen van toepassing zijn op een later ingediende reguliere
+  vergunningaanvraag voor hetzelfde perceel.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag om omgevingsvergunning ingediend (zaak 28.725-2017).
+  - date: '2017-12-15'
+    event: Aanvraag om omgevingsvergunning ingediend (zaak 30.850-2017).
+ai_processed_at: '2026-12-18T07:53:30.959Z'
+ai_status: done
 ---
 
 Info Mailbox

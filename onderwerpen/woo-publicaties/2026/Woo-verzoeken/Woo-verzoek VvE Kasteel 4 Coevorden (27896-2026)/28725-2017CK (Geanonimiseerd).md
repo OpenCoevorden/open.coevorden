@@ -1,9 +1,23 @@
 ---
-title: "28725-2017CK (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CK (Geanonimiseerd).pdf"
-s3_etag: "df90796e5db2a03d6e3d54a58856577e"
-date: 2026-12-18
+title: 28725-2017CK (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CK (Geanonimiseerd).pdf
+s3_etag: df90796e5db2a03d6e3d54a58856577e
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bouwtekening betreft de herontwikkeling van het postkantoor in Coevorden en
+  toont de nieuwe vloeren in de kelder, op de begane grond en op de eerste en
+  tweede verdieping. Het document is opgesteld voor de bouwaanvraag bij de
+  gemeente.
+milestones: []
+ai_processed_at: '2026-12-18T06:41:16.278Z'
+ai_status: done
 ---
 
 >)

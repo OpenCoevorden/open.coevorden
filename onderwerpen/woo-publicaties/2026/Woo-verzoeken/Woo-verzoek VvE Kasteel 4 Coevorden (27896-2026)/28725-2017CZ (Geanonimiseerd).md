@@ -1,9 +1,23 @@
 ---
-title: "28725-2017CZ (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CZ (Geanonimiseerd).pdf"
-s3_etag: "74c29d09389e3ba9ac1ca23f166e7980"
-date: 2026-12-18
+title: 28725-2017CZ (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CZ (Geanonimiseerd).pdf
+s3_etag: 74c29d09389e3ba9ac1ca23f166e7980
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een bouwkundige principedetailtekening van doorsnede F voor de
+  ontwikkeling van het postkantoor in Coevorden. De tekening is opgesteld voor
+  een bouwaanvraag in opdracht van een geanonimiseerde opdrachtgever; een
+  besluit of uitkomst is niet vermeld.
+milestones: []
+ai_processed_at: '2026-12-18T06:46:12.698Z'
+ai_status: done
 ---
 
 zever

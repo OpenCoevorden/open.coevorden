@@ -1,9 +1,23 @@
 ---
-title: "inzage (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)/inzage (Geanonimiseerd).pdf"
-s3_etag: "ab1c892b490658752f186abceb372c97"
-date: 2026-12-18
+title: inzage (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - 'Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en
+  Ermerzand (59673-2026)/inzage (Geanonimiseerd).pdf
+s3_etag: ab1c892b490658752f186abceb372c97
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document betreft het facet-bestemmingsplan voor de recreatiecentra De Tip,
+  Wico en Ermerzand. Omdat tijdens de terinzagelegging geen zienswijzen zijn
+  ingediend, wordt voorgesteld de procedure voort te zetten en de gemeenteraad
+  het plan te laten vaststellen.
+milestones: []
+ai_processed_at: '2026-12-18T07:59:14.113Z'
+ai_status: done
 ---
 
 Naam : Datum : 26 januari 1999

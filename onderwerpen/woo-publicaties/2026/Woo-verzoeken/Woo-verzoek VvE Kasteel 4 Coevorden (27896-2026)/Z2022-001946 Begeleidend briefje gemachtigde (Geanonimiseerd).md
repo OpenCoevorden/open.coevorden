@@ -1,9 +1,21 @@
 ---
-title: "Z2022-001946 Begeleidend briefje gemachtigde (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Z2022-001946 Begeleidend briefje gemachtigde (Geanonimiseerd).pdf"
-s3_etag: "5f3868c35eb6617c4bbd82cceee10a56"
-date: 2026-12-18
+title: Z2022-001946 Begeleidend briefje gemachtigde (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Z2022-001946 Begeleidend briefje gemachtigde (Geanonimiseerd).pdf
+s3_etag: 5f3868c35eb6617c4bbd82cceee10a56
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stuurt PDB/Design B.V. ter kennisneming een kopie van
+  een brief.
+milestones: []
+ai_processed_at: '2026-12-18T07:38:07.855Z'
+ai_status: done
 ---
 
 Postadres:

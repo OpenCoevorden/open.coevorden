@@ -1,9 +1,25 @@
 ---
-title: "_$T_60016063-5dd0-4a0e-bce7-ce0cb5a250ea (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/_$T_60016063-5dd0-4a0e-bce7-ce0cb5a250ea (Geanonimiseerd).pdf"
-s3_etag: "fe1e65f71c744b8dc934d72ddbe13c1f"
-date: 2026-12-18
+title: _$T_60016063-5dd0-4a0e-bce7-ce0cb5a250ea (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/_$T_60016063-5dd0-4a0e-bce7-ce0cb5a250ea (Geanonimiseerd).pdf
+s3_etag: fe1e65f71c744b8dc934d72ddbe13c1f
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een stappenplan voor de behandeling van een
+  omgevingsvergunning volgens de uitgebreide procedure voor de renovatie en
+  herontwikkeling van het voormalige rijksmonumentale postkantoor aan Kasteel 4
+  in Coevorden tot vijf appartementen. Het beschrijft de taken van gemeentelijke
+  medewerkers en betrokken adviesorganen, van ontvangst en beoordeling van de
+  aanvraag tot publicatie, behandeling van zienswijzen en archivering.
+milestones: []
+ai_processed_at: '2026-12-18T07:39:30.573Z'
+ai_status: done
 ---
 
 Stappenplan uitgebreide procedure voor KMV

@@ -1,9 +1,24 @@
 ---
-title: "31002-2018BN (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018BN (Geanonimiseerd).pdf"
-s3_etag: "36cfe8f57afa342b7199852070864278"
-date: 2026-12-18
+title: 31002-2018BN (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018BN (Geanonimiseerd).pdf
+s3_etag: 36cfe8f57afa342b7199852070864278
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat gevelaanzichten, een doorsnede en een materialen- en
+  kleurenstaat voor de herontwikkeling van het voormalige waterschapsgebouw, met
+  onder meer nieuwe gevelafwerkingen, kozijnen, balustrades en overkappingen. De
+  tekeningen zijn van Room + Schafer Architecten en vermelden Peter van Dijk uit
+  Coevorden als opdrachtgever.
+milestones: []
+ai_processed_at: '2026-12-18T07:00:23.042Z'
+ai_status: done
 ---
 
 ken gevel

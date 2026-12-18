@@ -1,9 +1,23 @@
 ---
-title: "31002-2018DB (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018DB (Geanonimiseerd).pdf"
-s3_etag: "fa33c405335d36612bc8e12237b7c29c"
-date: 2026-12-18
+title: 31002-2018DB (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018DB (Geanonimiseerd).pdf
+s3_etag: fa33c405335d36612bc8e12237b7c29c
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Dit bouwadviesdocument van Ontwerp en Bouwadvies betreft de herontwikkeling
+  van het voormalige waterschapsgebouw, met tekeningen voor de vloeren van de
+  eerste en tweede verdieping en het dak. Opdrachtgever is Peter van Dijk uit
+  Coevorden; het document is opgesteld voor de bouwaanvraag.
+milestones: []
+ai_processed_at: '2026-12-18T07:07:09.101Z'
+ai_status: done
 ---
 
 Aa

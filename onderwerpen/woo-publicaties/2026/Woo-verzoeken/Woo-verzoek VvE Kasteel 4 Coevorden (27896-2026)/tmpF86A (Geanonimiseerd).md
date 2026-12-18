@@ -1,9 +1,24 @@
 ---
-title: "tmpF86A (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmpF86A (Geanonimiseerd).pdf"
-s3_etag: "2ff268f069bc93a787cac6d1972f8223"
-date: 2026-12-18
+title: tmpF86A (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmpF86A (Geanonimiseerd).pdf
+s3_etag: 2ff268f069bc93a787cac6d1972f8223
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Een inwoner klaagt bij de gemeente Coevorden over geluidsoverlast en stof in
+  huis door bouwwerkzaamheden aan Kasteel 4 en stelt dat de gemeente vanwege de
+  verleende vergunning verantwoordelijk is. De bouwinspecteur heeft de klager
+  telefonisch gesproken, ziet op grond van de APV geen overtreding en zal de
+  klacht opnieuw met de bouwer bespreken.
+milestones: []
+ai_processed_at: '2026-12-18T07:52:11.202Z'
+ai_status: done
 ---
 
 Van: MN coc vorden.nl> (geanonimiseerd) (geanonimiseerd) (geanonimiseerd) (geanonimiseerd)

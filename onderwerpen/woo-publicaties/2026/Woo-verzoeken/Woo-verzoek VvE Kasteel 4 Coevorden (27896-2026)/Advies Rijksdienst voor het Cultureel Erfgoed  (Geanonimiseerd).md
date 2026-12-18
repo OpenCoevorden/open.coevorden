@@ -1,9 +1,34 @@
 ---
-title: "Advies Rijksdienst voor het Cultureel Erfgoed  (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Advies Rijksdienst voor het Cultureel Erfgoed  (Geanonimiseerd).pdf"
-s3_etag: "2637f9ecfbe07ebab6de91d0992987c8"
-date: 2026-12-18
+title: Advies Rijksdienst voor het Cultureel Erfgoed  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Advies Rijksdienst voor het Cultureel Erfgoed 
+  (Geanonimiseerd).pdf
+s3_etag: 2637f9ecfbe07ebab6de91d0992987c8
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De Rijksdienst voor het Cultureel Erfgoed adviseert de gemeente Coevorden over
+  de verbouwing en herbestemming van het beschermde voormalige postkantoor aan
+  Kasteel 4 tot vijf appartementen, met onder meer wijzigingen aan de entree,
+  achtergevel, trap en dak en een uitbreiding met bergingen. Het advies is
+  positief: de monumentale waarden blijven grotendeels behouden en de
+  woonfunctie kan bijdragen aan de toekomstwaarde van het gebouw en de
+  vitaliteit van de binnenstad; de Rijksdienst beveelt aan restauratie- en
+  begeleidingsvoorwaarden in de vergunning op te nemen.
+milestones:
+  - date: '2017-02-01'
+    event: >-
+      Verzoek om advies over de voorgenomen wijziging van het monument
+      ingediend.
+  - date: '2017-02-21'
+    event: Rijksdienst voor het Cultureel Erfgoed bracht positief advies uit.
+ai_processed_at: '2026-12-18T07:20:33.787Z'
+ai_status: done
 ---
 
 (geanonimiseerd) (geanonimiseerd)

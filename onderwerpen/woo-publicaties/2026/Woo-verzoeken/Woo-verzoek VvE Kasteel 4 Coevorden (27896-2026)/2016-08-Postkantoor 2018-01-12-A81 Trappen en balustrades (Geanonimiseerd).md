@@ -1,9 +1,25 @@
 ---
-title: "2016-08-Postkantoor 2018-01-12-A81 Trappen en balustrades (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/2016-08-Postkantoor 2018-01-12-A81 Trappen en balustrades (Geanonimiseerd).pdf"
-s3_etag: "8982f83e3d7baa282d9290be4fab60d7"
-date: 2026-12-18
+title: 2016-08-Postkantoor 2018-01-12-A81 Trappen en balustrades (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/2016-08-Postkantoor 2018-01-12-A81 Trappen en balustrades
+  (Geanonimiseerd).pdf
+s3_etag: 8982f83e3d7baa282d9290be4fab60d7
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bouwtekening voor de ontwikkeling van het voormalige postkantoor in
+  Coevorden toont de trappen en balustrades van het gebouw. De tekening maakt
+  deel uit van een bouwaanvraag.
+milestones:
+  - date: '2018-01-12'
+    event: Bouwaanvraag
+ai_processed_at: '2026-12-18T06:12:27.135Z'
+ai_status: done
 ---
 
 B

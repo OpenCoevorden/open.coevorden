@@ -1,9 +1,28 @@
 ---
-title: "3320517_1510935626063_papierenformulier (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/3320517_1510935626063_papierenformulier (Geanonimiseerd).pdf"
-s3_etag: "a408da635794f4a5e862105439a31eea"
-date: 2026-12-18
+title: 3320517_1510935626063_papierenformulier (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/3320517_1510935626063_papierenformulier (Geanonimiseerd).pdf
+s3_etag: a408da635794f4a5e862105439a31eea
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Peter van Dijk Coevorden B.V. heeft bij de gemeente Coevorden een aanvraag
+  ingediend voor de herontwikkeling van het beschermde voormalige postkantoor
+  aan Kasteel 4 tot vijf appartementen. De aanvraag betreft een functiewijziging
+  naar wonen en werkzaamheden aan onder meer dak, kozijnen, gevels, constructie
+  en interieur; een besluituitkomst is niet vermeld.
+milestones:
+  - date: '2017-11-17'
+    event: >-
+      Aanvraag ingediend voor renovatie en herontwikkeling van het voormalige
+      postkantoor naar vijf appartementen.
+ai_processed_at: '2026-12-18T07:13:50.251Z'
+ai_status: done
 ---
 
 Gegevens bevoegd gezag

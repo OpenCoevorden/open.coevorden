@@ -1,9 +1,27 @@
 ---
-title: "Bouwstop Kasteel 4 Coevorden (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Bouwstop Kasteel 4 Coevorden (Geanonimiseerd).pdf"
-s3_etag: "4b99379b72c3ec26d0d3caa52ed00115"
-date: 2026-12-18
+title: Bouwstop Kasteel 4 Coevorden (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Bouwstop Kasteel 4 Coevorden (Geanonimiseerd).pdf
+s3_etag: 4b99379b72c3ec26d0d3caa52ed00115
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden legt Peter van Dijk Projects & Investments een bouw- en
+  sloopstop op wegens ongeoorloofde wijzigingen aan het rijksmonument Kasteel 4:
+  geplaatste kozijnen wijken af van de vergunning uit 2018 en een borstwering is
+  verwijderd zonder vergunning. De werkzaamheden moeten onmiddellijk worden
+  gestaakt en gestaakt blijven, op straffe van € 15.000 per constatering tot
+  maximaal € 75.000.
+milestones:
+  - date: '2022-11-29'
+    event: 'Besluit: bouw- en sloopstop met last onder dwangsom opgelegd.'
+ai_processed_at: '2026-12-18T07:24:23.917Z'
+ai_status: done
 ---
 
 Gemeente

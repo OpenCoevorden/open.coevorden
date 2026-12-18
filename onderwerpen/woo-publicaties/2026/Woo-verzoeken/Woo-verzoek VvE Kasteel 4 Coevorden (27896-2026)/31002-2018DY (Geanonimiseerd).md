@@ -1,9 +1,27 @@
 ---
-title: "31002-2018DY (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018DY (Geanonimiseerd).pdf"
-s3_etag: "a28c8610aa4067e1d05bf8f9cba30def"
-date: 2026-12-18
+title: 31002-2018DY (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018DY (Geanonimiseerd).pdf
+s3_etag: a28c8610aa4067e1d05bf8f9cba30def
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Peter van Dijk Coevorden B.V. diende bij de gemeente Coevorden een aanvullende
+  sloopaanvraag in voor de verbouwing van het voormalige Waterschapgebouw aan
+  Kasteel 4B in Coevorden, van kantoor naar appartementen; Room + Schäfer
+  architecten trad op als architect. De aanvraag betreft het verwijderen van het
+  bestaande stalen dak, binnenkozijnen en plafonds; een besluit of
+  vergunninguitkomst staat niet in het document.
+milestones:
+  - date: '2019-02-01'
+    event: Aanvraag ingediend voor sloopwerkzaamheden.
+ai_processed_at: '2026-12-18T07:09:49.358Z'
+ai_status: done
 ---
 
 Datum aanvraag: 1 februari 2019

@@ -1,9 +1,23 @@
 ---
-title: "28725-2017CP (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CP (Geanonimiseerd).pdf"
-s3_etag: "09cd1b7e3cbdd82ee2e0dd3e919a7628"
-date: 2026-12-18
+title: 28725-2017CP (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CP (Geanonimiseerd).pdf
+s3_etag: 09cd1b7e3cbdd82ee2e0dd3e919a7628
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat tekeningen van de nieuwe riolering in de kelder, op de
+  begane grond en op de verdiepingen van de ontwikkeling van het postkantoor in
+  Coevorden. De tekeningen zijn opgesteld voor een bouwaanvraag; er is geen
+  besluit of uitkomst vermeld.
+milestones: []
+ai_processed_at: '2026-12-18T06:42:55.238Z'
+ai_status: done
 ---
 
 Ram

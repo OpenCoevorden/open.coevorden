@@ -1,9 +1,23 @@
 ---
-title: "2016-08-Postkantoor Bouwbesluit 2018-1-12-daglichtberekening (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/2016-08-Postkantoor Bouwbesluit 2018-1-12-daglichtberekening (Geanonimiseerd).pdf"
-s3_etag: "89a90f988c8b4ef53bda0e01ce64f138"
-date: 2026-12-18
+title: 2016-08-Postkantoor Bouwbesluit 2018-1-12-daglichtberekening (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/2016-08-Postkantoor Bouwbesluit 2018-1-12-daglichtberekening
+  (Geanonimiseerd).pdf
+s3_etag: 89a90f988c8b4ef53bda0e01ce64f138
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De daglichtberekening voor het project Postkantoor Coevorden toetst de
+  daglichttoetreding in diverse verblijfsruimten van appartementen aan de
+  Bouwbesluit-eis; alle vermelde ruimten voldoen.
+milestones: []
+ai_processed_at: '2026-12-18T06:13:41.843Z'
+ai_status: done
 ---
 
 projekt

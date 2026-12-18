@@ -1,9 +1,25 @@
 ---
-title: "28725-2017AL (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AL (Geanonimiseerd).pdf"
-s3_etag: "083217c42baac1783ee5f6b2ee26f339"
-date: 2026-12-18
+title: 28725-2017AL (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AL (Geanonimiseerd).pdf
+s3_etag: 083217c42baac1783ee5f6b2ee26f339
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat ventilatieberekeningen per ruimte voor appartementen 2 tot
+  en met 5, met toevoer- en afvoerdebieten en de voorgeschreven Brink
+  Renovent-units. Het overzicht is als bijlage opgenomen bij een brief of
+  besluit van het college van burgemeester en wethouders van Coevorden.
+milestones:
+  - date: '2018-08-06'
+    event: Besluit van B&W Coevorden (vermeld als bijbehorend besluit)
+ai_processed_at: '2026-12-18T06:27:00.979Z'
+ai_status: done
 ---
 
 arn enn je met 14 JAN 2018

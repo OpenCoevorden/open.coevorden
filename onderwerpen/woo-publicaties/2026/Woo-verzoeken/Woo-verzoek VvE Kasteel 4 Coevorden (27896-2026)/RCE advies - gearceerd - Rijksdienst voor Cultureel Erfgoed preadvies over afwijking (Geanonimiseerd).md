@@ -1,9 +1,32 @@
 ---
-title: "RCE advies - gearceerd - Rijksdienst voor Cultureel Erfgoed preadvies over afwijking (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/RCE advies - gearceerd - Rijksdienst voor Cultureel Erfgoed preadvies over afwijking (Geanonimiseerd).pdf"
-s3_etag: "763317eb4914a5c1c9d937a6609ba647"
-date: 2026-12-18
+title: >-
+  RCE advies - gearceerd - Rijksdienst voor Cultureel Erfgoed preadvies over
+  afwijking (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/RCE advies - gearceerd - Rijksdienst voor Cultureel Erfgoed
+  preadvies over afwijking (Geanonimiseerd).pdf
+s3_etag: 763317eb4914a5c1c9d937a6609ba647
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De Rijksdienst voor het Cultureel Erfgoed adviseert de gemeente Coevorden over
+  afwijkingen van de vergunning voor de herbestemming van het voormalige
+  postkantoor, een rijksmonument. De RCE adviseert enkele uitgevoerde
+  wijzigingen te aanvaarden, maar wijst op verlies en onvoldoende
+  restauratiekwaliteit bij onderdelen en wil dat nog niet beoordeelde
+  werkzaamheden in een nieuwe vergunningaanvraag worden meegenomen.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag omgevingsvergunning ingediend.
+  - date: '2018-08-06'
+    event: Omgevingsvergunning verleend.
+ai_processed_at: '2026-12-18T07:30:59.056Z'
+ai_status: done
 ---
 
 ea Rijksdienst voor het Cultureel Erfgoed

@@ -1,9 +1,30 @@
 ---
-title: "31002-2018AD (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AD (Geanonimiseerd).pdf"
-s3_etag: "e2b0cca36de4e2cbb84383ad98d9f7e4"
-date: 2026-12-18
+title: 31002-2018AD (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AD (Geanonimiseerd).pdf
+s3_etag: e2b0cca36de4e2cbb84383ad98d9f7e4
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De aanvraag betreft de herontwikkeling van het voormalige Waterschapsgebouw
+  aan Kasteel 4A in Coevorden: renovatie van het bestaande pand met een nieuwe
+  gevel en extra bouwlaag, met als beoogd gebruik wonen. De aanvraag is op 23
+  oktober 2018 ingediend bij de gemeente Coevorden en vervangt een eerdere
+  aanvraag die zou worden ingetrokken; de bijlagen stonden in behandeling.
+milestones:
+  - date: '2018-10-23'
+    event: >-
+      Aanvraag ingediend voor herontwikkeling van het voormalige
+      waterschapsgebouw.
+  - date: '2019-02-21'
+    event: Besluit van het college van B&W van Coevorden.
+ai_processed_at: '2026-12-18T06:49:42.671Z'
+ai_status: done
 ---
 
 Datum ontvangst

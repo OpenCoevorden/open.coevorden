@@ -1,9 +1,31 @@
 ---
-title: "Brief toezenden planschadeverhaalsovereenkomst (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Brief toezenden planschadeverhaalsovereenkomst (Geanonimiseerd).pdf"
-s3_etag: "3c0ae67be6fe1ac0c7f853381c084af1"
-date: 2026-12-18
+title: Brief toezenden planschadeverhaalsovereenkomst (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Brief toezenden planschadeverhaalsovereenkomst
+  (Geanonimiseerd).pdf
+s3_etag: 3c0ae67be6fe1ac0c7f853381c084af1
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden behandelt de aanvraag van Peter van Dijk Coevorden B.V.
+  voor de renovatie en herontwikkeling van het voormalige rijksmonumentale
+  postkantoor aan Kasteel 4 tot vijf appartementen; het plan is in strijd met
+  het bestemmingsplan, maar de gemeente vindt het ruimtelijk aanvaardbaar en wil
+  in principe meewerken aan afwijking. Toestemming volgt pas nadat de aanvrager
+  de planschadeverhaalsovereenkomsten heeft ondertekend en teruggestuurd; de
+  aanvraag brengt bovendien € 606,20 aan extra leges mee.
+milestones:
+  - date: '2017-11-17'
+    event: >-
+      Aanvraag omgevingsvergunning ingediend voor renovatie en herontwikkeling
+      van het voormalige postkantoor naar vijf appartementen.
+ai_processed_at: '2026-12-18T07:25:06.483Z'
+ai_status: done
 ---
 
 Postadres:

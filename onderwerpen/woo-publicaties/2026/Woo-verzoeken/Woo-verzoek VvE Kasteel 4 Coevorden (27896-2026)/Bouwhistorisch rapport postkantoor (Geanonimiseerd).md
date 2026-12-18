@@ -1,9 +1,26 @@
 ---
-title: "Bouwhistorisch rapport postkantoor (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Bouwhistorisch rapport postkantoor (Geanonimiseerd).pdf"
-s3_etag: "4527eaf78c1284a4e359d315757bc0ce-3"
-date: 2026-12-18
+title: Bouwhistorisch rapport postkantoor (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Bouwhistorisch rapport postkantoor (Geanonimiseerd).pdf
+s3_etag: 4527eaf78c1284a4e359d315757bc0ce-3
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Dit bouwhistorisch onderzoek, in opdracht van de huidige eigenaar van het
+  rijksmonument, beschrijft de geschiedenis, bouwfasen en monumentale waarden
+  van het voormalige postkantoor aan het Kasteel 4 in Coevorden, ontworpen door
+  rijksbouwmeester C.H. Peters en gebouwd in 1892, met een uitbreiding in 1923.
+  Het gebouw is grotendeels gaaf en heeft een hoge monumentwaarde; het onderzoek
+  is uitgevoerd in verband met de voorgenomen verbouwing tot appartementen en
+  beveelt aanvullend kleuronderzoek aan.
+milestones: []
+ai_processed_at: '2026-12-18T07:24:03.305Z'
+ai_status: done
 ---
 
 ©2016 MN < (geanonimiseerd) (geanonimiseerd) (geanonimiseerd) (geanonimiseerd)

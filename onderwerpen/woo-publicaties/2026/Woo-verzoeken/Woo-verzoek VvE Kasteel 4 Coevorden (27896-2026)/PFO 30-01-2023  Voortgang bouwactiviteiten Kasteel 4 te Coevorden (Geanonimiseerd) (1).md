@@ -1,9 +1,31 @@
 ---
-title: "PFO 30-01-2023  Voortgang bouwactiviteiten Kasteel 4 te Coevorden (Geanonimiseerd) (1)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/PFO 30-01-2023  Voortgang bouwactiviteiten Kasteel 4 te Coevorden (Geanonimiseerd) (1).pdf"
-s3_etag: "e815ca5668a9d2d52a84a6eb0526bdc5"
-date: 2026-12-18
+title: >-
+  PFO 30-01-2023  Voortgang bouwactiviteiten Kasteel 4 te Coevorden
+  (Geanonimiseerd) (1)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/PFO 30-01-2023  Voortgang bouwactiviteiten Kasteel 4 te Coevorden
+  (Geanonimiseerd) (1).pdf
+s3_etag: e815ca5668a9d2d52a84a6eb0526bdc5
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden bespreekt de handhaving bij de bouw- en
+  sloopwerkzaamheden aan het rijksmonument Kasteel 4, waar de eigenaar deels
+  zonder of in afwijking van vergunningen heeft gewerkt en sinds 29 november
+  2022 een bouwstop geldt. Omdat de gemeente, de Rijksdienst voor het Cultureel
+  Erfgoed en welstand het niet eens zijn met de eigenaar over het aangepaste
+  bouwplan, volgt een schouw om de vergunningsvoorwaarden vast te stellen; ook
+  wordt overwogen de restauratiesubsidie deels terug te vorderen.
+milestones:
+  - date: '2022-11-29'
+    event: Bouwstop opgelegd voor werkzaamheden aan Kasteel 4.
+ai_processed_at: '2026-12-18T07:30:20.850Z'
+ai_status: done
 ---
 
 nie Gemeente

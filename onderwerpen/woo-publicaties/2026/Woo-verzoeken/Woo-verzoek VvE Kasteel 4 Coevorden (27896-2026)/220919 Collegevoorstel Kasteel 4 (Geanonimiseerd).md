@@ -1,9 +1,26 @@
 ---
-title: "220919 Collegevoorstel Kasteel 4 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/220919 Collegevoorstel Kasteel 4 (Geanonimiseerd).pdf"
-s3_etag: "14fbab183d26d76909d3dee004a9e988"
-date: 2026-12-18
+title: 220919 Collegevoorstel Kasteel 4 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/220919 Collegevoorstel Kasteel 4 (Geanonimiseerd).pdf
+s3_etag: 14fbab183d26d76909d3dee004a9e988
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stelt voor onafhankelijk te onderzoeken of Peter van
+  Dijk Projects & Investments B.V. de subsidie van €275.000 voor de restauratie
+  van het rijksmonument Kasteel 4 volgens afspraak heeft besteed, nadat bij
+  werkzaamheden niet-vergunde wijzigingen en schade aan het monument zijn
+  geconstateerd. Het onderzoek moet ook uitwijzen of de gemeente de subsidie,
+  eventueel vermeerderd met rente, kan terugvorderen; het college wordt gevraagd
+  met beide onderzoeken in te stemmen.
+milestones: []
+ai_processed_at: '2026-12-18T06:20:19.439Z'
+ai_status: done
 ---
 
 Documentnummer: 44001-2022

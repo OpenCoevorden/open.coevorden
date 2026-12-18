@@ -1,9 +1,24 @@
 ---
-title: "vaststelling gemeenteraad (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)/vaststelling gemeenteraad (Geanonimiseerd).pdf"
-s3_etag: "5f6d7f466cd25d49fb8738f2301dd0d5"
-date: 2026-12-18
+title: vaststelling gemeenteraad (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - 'Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en
+  Ermerzand (59673-2026)/vaststelling gemeenteraad (Geanonimiseerd).pdf
+s3_etag: 5f6d7f466cd25d49fb8738f2301dd0d5
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Burgemeester en wethouders van Coevorden stellen de gemeenteraad voor het
+  facetbestemmingsplan voor recreatiecentra De Tip, Wico en Ermerzand vast te
+  stellen; het plan maakt recreatiewoningen tot 80 m² mogelijk en bevat beleid
+  tegen permanente bewoning. Er zijn geen zienswijzen ingediend en de commissie
+  Ruimtelijke Zaken, Sport en Toerisme stemt met het voorstel in.
+milestones: []
+ai_processed_at: '2026-12-18T07:59:52.435Z'
+ai_status: done
 ---
 
 RAAD d.d:

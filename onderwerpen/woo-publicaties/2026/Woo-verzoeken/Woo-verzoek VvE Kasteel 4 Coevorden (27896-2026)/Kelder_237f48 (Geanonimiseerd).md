@@ -1,9 +1,24 @@
 ---
-title: "Kelder_237f48 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Kelder_237f48 (Geanonimiseerd).pdf"
-s3_etag: "fe72013496abd9aca11a72d836b5d95e"
-date: 2026-12-18
+title: Kelder_237f48 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Kelder_237f48 (Geanonimiseerd).pdf
+s3_etag: fe72013496abd9aca11a72d836b5d95e
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het logboek van Phoenix BIO BV beschrijft de brandwerende afdichting van
+  leidingdoorvoeren in de kelder van project 45 App Coevorden, met onder meer
+  Oryx Grafite FR, Mulcol Multicollar Slim en Oryx Acrylic FR. De geregistreerde
+  oplossingen zijn op 27 november 2020 goedgekeurd; de installateur wordt niet
+  bij naam genoemd.
+milestones: []
+ai_processed_at: '2026-12-18T07:28:26.756Z'
+ai_status: done
 ---
 
 LOGBOOK

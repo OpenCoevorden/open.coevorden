@@ -1,9 +1,24 @@
 ---
-title: "RP220 Formulieren bij besluit (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/RP220 Formulieren bij besluit (Geanonimiseerd).pdf"
-s3_etag: "aa79b77c4979bc1049c14d8968b987a8"
-date: 2026-12-18
+title: RP220 Formulieren bij besluit (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/RP220 Formulieren bij besluit (Geanonimiseerd).pdf
+s3_etag: aa79b77c4979bc1049c14d8968b987a8
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat start- en gereedmeldingsformulieren voor werkzaamheden aan
+  Kasteel 4 in Coevorden, behorend bij zaaknummer 31002-2018. Aanvrager is Peter
+  van Dijk Coevorden B.V., met Room ontwerp en bouwadvies als contactpersoon;
+  het formulier vermeldt dat het bouwwerk pas in gebruik mag worden genomen
+  nadat de werkzaamheden gereed zijn gemeld.
+milestones: []
+ai_processed_at: '2026-12-18T07:32:21.987Z'
+ai_status: done
 ---
 
 Gemeente

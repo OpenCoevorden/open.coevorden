@@ -1,9 +1,24 @@
 ---
-title: "2016-08-Postkantoor 2018-01-12-A101 Plattegronden Nieuw (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/2016-08-Postkantoor 2018-01-12-A101 Plattegronden Nieuw (Geanonimiseerd).pdf"
-s3_etag: "c93c0e68013b01a8374555ee791e085f"
-date: 2026-12-18
+title: 2016-08-Postkantoor 2018-01-12-A101 Plattegronden Nieuw (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/2016-08-Postkantoor 2018-01-12-A101 Plattegronden Nieuw
+  (Geanonimiseerd).pdf
+s3_etag: c93c0e68013b01a8374555ee791e085f
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwaanvraagtekeningen voor de nieuwbouw of herontwikkeling
+  van een postkantoor in Coevorden, waaronder plattegronden van de begane grond
+  en de tweede verdieping. Het betreft ontwerpstukken van een ontwerp- en
+  bouwadviesbureau; een besluit over de aanvraag is niet weergegeven.
+milestones: []
+ai_processed_at: '2026-12-18T06:09:32.646Z'
+ai_status: done
 ---
 
 D

@@ -1,9 +1,24 @@
 ---
-title: "28725-2017CM (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CM (Geanonimiseerd).pdf"
-s3_etag: "7d9cb15df53e6bc7a9c79e25c9be1dcd"
-date: 2026-12-18
+title: 28725-2017CM (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CM (Geanonimiseerd).pdf
+s3_etag: 7d9cb15df53e6bc7a9c79e25c9be1dcd
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bouwaanvraag voor de ontwikkeling van het Postkantoor in Coevorden bevat
+  tekeningen en gegevens over de nieuwe verblijfsgebieden op de begane grond, in
+  de kelder en op de eerste verdieping, waaronder oppervlakten, daglicht en
+  ventilatie. De aanvraag is ingediend door een niet nader geïdentificeerde
+  opdrachtgever; een besluituitkomst staat niet in de tekst.
+milestones: []
+ai_processed_at: '2026-12-18T06:42:02.992Z'
+ai_status: done
 ---
 
 Verblijgebieden begane grond nieuw.

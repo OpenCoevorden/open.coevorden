@@ -1,9 +1,29 @@
 ---
-title: "6738545_1654256151423_BIJLAGE_ontbrekende_gegevens_behorende_bij_de_omgevingsvergunning_zaak.pdf (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/6738545_1654256151423_BIJLAGE_ontbrekende_gegevens_behorende_bij_de_omgevingsvergunning_zaak.pdf (Geanonimiseerd).pdf"
-s3_etag: "c6da20576eeb5bbeb5509c7242ad3cbc"
-date: 2026-12-18
+title: >-
+  6738545_1654256151423_BIJLAGE_ontbrekende_gegevens_behorende_bij_de_omgevingsvergunning_zaak.pdf
+  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/6738545_1654256151423_BIJLAGE_ontbrekende_gegevens_behorende_bij_de_omgevingsvergunning_zaak.pdf
+  (Geanonimiseerd).pdf
+s3_etag: c6da20576eeb5bbeb5509c7242ad3cbc
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bijlage bevat aanvullende informatie voor een omgevingsvergunning voor
+  onderhoud en restauratie van een gebouw, waaronder tekeningen, schadeopnamen
+  en werkomschrijvingen; de aanvrager vermeldt dat de gevraagde stukken zijn
+  bijgevoegd. De kozijnen, boeien en goten blijven kleur 9010 en de plafonds
+  worden vanwege brandveiligheid brandvertragend afgewerkt met een verlaagd
+  plafond, waarover overleg is geweest met de Rijksdienst voor het Cultureel
+  Erfgoed.
+milestones: []
+ai_processed_at: '2026-12-18T07:17:04.443Z'
+ai_status: done
 ---
 
 BIJLAGE ontbrekende gegevens behorende bij de omgevingsvergunning zaak

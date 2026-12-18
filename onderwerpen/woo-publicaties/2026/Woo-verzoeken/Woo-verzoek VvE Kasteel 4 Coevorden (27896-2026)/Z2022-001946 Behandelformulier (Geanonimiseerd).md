@@ -1,9 +1,26 @@
 ---
-title: "Z2022-001946 Behandelformulier (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Z2022-001946 Behandelformulier (Geanonimiseerd).pdf"
-s3_etag: "74e94c32411f9f4d9681f6c830c3ce1a"
-date: 2026-12-18
+title: Z2022-001946 Behandelformulier (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Z2022-001946 Behandelformulier (Geanonimiseerd).pdf
+s3_etag: 74e94c32411f9f4d9681f6c830c3ce1a
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een behandelformulier voor een aanvraag omgevingsvergunning
+  van Peter van Dijk Coevorden B.V., met PDB/Design B.V. als gemachtigde, voor
+  werkzaamheden aan een monument aan Kasteel 4 in Coevorden. Het formulier bevat
+  toetsingsonderdelen en adviezen, maar vermeldt geen ingevulde beslissing over
+  de vergunning.
+milestones:
+  - date: '2022-02-15'
+    event: Aanvraag omgevingsvergunning ontvangen
+ai_processed_at: '2026-12-18T07:38:30.514Z'
+ai_status: done
 ---
 
 Behandelformulier Omgevingsvergunning

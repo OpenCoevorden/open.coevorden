@@ -1,9 +1,23 @@
 ---
-title: "31002-2018BZ (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018BZ (Geanonimiseerd).pdf"
-s3_etag: "fde1ac3a3695fdf8206e8c0c463d884e"
-date: 2026-12-18
+title: 31002-2018BZ (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018BZ (Geanonimiseerd).pdf
+s3_etag: fde1ac3a3695fdf8206e8c0c463d884e
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat plattegronden van de kelder met parkeervoorzieningen en de
+  begane grond voor de herontwikkeling van het voormalige Waterschapsgebouw.
+  Opdrachtgever is Peter van Dijk uit Coevorden; de tekeningen zijn opgesteld
+  voor de fase bouwaanvraag.
+milestones: []
+ai_processed_at: '2026-12-18T07:02:35.080Z'
+ai_status: done
 ---
 
 ®

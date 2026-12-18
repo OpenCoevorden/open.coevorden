@@ -1,9 +1,27 @@
 ---
-title: "Behandelformulier (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Behandelformulier (Geanonimiseerd).pdf"
-s3_etag: "ba14662d721a2a185a5535593e3ad46d"
-date: 2026-12-18
+title: Behandelformulier (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Behandelformulier (Geanonimiseerd).pdf
+s3_etag: ba14662d721a2a185a5535593e3ad46d
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden behandelde de aanvraag van Peter van Dijk Coevorden B.V.
+  om het rijksmonumentale voormalige postkantoor aan Kasteel 4 te renoveren en
+  te herontwikkelen tot vijf appartementen, waarvoor afwijking van het
+  bestemmingsplan nodig was. De aanvraag kreeg een positieve beschikking;
+  meerdere zienswijzen werden ingediend en aan de vergunning zijn voorschriften
+  verbonden.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag omgevingsvergunning ingediend
+ai_processed_at: '2026-12-18T07:22:16.960Z'
+ai_status: done
 ---
 
 Behandelformulier Omgevingsvergunning

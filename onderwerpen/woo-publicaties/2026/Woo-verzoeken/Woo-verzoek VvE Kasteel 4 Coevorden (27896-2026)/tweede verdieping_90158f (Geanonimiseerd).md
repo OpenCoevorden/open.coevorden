@@ -1,9 +1,23 @@
 ---
-title: "tweede verdieping_90158f (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tweede verdieping_90158f (Geanonimiseerd).pdf"
-s3_etag: "c536f4e5dcb91fa31c7e04cd67a9f2a9"
-date: 2026-12-18
+title: tweede verdieping_90158f (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tweede verdieping_90158f (Geanonimiseerd).pdf
+s3_etag: c536f4e5dcb91fa31c7e04cd67a9f2a9
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een logboek van Phoenix BIO BV voor het project 45 App
+  Coevorden, gevestigd aan Kasteel 4 in Coevorden. Het bevat een plattegrond van
+  de tweede verdieping en onderdelen voor markers, certificaten, een eigen
+  oplossing en bestanden.
+milestones: []
+ai_processed_at: '2026-12-18T07:52:43.289Z'
+ai_status: done
 ---
 
 LOGBOOK

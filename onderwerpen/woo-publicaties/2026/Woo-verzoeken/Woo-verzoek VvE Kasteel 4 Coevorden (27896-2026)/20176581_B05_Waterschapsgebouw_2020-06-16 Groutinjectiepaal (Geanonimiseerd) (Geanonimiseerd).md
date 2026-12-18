@@ -1,9 +1,28 @@
 ---
-title: "20176581_B05_Waterschapsgebouw_2020-06-16 Groutinjectiepaal (Geanonimiseerd) (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/20176581_B05_Waterschapsgebouw_2020-06-16 Groutinjectiepaal (Geanonimiseerd) (Geanonimiseerd).pdf"
-s3_etag: "73a0f2e4a1a1b0b4b557cb06f0b816ed"
-date: 2026-12-18
+title: >-
+  20176581_B05_Waterschapsgebouw_2020-06-16 Groutinjectiepaal (Geanonimiseerd)
+  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/20176581_B05_Waterschapsgebouw_2020-06-16 Groutinjectiepaal
+  (Geanonimiseerd) (Geanonimiseerd).pdf
+s3_etag: 73a0f2e4a1a1b0b4b557cb06f0b816ed
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Goudstikker & de Vries maakte voor de ontwikkeling van het voormalige
+  postkantoor en waterschapsgebouw in Coevorden, in opdracht van Peter van Dijk
+  Coevorden B.V. en met Room + Schäfer als architect, een controleberekening
+  voor groutinjectiepalen onder de nieuwe lift. De berekening concludeert dat de
+  paalbelasting van 95 kN binnen het berekende netto draagvermogen van 100 kN
+  blijft en dat de fundering akkoord is.
+milestones: []
+ai_processed_at: '2026-12-18T06:17:15.970Z'
+ai_status: done
 ---
 
 ALMERE

@@ -1,9 +1,26 @@
 ---
-title: "31002-2018EC (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018EC (Geanonimiseerd).pdf"
-s3_etag: "4664855c3fbd80f3cf41aaadc00dcac4"
-date: 2026-12-18
+title: 31002-2018EC (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018EC (Geanonimiseerd).pdf
+s3_etag: 4664855c3fbd80f3cf41aaadc00dcac4
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Architectenbureau Room + Schäfer licht aan B&W van Coevorden ontbrekende
+  gegevens toe bij de aanvraag voor een omgevingsvergunning voor de verbouwing
+  van het voormalige waterschapsgebouw tot privéwoongebouw. De bijlage vermeldt
+  onder meer aangepaste tekeningen en aangeleverde informatie; voor de
+  bouwplaatsinrichting en het monitoringsplan vraagt de aanvrager om indiening
+  later als vergunningvoorwaarde, maar een besluit op de aanvraag staat er niet
+  in.
+milestones: []
+ai_processed_at: '2026-12-18T07:11:15.382Z'
+ai_status: done
 ---
 
 Waanderweg 146

@@ -1,9 +1,25 @@
 ---
-title: "31002-2018AX (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AX (Geanonimiseerd).pdf"
-s3_etag: "16570d2cbaa9017308a4df8c6438d713"
-date: 2026-12-18
+title: 31002-2018AX (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AX (Geanonimiseerd).pdf
+s3_etag: 16570d2cbaa9017308a4df8c6438d713
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Dit bouwaanvraagdocument beschrijft de brandveiligheidsvoorzieningen voor de
+  herontwikkeling van het voormalige waterschapsgebouw, waaronder een
+  parkeergarage, brandcompartimentering, vluchtwegen, rookmelders en
+  noodverlichting. De opdrachtgever is Peer van Dijk Coevorden en het ontwerp is
+  van architectenbureau Room + Schäfer; het document bevat een archiefexemplaar
+  van de brandveiligheidstekening.
+milestones: []
+ai_processed_at: '2026-12-18T06:56:16.459Z'
+ai_status: done
 ---
 
 STALLINGSGARAGE

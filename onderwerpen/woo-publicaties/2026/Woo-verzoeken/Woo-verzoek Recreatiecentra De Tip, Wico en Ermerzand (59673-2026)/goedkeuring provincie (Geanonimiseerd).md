@@ -1,9 +1,25 @@
 ---
-title: "goedkeuring provincie (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)/goedkeuring provincie (Geanonimiseerd).pdf"
-s3_etag: "23051014ecb45a74b57a7369750d7059"
-date: 2026-12-18
+title: goedkeuring provincie (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - 'Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en
+  Ermerzand (59673-2026)/goedkeuring provincie (Geanonimiseerd).pdf
+s3_etag: 23051014ecb45a74b57a7369750d7059
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Gedeputeerde Staten van Drenthe beoordeelden het door de gemeente Coevorden
+  vastgestelde facetbestemmingsplan voor recreatiecentra De Tip, Wico en
+  Ermerzand, waarmee recreatiewoningen tot 80 m² mogelijk worden. Omdat de
+  maatvergroting voldoende was onderbouwd en de gemeente beleid had tegen
+  permanente bewoning, keurden Gedeputeerde Staten het plan goed; er waren geen
+  bedenkingen ingediend.
+milestones: []
+ai_processed_at: '2026-12-18T07:58:37.032Z'
+ai_status: done
 ---
 
 provincie Drenthe

@@ -1,9 +1,25 @@
 ---
-title: "28725-2017CR (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CR (Geanonimiseerd).pdf"
-s3_etag: "601efeda37e50e06918d73edd4d74d56"
-date: 2026-12-18
+title: 28725-2017CR (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CR (Geanonimiseerd).pdf
+s3_etag: 601efeda37e50e06918d73edd4d74d56
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwtekeningen en een materialen- en kleurenstaat voor
+  werkzaamheden aan het postkantoor in Coevorden, met onder meer informatie over
+  gevels, dakpannen, metselwerk en kozijnen. Het betreft een bouwaanvraag; de
+  aanvrager is in de tekst geanonimiseerd.
+milestones:
+  - date: '2018-07-25'
+    event: Bouw(aan)vraag ingediend
+ai_processed_at: '2026-12-18T06:43:44.315Z'
+ai_status: done
 ---
 
 [— —

@@ -1,9 +1,23 @@
 ---
-title: "31002-2018CG (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018CG (Geanonimiseerd).pdf"
-s3_etag: "897780926a26c3d464ec0cd3f02507ac"
-date: 2026-12-18
+title: 31002-2018CG (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018CG (Geanonimiseerd).pdf
+s3_etag: 897780926a26c3d464ec0cd3f02507ac
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bouwaanvraagtekening toont doorsneden en de opbouw van gevels, dak en
+  vloeren, met onder meer isolatie, afwerking en bestaande constructiedelen. De
+  opdrachtgever is Peter van Dijk uit Coevorden; de tekening vermeldt geen
+  besluit over de aanvraag.
+milestones: []
+ai_processed_at: '2026-12-18T07:04:29.426Z'
+ai_status: done
 ---
 
 ©

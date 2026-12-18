@@ -1,9 +1,24 @@
 ---
-title: "2016-08-WMD-2018-10-19 BA A1-nieuw (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/2016-08-WMD-2018-10-19 BA A1-nieuw (Geanonimiseerd).pdf"
-s3_etag: "4c88f7839993377e365a0e2a4ea16d10"
-date: 2026-12-18
+title: 2016-08-WMD-2018-10-19 BA A1-nieuw (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/2016-08-WMD-2018-10-19 BA A1-nieuw (Geanonimiseerd).pdf
+s3_etag: 4c88f7839993377e365a0e2a4ea16d10
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwaanvraagtekeningen van Rens Architecten voor de
+  herontwikkeling van het voormalige waterschapsgebouw tot woningen, met onder
+  meer een parkeerkelder, bergingen en gemeenschappelijke ruimten. Opdrachtgever
+  is Peter van Dijk uit Coevorden; de stukken beschrijven het voorgestelde
+  ontwerp en de bouwkundige en technische uitwerking.
+milestones: []
+ai_processed_at: '2026-12-18T06:15:22.528Z'
+ai_status: done
 ---
 
 B. B.

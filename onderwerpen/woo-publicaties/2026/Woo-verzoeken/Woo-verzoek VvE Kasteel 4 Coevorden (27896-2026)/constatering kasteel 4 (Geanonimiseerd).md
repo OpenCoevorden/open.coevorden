@@ -1,9 +1,29 @@
 ---
-title: "constatering kasteel 4 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/constatering kasteel 4 (Geanonimiseerd).pdf"
-s3_etag: "b6b7a801b8202001c3cdc133e2cb308f"
-date: 2026-12-18
+title: constatering kasteel 4 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/constatering kasteel 4 (Geanonimiseerd).pdf
+s3_etag: b6b7a801b8202001c3cdc133e2cb308f
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stelt dat de geadresseerde zonder vergunning voegwerk
+  verwijdert en vervangt aan het rijksmonumentale voormalige postkantoor aan
+  Kasteel 4, terwijl de eerdere vergunning voor renovatie en herontwikkeling
+  deze werkzaamheden niet omvat. De gemeente verzoekt uiterlijk 15 februari 2022
+  een omgevingsvergunning aan te vragen en biedt gelegenheid een zienswijze in
+  te dienen; bij uitblijven van een aanvraag kan een handhavingstraject volgen.
+milestones:
+  - date: '2018-08-06'
+    event: >-
+      Omgevingsvergunning verleend voor renovatie en herontwikkeling van het
+      rijksmonument.
+ai_processed_at: '2026-12-18T07:41:26.479Z'
+ai_status: done
 ---
 
 Gemeente

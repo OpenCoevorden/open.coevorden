@@ -1,9 +1,23 @@
 ---
-title: "Eerste verdieping_0216b0 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Eerste verdieping_0216b0 (Geanonimiseerd).pdf"
-s3_etag: "88b7895a00ca98685d3064027fb862ee"
-date: 2026-12-18
+title: Eerste verdieping_0216b0 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Eerste verdieping_0216b0 (Geanonimiseerd).pdf
+s3_etag: 88b7895a00ca98685d3064027fb862ee
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een logboek van brandwerende afdichtingen bij het project ‘45
+  App Coevorden’ van Phoenix BIO BV, met toepassingen van Oryx Grafite FR en
+  Mulcol Multicollar Slim bij doorvoeringen door vloeren en een flexibele wand.
+  De geregistreerde oplossingen zijn op 26 november 2020 goedgekeurd.
+milestones: []
+ai_processed_at: '2026-12-18T07:26:55.271Z'
+ai_status: done
 ---
 
 LOGBOOK

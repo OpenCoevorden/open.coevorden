@@ -1,9 +1,27 @@
 ---
-title: "2016-08-Postkantoor Bouwbesluit 2018-1-12-ventilatieberekening (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/2016-08-Postkantoor Bouwbesluit 2018-1-12-ventilatieberekening (Geanonimiseerd).pdf"
-s3_etag: "caab220ab638600c5e92bc6cc170ba24"
-date: 2026-12-18
+title: >-
+  2016-08-Postkantoor Bouwbesluit 2018-1-12-ventilatieberekening
+  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/2016-08-Postkantoor Bouwbesluit 2018-1-12-ventilatieberekening
+  (Geanonimiseerd).pdf
+s3_etag: caab220ab638600c5e92bc6cc170ba24
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Dit document bevat een ventilatieberekening voor de appartementen 1 tot en met
+  5 in het project Postkantoor Coevorden, in opdracht van Peter van Dijk
+  Coevorden BV. Per ruimte zijn toevoer- en afvoerdebieten berekend en per
+  appartement zijn totalen en Brink Renovent-ventilatie-units (type 180 of 300)
+  vermeld.
+milestones: []
+ai_processed_at: '2026-12-18T06:14:27.359Z'
+ai_status: done
 ---
 
 werk Postkantoor Coevorden

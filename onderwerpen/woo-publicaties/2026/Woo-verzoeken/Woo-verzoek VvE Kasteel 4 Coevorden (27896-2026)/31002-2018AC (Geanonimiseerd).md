@@ -1,9 +1,27 @@
 ---
-title: "31002-2018AC (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AC (Geanonimiseerd).pdf"
-s3_etag: "859422b49b47e9a2cec4fa5ba80cacb9"
-date: 2026-12-18
+title: 31002-2018AC (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AC (Geanonimiseerd).pdf
+s3_etag: 859422b49b47e9a2cec4fa5ba80cacb9
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden stuurt Peter van Dijk Coevorden B.V. de beschikking op
+  de aanvraag omgevingsvergunning met kenmerk 31002-2018. De uitkomst van de
+  aanvraag staat niet in deze begeleidende brief; het besluit wordt gepubliceerd
+  en voor de aanvraag worden leges in rekening gebracht.
+milestones:
+  - date: '2018-10-23'
+    event: Aanvraag omgevingsvergunning ingediend
+  - date: '2019-02-21'
+    event: Besluit op de aanvraag omgevingsvergunning genomen
+ai_processed_at: '2026-12-18T06:49:17.501Z'
+ai_status: done
 ---
 
 Gemeente

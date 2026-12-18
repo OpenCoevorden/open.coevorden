@@ -1,9 +1,30 @@
 ---
-title: "Besluit 21 februari 2019 vergunning 31002-2018 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Besluit 21 februari 2019 vergunning 31002-2018 (Geanonimiseerd).pdf"
-s3_etag: "8cbe8efb897d8c3043aae5799195b785"
-date: 2026-12-18
+title: Besluit 21 februari 2019 vergunning 31002-2018 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Besluit 21 februari 2019 vergunning 31002-2018
+  (Geanonimiseerd).pdf
+s3_etag: 8cbe8efb897d8c3043aae5799195b785
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden verleent Peter van Dijk Coevorden B.V. een
+  omgevingsvergunning voor de renovatie en herontwikkeling van het voormalige
+  waterschapsgebouw aan Kasteel 4 tot vijf appartementen, voor de activiteiten
+  bouwen en planologisch strijdig gebruik. Aan de vergunning zijn voorschriften
+  verbonden, onder meer over bouwplaatsinrichting, monitoring van omliggende
+  gebouwen en bouwveiligheid.
+milestones:
+  - date: '2018-10-23'
+    event: Aanvraag omgevingsvergunning ingediend.
+  - date: '2019-02-21'
+    event: Omgevingsvergunning verleend.
+ai_processed_at: '2026-12-18T07:23:03.925Z'
+ai_status: done
 ---
 
 \RCHIEFEXEMPLAAR

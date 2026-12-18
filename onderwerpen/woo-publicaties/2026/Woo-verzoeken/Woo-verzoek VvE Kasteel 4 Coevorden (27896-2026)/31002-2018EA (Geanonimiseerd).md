@@ -1,9 +1,26 @@
 ---
-title: "31002-2018EA (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018EA (Geanonimiseerd).pdf"
-s3_etag: "d69bcfa669d66fb95d5e04c263c8be75"
-date: 2026-12-18
+title: 31002-2018EA (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018EA (Geanonimiseerd).pdf
+s3_etag: d69bcfa669d66fb95d5e04c263c8be75
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat een kostenraming voor de transformatie van het
+  Waterschapsgebouw in Coevorden, gebaseerd op het definitief ontwerp van 28
+  maart 2017, met werkzaamheden aan onder meer de constructie, gevels, afbouw en
+  installaties; diverse posten, waaronder vergunningen, bouwplaatskosten en
+  terreininrichting, zijn uitgesloten. De geraamde totale kosten bedragen €
+  1.239.088,42 exclusief btw; er worden geen betrokken organisaties bij naam
+  genoemd.
+milestones: []
+ai_processed_at: '2026-12-18T07:10:33.176Z'
+ai_status: done
 ---
 
 Coevorden, transformatie Waterschapsgebouw

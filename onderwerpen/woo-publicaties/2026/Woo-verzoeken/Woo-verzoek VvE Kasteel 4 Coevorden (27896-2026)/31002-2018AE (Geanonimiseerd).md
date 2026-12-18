@@ -1,9 +1,29 @@
 ---
-title: "31002-2018AE (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AE (Geanonimiseerd).pdf"
-s3_etag: "e9f0485122dd0dc7f4d5beab90861f21"
-date: 2026-12-18
+title: 31002-2018AE (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AE (Geanonimiseerd).pdf
+s3_etag: e9f0485122dd0dc7f4d5beab90861f21
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Peter van Dijk Coevorden B.V. heeft bij de gemeente Coevorden een aanvraag
+  ingediend voor de herontwikkeling van het voormalige waterschapsgebouw, met
+  renovatie, een nieuwe buitengevel en een extra bouwlaag; Room ontwerp en
+  bouwadvies is betrokken als adviseur. De aanvraag van 23 oktober 2018 vervangt
+  een eerdere aanvraag en betreft onder meer bouwen, maar in het document staat
+  geen besluit over de vergunning.
+milestones:
+  - date: '2018-10-23'
+    event: >-
+      Aanvraag ingediend voor herontwikkeling van het voormalige
+      waterschapsgebouw.
+ai_processed_at: '2026-12-18T06:50:00.736Z'
+ai_status: done
 ---
 
 Referentienummer Datum ontvangst

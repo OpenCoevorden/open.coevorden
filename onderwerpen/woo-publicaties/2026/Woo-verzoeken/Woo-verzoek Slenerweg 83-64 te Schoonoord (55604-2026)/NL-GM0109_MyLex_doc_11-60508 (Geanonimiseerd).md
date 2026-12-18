@@ -1,9 +1,25 @@
 ---
-title: "NL-GM0109_MyLex_doc_11-60508 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Slenerweg 83-64 te Schoonoord (55604-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Slenerweg 83-64 te Schoonoord (55604-2026)/NL-GM0109_MyLex_doc_11-60508 (Geanonimiseerd).pdf"
-s3_etag: "bce8a8cfe4933ccffa5d75821ecf0dab"
-date: 2026-12-18
+title: NL-GM0109_MyLex_doc_11-60508 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Slenerweg 83-64 te Schoonoord (55604-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Slenerweg 83-64 te Schoonoord
+  (55604-2026)/NL-GM0109_MyLex_doc_11-60508 (Geanonimiseerd).pdf
+s3_etag: bce8a8cfe4933ccffa5d75821ecf0dab
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Twee aanvragers verzoeken het college van B&W van Coevorden om een
+  perceelgebonden beschikking voor permanente bewoning van hun recreatiewoning.
+  Zij beroepen zich op de planregel die voortzetting toestaat wanneer de woning
+  al vóór 15 september 1997 permanent werd bewoond.
+milestones:
+  - date: '2011-09-14'
+    event: Aanvraag perceelgebonden beschikking voor permanente bewoning ingediend.
+ai_processed_at: '2026-12-18T07:55:18.172Z'
+ai_status: done
 ---
 
 me = EAA oe

@@ -1,9 +1,27 @@
 ---
-title: "28725-2017AD (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AD (Geanonimiseerd).pdf"
-s3_etag: "312f5012e082429367eac4649442eac6"
-date: 2026-12-18
+title: 28725-2017AD (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AD (Geanonimiseerd).pdf
+s3_etag: 312f5012e082429367eac4649442eac6
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden zendt de aanvrager de beschikking op diens aanvraag om
+  een omgevingsvergunning (kenmerk 28725-2017). Het besluit wordt gepubliceerd
+  en de aanvrager ontvangt nog een nota voor de verschuldigde leges; de
+  inhoudelijke uitkomst van de aanvraag staat niet in deze brief.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag omgevingsvergunning ingediend.
+  - date: '2018-08-06'
+    event: Besluit op de aanvraag omgevingsvergunning toegezonden.
+ai_processed_at: '2026-12-18T06:23:40.088Z'
+ai_status: done
 ---
 
 G t

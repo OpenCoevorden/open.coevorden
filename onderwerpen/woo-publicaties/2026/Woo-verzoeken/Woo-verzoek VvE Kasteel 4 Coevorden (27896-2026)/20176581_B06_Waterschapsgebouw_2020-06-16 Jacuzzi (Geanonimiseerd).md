@@ -1,9 +1,26 @@
 ---
-title: "20176581_B06_Waterschapsgebouw_2020-06-16 Jacuzzi (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/20176581_B06_Waterschapsgebouw_2020-06-16 Jacuzzi (Geanonimiseerd).pdf"
-s3_etag: "837d30ea55f3d8753aad864097d3aa1d"
-date: 2026-12-18
+title: 20176581_B06_Waterschapsgebouw_2020-06-16 Jacuzzi (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/20176581_B06_Waterschapsgebouw_2020-06-16 Jacuzzi
+  (Geanonimiseerd).pdf
+s3_etag: 837d30ea55f3d8753aad864097d3aa1d
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Goudstikker-de Vries B.V. onderzocht voor Peter van Dijk Coevorden B.V. de
+  constructieve gevolgen van een jacuzzi op het dakterras van de herontwikkeling
+  van het Postkantoor en Waterschapsgebouw in Coevorden, ontworpen door ROOM +
+  SCHÄFER architecten. De berekening concludeert dat de balklaag onder de
+  jacuzzi dubbel moet worden uitgevoerd en dat de stalen constructie, inclusief
+  de hoofdligger, voldoet.
+milestones: []
+ai_processed_at: '2026-12-18T06:17:39.093Z'
+ai_status: done
 ---
 
 ALMERE

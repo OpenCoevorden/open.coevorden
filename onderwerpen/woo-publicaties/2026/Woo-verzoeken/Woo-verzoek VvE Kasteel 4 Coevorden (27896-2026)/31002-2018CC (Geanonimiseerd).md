@@ -1,9 +1,23 @@
 ---
-title: "31002-2018CC (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018CC (Geanonimiseerd).pdf"
-s3_etag: "74c5b9a88fc9df2ea2c320e4464dfc91"
-date: 2026-12-18
+title: 31002-2018CC (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018CC (Geanonimiseerd).pdf
+s3_etag: 74c5b9a88fc9df2ea2c320e4464dfc91
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat een bouwkundige berekening voor de herontwikkeling van het
+  voormalige waterschapsgebouw, in opdracht van Peter van Dijk uit Coevorden,
+  met overzichten van gebruiks- en verblijfsoppervlakken en glasoppervlakken per
+  verdieping. De controle vermeldt dat aan de gestelde eis wordt voldaan.
+milestones: []
+ai_processed_at: '2026-12-18T07:03:44.658Z'
+ai_status: done
 ---
 
 enz

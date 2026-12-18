@@ -1,9 +1,30 @@
 ---
-title: "RP220 Besluit Wabo uitgebreide procedure (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/RP220 Besluit Wabo uitgebreide procedure (Geanonimiseerd).pdf"
-s3_etag: "101c5959e91992d604be177f2b70a239"
-date: 2026-12-18
+title: RP220 Besluit Wabo uitgebreide procedure (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/RP220 Besluit Wabo uitgebreide procedure (Geanonimiseerd).pdf
+s3_etag: 101c5959e91992d604be177f2b70a239
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het college van burgemeester en wethouders van Coevorden verleende Peter van
+  Dijk Coevorden B.V. een omgevingsvergunning voor de renovatie en
+  herontwikkeling van het rijksmonumentale voormalige postkantoor aan Kasteel 4
+  tot vijf appartementen. De vergunning omvat bouwen, planologisch strijdig
+  gebruik en monumentenactiviteiten; het bouwplan week af van het
+  bestemmingsplan, maar paste binnen het gemeentelijke woonplan en kreeg een
+  positief welstands- en monumentenadvies.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag omgevingsvergunning ingediend
+  - date: '2018-08-06'
+    event: Omgevingsvergunning verleend
+ai_processed_at: '2026-12-18T07:32:04.319Z'
+ai_status: done
 ---
 
 OMGEVINGSVERGUNNING

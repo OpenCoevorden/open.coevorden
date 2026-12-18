@@ -1,9 +1,32 @@
 ---
-title: "NL-GM0109_MyLex_doc_12-69375 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Slenerweg 83-64 te Schoonoord (55604-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Slenerweg 83-64 te Schoonoord (55604-2026)/NL-GM0109_MyLex_doc_12-69375 (Geanonimiseerd).pdf"
-s3_etag: "b6b07530ce15bd5d00787c77a48d4571"
-date: 2026-12-18
+title: NL-GM0109_MyLex_doc_12-69375 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek Slenerweg 83-64 te Schoonoord (55604-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Slenerweg 83-64 te Schoonoord
+  (55604-2026)/NL-GM0109_MyLex_doc_12-69375 (Geanonimiseerd).pdf
+s3_etag: b6b07530ce15bd5d00787c77a48d4571
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Bewoners vroegen de gemeente Coevorden om een perceelgebonden beschikking voor
+  permanente bewoning van hun recreatiewoning. De gemeente antwoordde dat zij op
+  grond van de overgangsregels van het bestemmingsplan en hun inschrijving op
+  het adres in 1996 de bewoning al mochten voortzetten, zodat een afzonderlijke
+  beschikking volgens de gemeente niets toevoegde.
+milestones:
+  - date: '2011-09-14'
+    event: >-
+      Aanvraag ingediend voor een perceelgebonden beschikking voor permanente
+      bewoning.
+  - date: '2012-02-20'
+    event: >-
+      Gemeente antwoordt dat geen aparte beschikking wordt afgegeven, omdat het
+      recht op permanente bewoning al bestaat.
+ai_processed_at: '2026-12-18T07:55:54.397Z'
+ai_status: done
 ---
 
 ed

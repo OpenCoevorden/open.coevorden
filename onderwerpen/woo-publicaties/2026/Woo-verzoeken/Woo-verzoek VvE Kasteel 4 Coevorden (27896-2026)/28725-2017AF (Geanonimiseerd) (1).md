@@ -1,9 +1,28 @@
 ---
-title: "28725-2017AF (Geanonimiseerd) (1)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AF (Geanonimiseerd) (1).pdf"
-s3_etag: "570a0e1a33a2a6649f615158a4b2c9f0"
-date: 2026-12-18
+title: 28725-2017AF (Geanonimiseerd) (1)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AF (Geanonimiseerd) (1).pdf
+s3_etag: 570a0e1a33a2a6649f615158a4b2c9f0
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Burgemeester en wethouders van Coevorden hebben een omgevingsvergunning
+  verleend voor de renovatie en herontwikkeling van het voormalige
+  rijksmonumentale postkantoor aan Kasteel 4 tot vijf appartementen.
+  Belanghebbenden kunnen binnen zes weken beroep instellen bij de Rechtbank
+  Noord-Nederland.
+milestones:
+  - date: '2018-08-06'
+    event: Omgevingsvergunning verleend; besluit verzonden.
+  - date: '2018-11-17'
+    event: Aanvraag ontvangen.
+ai_processed_at: '2026-12-18T06:24:46.121Z'
+ai_status: done
 ---
 
 KENNISGEVING

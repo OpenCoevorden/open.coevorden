@@ -1,9 +1,31 @@
 ---
-title: "Brief opvragen ontbrekende gegevens (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Brief opvragen ontbrekende gegevens (Geanonimiseerd).pdf"
-s3_etag: "d8b6c9db329ac1563d062751ac396f0d"
-date: 2026-12-18
+title: Brief opvragen ontbrekende gegevens (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Brief opvragen ontbrekende gegevens (Geanonimiseerd).pdf
+s3_etag: d8b6c9db329ac1563d062751ac396f0d
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden vraagt Peter van Dijk Coevorden B.V. om aanvullende
+  gegevens voor de omgevingsvergunning voor de renovatie en herontwikkeling van
+  het voormalige rijksmonumentale postkantoor aan Kasteel 4 tot vijf
+  appartementen, en om ook de samenhangende activiteiten voor onder meer bouwen,
+  slopen en afwijking van het bestemmingsplan aan te vragen. De aanvraag is
+  onvolledig; de beslistermijn is opgeschort en de stukken moeten uiterlijk 13
+  februari 2018 zijn ingediend, anders kan de aanvraag buiten behandeling worden
+  gesteld.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag omgevingsvergunning ingediend.
+  - date: '2017-12-19'
+    event: Beslistermijn opgeschort wegens ontbrekende gegevens.
+ai_processed_at: '2026-12-18T07:24:45.893Z'
+ai_status: done
 ---
 
 Postadres:

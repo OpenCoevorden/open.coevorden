@@ -1,9 +1,24 @@
 ---
-title: "31002-2018AQ (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AQ (Geanonimiseerd).pdf"
-s3_etag: "8c25cbb1f3e09ea8a374c4bd5ab5de12"
-date: 2026-12-18
+title: 31002-2018AQ (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AQ (Geanonimiseerd).pdf
+s3_etag: 8c25cbb1f3e09ea8a374c4bd5ab5de12
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat bouwtekeningen van de eerste en tweede verdieping voor de
+  herontwikkeling van het voormalige waterschapsgebouw, opgesteld door Room +
+  Schäfer Architecten. De tekeningen zijn onderdeel van een bouwaanvraag.
+milestones:
+  - date: '2019-01-31'
+    event: Bouwaanvraag ingediend
+ai_processed_at: '2026-12-18T06:53:20.759Z'
+ai_status: done
 ---
 
 we D

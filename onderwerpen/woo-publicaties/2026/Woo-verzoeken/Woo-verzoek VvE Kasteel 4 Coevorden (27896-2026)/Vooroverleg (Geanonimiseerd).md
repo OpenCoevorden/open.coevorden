@@ -1,9 +1,27 @@
 ---
-title: "Vooroverleg (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Vooroverleg (Geanonimiseerd).pdf"
-s3_etag: "c7d0846ff499e0b38cc23a08965dc24e-2"
-date: 2026-12-18
+title: Vooroverleg (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Vooroverleg (Geanonimiseerd).pdf
+s3_etag: c7d0846ff499e0b38cc23a08965dc24e-2
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document beschrijft het rijksmonumentale voormalige postkantoor in
+  Coevorden, eigendom van de gemeente, en plannen van een projectontwikkelaar om
+  het pand tot appartementen te herbestemmen, waaronder aanpassingen aan de
+  entree en het verplaatsen of verwijderen van een trap. De
+  welstands-/monumentencommissie van Het Oversticht vond de onderbouwing
+  onvoldoende en concludeerde dat de plannen monumentale waarden onaanvaardbaar
+  aantasten en niet voldoen aan redelijke eisen van welstand; zij vroeg om een
+  aangepast ontwerp.
+milestones: []
+ai_processed_at: '2026-12-18T07:37:09.119Z'
+ai_status: done
 ---
 
 1

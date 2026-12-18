@@ -1,9 +1,26 @@
 ---
-title: "20180523 Nota zienswijzen Kasteel 4 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/20180523 Nota zienswijzen Kasteel 4 (Geanonimiseerd).pdf"
-s3_etag: "753cd292d157d200b09b17a48f381762"
-date: 2026-12-18
+title: 20180523 Nota zienswijzen Kasteel 4 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/20180523 Nota zienswijzen Kasteel 4 (Geanonimiseerd).pdf
+s3_etag: 753cd292d157d200b09b17a48f381762
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden beoordeelt zienswijzen over de omgevingsvergunning voor
+  renovatie en herontwikkeling van het voormalige postkantoor, een rijksmonument
+  aan Kasteel 4; de indieners uitten vooral bezwaren over het naastgelegen
+  kantoorgebouw en de ontwikkeling van de citadelpunt. Eén zienswijze is
+  ontvankelijk en de andere niet, maar beide geven volgens de gemeente geen
+  aanleiding het plan aan te passen; ook de bezwaren over de aanvraagstukken en
+  ruimtelijke onderbouwing leiden niet tot wijziging.
+milestones: []
+ai_processed_at: '2026-12-18T06:18:13.778Z'
+ai_status: done
 ---
 
 ZIENSWIJZENOTA

@@ -1,9 +1,25 @@
 ---
-title: "28725-2017DB (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017DB (Geanonimiseerd).pdf"
-s3_etag: "bfa1af659e21c0af72dfe09af6088d68"
-date: 2026-12-18
+title: 28725-2017DB (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017DB (Geanonimiseerd).pdf
+s3_etag: bfa1af659e21c0af72dfe09af6088d68
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bouwtekening bevat details van de nieuwe en bestaande dakranden bij de
+  ontwikkeling van het Postkantoor in Coevorden, in opdracht van een
+  geanonimiseerde opdrachtgever. Bij de bestaande dakrand is aangegeven dat het
+  lood wordt hergebruikt.
+milestones:
+  - date: '2018-08-05'
+    event: Bouwaanvraag verzonden
+ai_processed_at: '2026-12-18T06:47:10.591Z'
+ai_status: done
 ---
 
 (geanonimiseerd)

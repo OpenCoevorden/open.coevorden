@@ -1,9 +1,24 @@
 ---
-title: "28725-2017BG (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017BG (Geanonimiseerd).pdf"
-s3_etag: "e82729285fa5c4f9b999ed329b0c0bb2"
-date: 2026-12-18
+title: 28725-2017BG (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017BG (Geanonimiseerd).pdf
+s3_etag: e82729285fa5c4f9b999ed329b0c0bb2
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Een architect stuurde aan de gemeente Coevorden een monster van een bruine
+  wasserstrichsteen voor de nieuwe gevels van het postkantoor en het voormalige
+  Waterschapsgebouw, met bewust gekozen contrast tussen de gebouwen. De steen
+  werd vooral geschikt gevonden voor het Waterschapsgebouw, maar moest nog door
+  betrokkenen worden goedgekeurd.
+milestones: []
+ai_processed_at: '2026-12-18T06:33:54.560Z'
+ai_status: done
 ---
 
 Van:

@@ -1,9 +1,24 @@
 ---
-title: "goedkeuringsbesluit (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)/goedkeuringsbesluit (Geanonimiseerd).pdf"
-s3_etag: "2004b66c9197f0424114c72074556acb"
-date: 2026-12-18
+title: goedkeuringsbesluit (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - 'Woo-verzoek Recreatiecentra De Tip, Wico en Ermerzand (59673-2026)'
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek Recreatiecentra De Tip, Wico en
+  Ermerzand (59673-2026)/goedkeuringsbesluit (Geanonimiseerd).pdf
+s3_etag: 2004b66c9197f0424114c72074556acb
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Gedeputeerde Staten verleenden op 26 april 1999 goedkeuring aan het
+  facetbestemmingsplan voor recreatiecentra De Tip, Wico en Ermerzand, dat
+  recreatiewoningen tot 80 m² toestaat en permanente bewoning tegengaat met
+  beperkte uitzonderingen. Voorgesteld werd de gemeenteraad over het
+  goedkeuringsbesluit te informeren via de lijst van ingekomen stukken.
+milestones: []
+ai_processed_at: '2026-12-18T07:58:55.774Z'
+ai_status: done
 ---
 
 Naam: Datum: 11 mei 1999 (geanonimiseerd)

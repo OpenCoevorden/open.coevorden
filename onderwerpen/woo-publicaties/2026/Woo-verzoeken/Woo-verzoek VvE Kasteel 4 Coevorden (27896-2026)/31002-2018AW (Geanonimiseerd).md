@@ -1,9 +1,24 @@
 ---
-title: "31002-2018AW (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AW (Geanonimiseerd).pdf"
-s3_etag: "51755912bc0e4b7a17125cf7dd958e29"
-date: 2026-12-18
+title: 31002-2018AW (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AW (Geanonimiseerd).pdf
+s3_etag: 51755912bc0e4b7a17125cf7dd958e29
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De bouwkundige details voor de herontwikkeling van het voormalige
+  Waterschapsgebouw in Coevorden tonen onder meer de gevel-, vloer- en
+  dakopbouw. Opdrachtgever is Peter van Dijk en het ontwerp is van Toom +
+  Schäfer architecten; op de tekening staat een akkoordstempel van de
+  monumentencommissie.
+milestones: []
+ai_processed_at: '2026-12-18T06:55:48.781Z'
+ai_status: done
 ---
 
 HE EE

@@ -1,9 +1,23 @@
 ---
-title: "tmp93CC (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmp93CC (Geanonimiseerd).pdf"
-s3_etag: "7631a8a915772bcadcb788f333221f44"
-date: 2026-12-18
+title: tmp93CC (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmp93CC (Geanonimiseerd).pdf
+s3_etag: 7631a8a915772bcadcb788f333221f44
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Totaal Groep Groningen vroeg de gemeente Coevorden om advies over de afvoer
+  van vuilwater bij de verbouwing van Kasteel 4 tot appartementen, vanwege de
+  beperkte hoogte van de parkeergarage. De bouwinspecteur gaf aan de vraag over
+  de afvoermogelijkheden aan een collega door te zetten.
+milestones: []
+ai_processed_at: '2026-12-18T07:47:02.797Z'
+ai_status: done
 ---
 
 Van: MN <

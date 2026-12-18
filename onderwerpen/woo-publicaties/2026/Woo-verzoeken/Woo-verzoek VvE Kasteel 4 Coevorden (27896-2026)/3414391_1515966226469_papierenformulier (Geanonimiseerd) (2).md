@@ -1,9 +1,27 @@
 ---
-title: "3414391_1515966226469_papierenformulier (Geanonimiseerd) (2)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/3414391_1515966226469_papierenformulier (Geanonimiseerd) (2).pdf"
-s3_etag: "1509dd6b84018fe43d4a3b7448dd30ca"
-date: 2026-12-18
+title: 3414391_1515966226469_papierenformulier (Geanonimiseerd) (2)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/3414391_1515966226469_papierenformulier (Geanonimiseerd) (2).pdf
+s3_etag: 1509dd6b84018fe43d4a3b7448dd30ca
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Peter van Dijk Coevorden B.V. heeft bij de gemeente Coevorden een aanvulling
+  ingediend op de aanvraag voor renovatie van het voormalige postkantoor aan de
+  Kasteelstraat 4. De aanvraag betreft sloopwerkzaamheden binnen een beschermd
+  stadsgezicht, verbouwing en afwijking van de ruimtelijke regels om het
+  leegstaande kantoor te behouden en om te zetten in appartementen; een besluit
+  over de aanvraag staat niet in het document.
+milestones:
+  - date: '2018-01-14'
+    event: Aanvulling op aanvraag ingediend
+ai_processed_at: '2026-12-18T07:14:29.067Z'
+ai_status: done
 ---
 
 Referentienummer Datum ontvangst

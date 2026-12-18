@@ -1,9 +1,31 @@
 ---
-title: "28725-2017AE (Geanonimiseerd) (1)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AE (Geanonimiseerd) (1).pdf"
-s3_etag: "09c67db193b378b4c6e94a60941ec69f"
-date: 2026-12-18
+title: 28725-2017AE (Geanonimiseerd) (1)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AE (Geanonimiseerd) (1).pdf
+s3_etag: 09c67db193b378b4c6e94a60941ec69f
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden behandelt zienswijzen over de omgevingsvergunning voor
+  renovatie en herontwikkeling van het voormalige postkantoor, een rijksmonument
+  aan Kasteel 4; de bezwaren richten zich vooral op naastgelegen terreinen en op
+  de onderbouwing en volledigheid van de aanvraag. Eén zienswijze is
+  ontvankelijk geacht vanwege een onjuiste publicatiedatum, de andere is wegens
+  termijnoverschrijding niet-ontvankelijk; de gemeente stelt dat de naastgelegen
+  panden buiten deze procedure vallen en dat geen ruimtelijke onderbouwing
+  vereist is, zodat de zienswijzen niet tot aanpassing van het plan leiden.
+milestones:
+  - date: '2018-08-06'
+    event: >-
+      Besluit over de omgevingsvergunning voor renovatie en herontwikkeling van
+      het voormalige postkantoor.
+ai_processed_at: '2026-12-18T06:24:21.616Z'
+ai_status: done
 ---
 
 VERZONDEN 0 6 AUG 2019 Gemeente

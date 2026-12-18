@@ -1,9 +1,25 @@
 ---
-title: "28725-2017CG (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CG (Geanonimiseerd).pdf"
-s3_etag: "c60f2df853bcfa0bfce2010f25818ed5"
-date: 2026-12-18
+title: 28725-2017CG (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CG (Geanonimiseerd).pdf
+s3_etag: c60f2df853bcfa0bfce2010f25818ed5
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een bouwaanvraagtekening met principedetails van de bestaande
+  situatie voor de ontwikkeling van het postkantoor in Coevorden. De tekening is
+  gericht aan de gemeente Coevorden en bevat een gemeentelijke zaakverwijzing en
+  verzendstempel.
+milestones:
+  - date: '2018-08-06'
+    event: Besluit van burgemeester en wethouders van Coevorden (nr. 28725/2017).
+ai_processed_at: '2026-12-18T06:39:54.071Z'
+ai_status: done
 ---
 
 waoorsoun

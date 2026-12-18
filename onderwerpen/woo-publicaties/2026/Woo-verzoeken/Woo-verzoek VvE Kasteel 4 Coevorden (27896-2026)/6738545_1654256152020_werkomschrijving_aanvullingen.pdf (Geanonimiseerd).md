@@ -1,9 +1,26 @@
 ---
-title: "6738545_1654256152020_werkomschrijving_aanvullingen.pdf (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/6738545_1654256152020_werkomschrijving_aanvullingen.pdf (Geanonimiseerd).pdf"
-s3_etag: "ac00d8635e8cfea13c26710f0ee515c7"
-date: 2026-12-18
+title: 6738545_1654256152020_werkomschrijving_aanvullingen.pdf (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/6738545_1654256152020_werkomschrijving_aanvullingen.pdf
+  (Geanonimiseerd).pdf
+s3_etag: ac00d8635e8cfea13c26710f0ee515c7
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Totaal Groep Groningen stuurt aan Bouwpunt de werkomschrijving voor onderhoud
+  en restauratie van het postkantoor in Coevorden, als aanvulling op ontbrekende
+  gegevens bij de bouwaanvraag. De werkzaamheden en uitgangspunten betreffen
+  onder meer voeg- en metselwerkherstel, de dakkapel, zandstenen speklagen,
+  dakpannen, buitenschilderwerk, boeidelen en kilgoten, met waar mogelijk behoud
+  van bestaande materialen.
+milestones: []
+ai_processed_at: '2026-12-18T07:19:29.388Z'
+ai_status: done
 ---
 
 bouwpunt

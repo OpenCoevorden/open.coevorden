@@ -1,9 +1,29 @@
 ---
-title: "31002-2018BJ (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018BJ (Geanonimiseerd).pdf"
-s3_etag: "fd938d30e5c3b6d1c94ea2be97210b8e"
-date: 2026-12-18
+title: 31002-2018BJ (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018BJ (Geanonimiseerd).pdf
+s3_etag: fd938d30e5c3b6d1c94ea2be97210b8e
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Peter van Dijk Coevorden B.V. vroeg, met Room ontwerp en bouwadvies als
+  gemachtigde, een omgevingsvergunning aan voor de renovatie en herontwikkeling
+  van het voormalige waterschapsgebouw aan Kasteel 4 in Coevorden tot vijf
+  appartementen. De vergunning is positief verleend, met afwijking van het
+  bestemmingsplan voor onder meer bouwen buiten het bouwvlak en de extra
+  bouwhoogte, en met voorschriften voor de uitvoering.
+milestones:
+  - date: '2018-10-23'
+    event: Aanvraag omgevingsvergunning ingediend.
+  - date: '2019-02-22'
+    event: Omgevingsvergunning positief beslist; uiterste verzenddatum.
+ai_processed_at: '2026-12-18T06:59:00.291Z'
+ai_status: done
 ---
 
 AROHIEFEKEMPLAAR

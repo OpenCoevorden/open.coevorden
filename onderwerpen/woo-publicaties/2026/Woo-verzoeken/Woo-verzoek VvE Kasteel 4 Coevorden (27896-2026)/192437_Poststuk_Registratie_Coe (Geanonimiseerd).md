@@ -1,9 +1,24 @@
 ---
-title: "192437_Poststuk_Registratie_Coe (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/192437_Poststuk_Registratie_Coe (Geanonimiseerd).pdf"
-s3_etag: "3a88ed42ea2a1a7cfa74311f01f4cd44"
-date: 2026-12-18
+title: 192437_Poststuk_Registratie_Coe (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/192437_Poststuk_Registratie_Coe (Geanonimiseerd).pdf
+s3_etag: 3a88ed42ea2a1a7cfa74311f01f4cd44
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het Oversticht adviseert het college van B&W van Coevorden over de renovatie
+  en herontwikkeling van het voormalige postkantoor aan Kasteel 4, een
+  rijksmonument. De commissie waardeert het aangepaste plan en kan er in grote
+  lijnen mee instemmen, maar houdt een definitief positief advies aan totdat
+  onderdelen, waaronder de kozijnen en entree, verder zijn uitgewerkt.
+milestones: []
+ai_processed_at: '2026-12-18T06:08:04.182Z'
+ai_status: done
 ---
 
 Gemeente Coevorden

@@ -1,9 +1,26 @@
 ---
-title: "tmpA8BD (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmpA8BD (Geanonimiseerd).pdf"
-s3_etag: "88c2535a0418ba76cea2644a071e27bf"
-date: 2026-12-18
+title: tmpA8BD (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmpA8BD (Geanonimiseerd).pdf
+s3_etag: 88c2535a0418ba76cea2644a071e27bf
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Een afzender stuurde ramingen voor de verbouwing van het voormalige
+  postkantoor en waterschapsgebouw in Coevorden, zodat de bouwkosten voor de
+  legesaanvraag inzichtelijk waren; de ramingen waren voorlopig en bevatten
+  onder meer nog geen nieuwe kozijnen voor het postkantoor. De geraamde kosten
+  exclusief btw bedroegen circa €744.147 voor het postkantoor en €1.239.088 voor
+  het waterschapsgebouw, en moesten nog worden aangepast omdat het ontwerp en
+  proces niet waren afgerond.
+milestones: []
+ai_processed_at: '2026-12-18T07:49:28.773Z'
+ai_status: done
 ---
 
 Van: MN Me coevorden.nl> Verzonden: 06-02-

@@ -1,9 +1,38 @@
 ---
-title: "email Coevorden  Kasteel 4 voor de renovatie en het herontwikkelen van het voormalige Waterschapsgebouw naar vijf (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/email Coevorden  Kasteel 4 voor de renovatie en het herontwikkelen van het voormalige Waterschapsgebouw naar vijf (Geanonimiseerd).pdf"
-s3_etag: "4be5f98eee35f50fa8183eea71c342ad"
-date: 2026-12-18
+title: >-
+  email Coevorden  Kasteel 4 voor de renovatie en het herontwikkelen van het
+  voormalige Waterschapsgebouw naar vijf (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/email Coevorden  Kasteel 4 voor de renovatie en het
+  herontwikkelen van het voormalige Waterschapsgebouw naar vijf
+  (Geanonimiseerd).pdf
+s3_etag: 4be5f98eee35f50fa8183eea71c342ad
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Een indiener vraagt de gemeente Coevorden om alle stukken over twee
+  omgevingsvergunningaanvragen voor de renovatie en herontwikkeling van het
+  voormalige Waterschapsgebouw aan Kasteel 4 tot tien appartementen. Het verzoek
+  betreft zaaknummer 28.725-2017, inclusief het ontwerpbesluit, en zaaknummer
+  30.850-2017; de stukken worden gevraagd per e-mail toe te sturen.
+milestones:
+  - date: '2017-11-17'
+    event: Aanvraag omgevingsvergunning ingediend (zaak 28.725-2017).
+  - date: '2017-12-15'
+    event: Aanvraag omgevingsvergunning ingediend (zaak 30.850-2017).
+  - date: '2018-02-09'
+    event: Beslistermijn zaak 30.850-2017 met zes weken verlengd.
+  - date: '2018-03-05'
+    event: >-
+      Ontwerpbesluit tot verlening omgevingsvergunning gepubliceerd (zaak
+      28.725-2017).
+ai_processed_at: '2026-12-18T07:41:57.299Z'
+ai_status: done
 ---
 
 Info Mailbox

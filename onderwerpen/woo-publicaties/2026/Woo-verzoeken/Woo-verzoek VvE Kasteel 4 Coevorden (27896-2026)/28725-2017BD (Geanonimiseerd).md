@@ -1,9 +1,25 @@
 ---
-title: "28725-2017BD (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017BD (Geanonimiseerd).pdf"
-s3_etag: "04591f8f144fb0eb836e2e0afdb7dd9a"
-date: 2026-12-18
+title: 28725-2017BD (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017BD (Geanonimiseerd).pdf
+s3_etag: 04591f8f144fb0eb836e2e0afdb7dd9a
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  ROOM Ontwerp en Bouwadvies licht aan de gemeente Coevorden het definitieve
+  ontwerp toe voor de herontwikkeling van het monumentale postkantoor en het
+  Waterschapgebouw tot appartementen. Het plan behoudt en toont waar mogelijk
+  waardevolle historische onderdelen van het postkantoor en voorziet daarnaast
+  in aanpassingen aan gevels, isolatie, daglicht, bergingen en buitenruimten; de
+  toelichting beschrijft het ontwerp, niet een besluit over goedkeuring.
+milestones: []
+ai_processed_at: '2026-12-18T06:32:42.719Z'
+ai_status: done
 ---
 
 Waanderweg 146 | 7812 HZ Emmen

@@ -1,9 +1,25 @@
 ---
-title: "28725-2017CQ (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017CQ (Geanonimiseerd).pdf"
-s3_etag: "6ca54b59505bdc423fc43aa3004fca40"
-date: 2026-12-18
+title: 28725-2017CQ (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017CQ (Geanonimiseerd).pdf
+s3_etag: 6ca54b59505bdc423fc43aa3004fca40
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een bouwtekening over de brandveiligheid van een gebouw, met
+  de brandcompartimenten op de begane grond en verdiepingen en aanduidingen van
+  onder meer brandwerende deuren, schachten en noodverlichting. Het betreft een
+  bouwaanvraag; de betrokken partijen en een uitkomst zijn niet vermeld.
+milestones:
+  - date: '2010-07-25'
+    event: Bouwaanvraag ingediend
+ai_processed_at: '2026-12-18T06:43:17.518Z'
+ai_status: done
 ---
 
 (geanonimiseerd) (geanonimiseerd)

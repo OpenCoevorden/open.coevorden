@@ -1,9 +1,30 @@
 ---
-title: "Verzoek aanvullende gegevens aanvraag Wabo uitgebreide procedure pdbdesign B.V. (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Verzoek aanvullende gegevens aanvraag Wabo uitgebreide procedure pdbdesign B.V. (Geanonimiseerd).pdf"
-s3_etag: "cc334d814c5c769e47bb9c0aaa78f4b1"
-date: 2026-12-18
+title: >-
+  Verzoek aanvullende gegevens aanvraag Wabo uitgebreide procedure pdbdesign
+  B.V. (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Verzoek aanvullende gegevens aanvraag Wabo uitgebreide procedure
+  pdbdesign B.V. (Geanonimiseerd).pdf
+s3_etag: cc334d814c5c769e47bb9c0aaa78f4b1
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden vraagt Peter van Dijk Coevorden B.V. om aanvullende
+  gegevens voor de Wabo-aanvraag voor bouw-, sloop- en monumentenwerkzaamheden
+  aan Kasteel 4, waaronder tekeningen, een schadeopname, een werkomschrijving en
+  onderbouwing van de kozijnkleuren. De beslistermijn is opgeschort totdat de
+  gegevens zijn ontvangen; als ze niet uiterlijk 31 mei 2022 volledig zijn
+  ingediend, kan de aanvraag buiten behandeling worden gesteld.
+milestones:
+  - date: '2022-02-15'
+    event: Omgevingsvergunning aangevraagd
+ai_processed_at: '2026-12-18T07:36:07.712Z'
+ai_status: done
 ---
 
 ni Gemeente

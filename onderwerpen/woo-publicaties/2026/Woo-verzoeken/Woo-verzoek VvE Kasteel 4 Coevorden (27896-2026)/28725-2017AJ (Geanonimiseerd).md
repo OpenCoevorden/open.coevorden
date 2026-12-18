@@ -1,9 +1,28 @@
 ---
-title: "28725-2017AJ (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AJ (Geanonimiseerd).pdf"
-s3_etag: "0b7c078819653486676b63f2fb0c8c82"
-date: 2026-12-18
+title: 28725-2017AJ (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AJ (Geanonimiseerd).pdf
+s3_etag: 0b7c078819653486676b63f2fb0c8c82
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Veiligheidsregio Drenthe adviseert de gemeente Coevorden over de
+  omgevingsvergunning voor de renovatie van het voormalige postkantoor aan
+  Kasteel 4 tot vijf appartementen. Het bouwplan voldoet onder de voorwaarde dat
+  vóór de bouw met detailtekeningen en/of berekeningen wordt aangetoond dat de
+  brandwerendheid bij brandoverslagtrajecten aan de eisen voldoet.
+milestones:
+  - date: '2018-07-26'
+    event: Aanvraag omgevingsvergunning (gewijzigde stukken) ingediend.
+  - date: '2018-08-06'
+    event: Besluit van burgemeester en wethouders van Coevorden.
+ai_processed_at: '2026-12-18T06:26:11.424Z'
+ai_status: done
 ---
 
 (9) BRANDWEER

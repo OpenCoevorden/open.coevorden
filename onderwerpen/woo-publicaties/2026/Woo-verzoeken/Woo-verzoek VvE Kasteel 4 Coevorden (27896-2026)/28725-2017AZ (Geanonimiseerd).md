@@ -1,9 +1,24 @@
 ---
-title: "28725-2017AZ (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AZ (Geanonimiseerd).pdf"
-s3_etag: "f5e32519235f3863b129132c13551a78"
-date: 2026-12-18
+title: 28725-2017AZ (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AZ (Geanonimiseerd).pdf
+s3_etag: f5e32519235f3863b129132c13551a78
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Groenewold analyseert voor Peter van Dijk Coevorden B.V. de kantorenmarkt in
+  Coevorden en concludeert dat er nauwelijks vraag is naar kantoorruimte, zeker
+  niet naar circa 1.000 m². De voorgestelde transformatie van de gebouwen naar
+  woonappartementen wordt daarom aanbevolen als de enige geschikte vorm van
+  hergebruik.
+milestones: []
+ai_processed_at: '2026-12-18T06:31:18.477Z'
+ai_status: done
 ---
 
 KOPIE GROENEWOLD

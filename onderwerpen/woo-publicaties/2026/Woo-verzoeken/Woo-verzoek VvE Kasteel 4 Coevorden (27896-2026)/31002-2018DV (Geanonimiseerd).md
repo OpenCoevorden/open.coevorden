@@ -1,9 +1,28 @@
 ---
-title: "31002-2018DV (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018DV (Geanonimiseerd).pdf"
-s3_etag: "d0461b1de593b560076adf14019ca2df"
-date: 2026-12-18
+title: 31002-2018DV (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018DV (Geanonimiseerd).pdf
+s3_etag: d0461b1de593b560076adf14019ca2df
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden en Peter van Dijk Coevorden B.V. sluiten een
+  planschadeverhaalsovereenkomst voor de renovatie en herontwikkeling van het
+  voormalige waterschapsgebouw aan Kasteel 4 tot vijf appartementen, waarvoor
+  van het bestemmingsplan moet worden afgeweken. De gemeente is bereid de
+  planologische maatregel verder in procedure te brengen, mits de verzoeker de
+  eventuele planschade en bijbehorende advieskosten en wettelijke rente
+  vergoedt; de overeenkomst houdt geen definitieve vergunningverlening in.
+milestones:
+  - date: '2018-10-23'
+    event: Aanvraag om omgevingsvergunning ingediend.
+ai_processed_at: '2026-12-18T07:08:50.329Z'
+ai_status: done
 ---
 
 17 FEB 2019

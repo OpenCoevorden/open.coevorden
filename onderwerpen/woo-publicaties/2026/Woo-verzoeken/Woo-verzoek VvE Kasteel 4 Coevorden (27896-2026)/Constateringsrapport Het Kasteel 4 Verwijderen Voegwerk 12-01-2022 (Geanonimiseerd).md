@@ -1,9 +1,30 @@
 ---
-title: "Constateringsrapport Het Kasteel 4 Verwijderen Voegwerk 12-01-2022 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Constateringsrapport Het Kasteel 4 Verwijderen Voegwerk 12-01-2022 (Geanonimiseerd).pdf"
-s3_etag: "6563968f943eab28c9845ac51fdacd0d"
-date: 2026-12-18
+title: >-
+  Constateringsrapport Het Kasteel 4 Verwijderen Voegwerk 12-01-2022
+  (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Constateringsrapport Het Kasteel 4 Verwijderen Voegwerk
+  12-01-2022 (Geanonimiseerd).pdf
+s3_etag: 6563968f943eab28c9845ac51fdacd0d
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden constateerde bij het monumentale oude postkantoor aan
+  Kasteel 4, eigendom van de Vereniging van Eigenaren Kasteel 4, dat een
+  aannemer zonder omgevingsvergunning het voegwerk verwijderde. De gemeente
+  legde geen bouwstop op, maar sprak af dat het voegwerk onder toezicht in de
+  oude staat wordt hersteld en adviseerde de aannemer alsnog een vergunning aan
+  te vragen.
+milestones:
+  - date: '2022-01-12'
+    event: Besloten geen bouwstop op te leggen.
+ai_processed_at: '2026-12-18T07:26:23.722Z'
+ai_status: done
 ---
 
 FD Gemeente

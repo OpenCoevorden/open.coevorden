@@ -1,9 +1,25 @@
 ---
-title: "tmp9B48 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmp9B48 (Geanonimiseerd).pdf"
-s3_etag: "ee2b5c3ff3f8d4ca35770d0ca6a66fc0"
-date: 2026-12-18
+title: tmp9B48 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmp9B48 (Geanonimiseerd).pdf
+s3_etag: ee2b5c3ff3f8d4ca35770d0ca6a66fc0
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden, Totaal Groep Groningen, een architect en betrokkenen
+  van Cultureel Erfgoed overleggen over de detaillering van de buitenkozijnen
+  van het voormalige postkantoor aan Kasteel 4. De gemeente vraagt of de
+  voorgestelde detaillering afwijkt van de vergunning; zo ja, moeten
+  detailtekeningen via de klantmanager aan de monumentencommissie worden
+  voorgelegd en bij akkoord in de vergunning worden opgenomen.
+milestones: []
+ai_processed_at: '2026-12-18T07:47:54.424Z'
+ai_status: done
 ---
 
 Van: MN coc vorden.nl> (geanonimiseerd) (geanonimiseerd) (geanonimiseerd) (geanonimiseerd)

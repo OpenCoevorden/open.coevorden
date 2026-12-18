@@ -1,9 +1,24 @@
 ---
-title: "31002-2018AM (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018AM (Geanonimiseerd).pdf"
-s3_etag: "6c74ffb748b4737b38fc52b2540c9958"
-date: 2026-12-18
+title: 31002-2018AM (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018AM (Geanonimiseerd).pdf
+s3_etag: 6c74ffb748b4737b38fc52b2540c9958
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document betreft een bouwaanvraag met een architectuurtekening voor de
+  herontwikkeling van het voormalige Waterschapsgebouw, met de tweede verdieping
+  als onderdeel. Peter van Dijk uit Coevorden is de opdrachtgever en Room +
+  Schafer architecten is het architectenbureau; de tekening is als akkoord
+  aangeduid.
+milestones: []
+ai_processed_at: '2026-12-18T06:51:22.894Z'
+ai_status: done
 ---
 
 »

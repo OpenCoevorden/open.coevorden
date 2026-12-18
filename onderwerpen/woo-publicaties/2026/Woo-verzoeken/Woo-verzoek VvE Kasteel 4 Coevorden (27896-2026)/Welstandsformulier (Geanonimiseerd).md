@@ -1,9 +1,25 @@
 ---
-title: "Welstandsformulier (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Welstandsformulier (Geanonimiseerd).pdf"
-s3_etag: "7e5b2e5d1044858986ce3aaaa50e3098"
-date: 2026-12-18
+title: Welstandsformulier (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Welstandsformulier (Geanonimiseerd).pdf
+s3_etag: 7e5b2e5d1044858986ce3aaaa50e3098
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het Oversticht beoordeelde de renovatie en herontwikkeling van het voormalige
+  rijksmonumentale postkantoor aan Kasteel 4 in Coevorden tot vijf
+  appartementen, aangevraagd door Coevorden B.V. met ontwerp van Room ontwerp en
+  bouwadvies. De beoordeling betrof onder meer een aangepaste entreepartij en de
+  welstandscriteria voor de Historische Kern; het uiteindelijke oordeel is niet
+  eenduidig uit de tekst af te leiden.
+milestones: []
+ai_processed_at: '2026-12-18T07:37:45.443Z'
+ai_status: done
 ---
 
 HET OVERSTICHT

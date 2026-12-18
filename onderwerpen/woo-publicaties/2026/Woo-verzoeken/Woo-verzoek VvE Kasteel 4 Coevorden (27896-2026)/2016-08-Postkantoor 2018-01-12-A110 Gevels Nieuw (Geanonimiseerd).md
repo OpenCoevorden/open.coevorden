@@ -1,9 +1,27 @@
 ---
-title: "2016-08-Postkantoor 2018-01-12-A110 Gevels Nieuw (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/2016-08-Postkantoor 2018-01-12-A110 Gevels Nieuw (Geanonimiseerd).pdf"
-s3_etag: "6ae8cddf7b3df2b4fa08f72e9e65ffe9"
-date: 2026-12-18
+title: 2016-08-Postkantoor 2018-01-12-A110 Gevels Nieuw (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/2016-08-Postkantoor 2018-01-12-A110 Gevels Nieuw
+  (Geanonimiseerd).pdf
+s3_etag: 6ae8cddf7b3df2b4fa08f72e9e65ffe9
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat gevelontwerpen en een materialen- en kleurenstaat voor de
+  ontwikkeling van het Postkantoor in Coevorden, met onder meer nieuwe
+  dakpannen, gevels en balustrades. Het betreft een bouwaanvraag van een
+  geanonimiseerde opdrachtgever, met ontwerp en bouwadvies door een
+  geanonimiseerde partij.
+milestones:
+  - date: '2018-01-12'
+    event: Bouwaanvraagtekening opgesteld
+ai_processed_at: '2026-12-18T06:10:36.147Z'
+ai_status: done
 ---
 
 OEREN

@@ -1,9 +1,27 @@
 ---
-title: "6738545_1654256151837_locatieoverleg_1_monumentenzorg.pdf (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/6738545_1654256151837_locatieoverleg_1_monumentenzorg.pdf (Geanonimiseerd).pdf"
-s3_etag: "8df2d9e9f36e327c1f6d16dc8c957d01"
-date: 2026-12-18
+title: 6738545_1654256151837_locatieoverleg_1_monumentenzorg.pdf (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/6738545_1654256151837_locatieoverleg_1_monumentenzorg.pdf
+  (Geanonimiseerd).pdf
+s3_etag: 8df2d9e9f36e327c1f6d16dc8c957d01
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het overleg tussen de gemeente, de Rijksdienst voor het Cultureel Erfgoed en
+  betrokkenen ging over de verbouwing van het voormalige postkantoor in
+  Coevorden tot vijf appartementen en over geconstateerde afwijkingen van de
+  vergunning en schade aan het monumentale metselwerk en andere bouwdelen. De
+  werkzaamheden werden niet stilgelegd, maar er zijn herstel- en
+  onderzoeksmaatregelen afgesproken; wijzigingen ten opzichte van de vergunning
+  mogen pas na goedkeuring van de gemeente worden uitgevoerd.
+milestones: []
+ai_processed_at: '2026-12-18T07:18:34.878Z'
+ai_status: done
 ---
 
 PA

@@ -1,9 +1,24 @@
 ---
-title: "28725-2017BA (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017BA (Geanonimiseerd).pdf"
-s3_etag: "cb537aa13c21000595a4ef125436f3fc"
-date: 2026-12-18
+title: 28725-2017BA (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017BA (Geanonimiseerd).pdf
+s3_etag: cb537aa13c21000595a4ef125436f3fc
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document is een kostenraming voor de verbouwing van het Postkantoor tot
+  appartementen, gebaseerd op het definitief ontwerp van 28 maart 2017, met
+  werkzaamheden aan onder meer de constructie, gevels, kozijnen, trappen en
+  afwerking. De geraamde totale kosten bedragen € 744.147,06; betrokken partijen
+  worden niet genoemd.
+milestones: []
+ai_processed_at: '2026-12-18T06:31:37.986Z'
+ai_status: done
 ---
 
 Deze raming Is gebaseerd op onderstaande uitgangspunten

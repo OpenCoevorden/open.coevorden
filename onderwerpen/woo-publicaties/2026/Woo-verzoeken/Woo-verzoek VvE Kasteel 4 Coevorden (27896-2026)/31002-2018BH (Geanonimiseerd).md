@@ -1,9 +1,26 @@
 ---
-title: "31002-2018BH (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018BH (Geanonimiseerd).pdf"
-s3_etag: "85e0f230d700bd8769f3f640cebd67dc"
-date: 2026-12-18
+title: 31002-2018BH (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018BH (Geanonimiseerd).pdf
+s3_etag: 85e0f230d700bd8769f3f640cebd67dc
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Veiligheidsregio Drenthe adviseert de gemeente Coevorden over de
+  omgevingsvergunning voor de verbouwing van het pand aan Kasteel 4. De
+  vergunning kan volgens de brandweer worden verleend onder de voorwaarde dat
+  leidingen door brand- en rookwerende scheidingen worden afgewerkt met brand-
+  en rookwerende kleppen of manchetten.
+milestones:
+  - date: '2019-02-04'
+    event: Aanvraag omgevingsvergunning ingediend
+ai_processed_at: '2026-12-18T06:58:14.662Z'
+ai_status: done
 ---
 
 (9) BRANDWEER

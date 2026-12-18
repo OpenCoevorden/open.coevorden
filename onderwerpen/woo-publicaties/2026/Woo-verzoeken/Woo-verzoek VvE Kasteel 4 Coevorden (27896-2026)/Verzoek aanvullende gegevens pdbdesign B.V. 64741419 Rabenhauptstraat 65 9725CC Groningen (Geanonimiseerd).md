@@ -1,9 +1,29 @@
 ---
-title: "Verzoek aanvullende gegevens pdbdesign B.V. 64741419 Rabenhauptstraat 65 9725CC Groningen (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Verzoek aanvullende gegevens pdbdesign B.V. 64741419 Rabenhauptstraat 65 9725CC Groningen (Geanonimiseerd).pdf"
-s3_etag: "c5486de6c00a0160cd0a498aa7a452d0"
-date: 2026-12-18
+title: >-
+  Verzoek aanvullende gegevens pdbdesign B.V. 64741419 Rabenhauptstraat 65
+  9725CC Groningen (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Verzoek aanvullende gegevens pdbdesign B.V. 64741419
+  Rabenhauptstraat 65 9725CC Groningen (Geanonimiseerd).pdf
+s3_etag: c5486de6c00a0160cd0a498aa7a452d0
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden vraagt Peter van Dijk Coevorden B.V. om ontbrekende
+  gegevens aan te leveren bij de aanvraag voor een omgevingsvergunning voor
+  werkzaamheden aan het monument aan Kasteel 4. De aanvraag is onvolledig; de
+  beslistermijn is opgeschort en de gegevens moeten uiterlijk 31 mei 2022 binnen
+  zijn, anders kan de aanvraag buiten behandeling worden gesteld.
+milestones:
+  - date: '2022-02-15'
+    event: Aanvraag omgevingsvergunning ingediend
+ai_processed_at: '2026-12-18T07:36:35.571Z'
+ai_status: done
 ---
 
 Postadres:

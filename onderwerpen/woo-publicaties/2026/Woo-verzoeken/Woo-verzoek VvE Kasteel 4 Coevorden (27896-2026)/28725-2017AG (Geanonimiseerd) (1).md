@@ -1,9 +1,26 @@
 ---
-title: "28725-2017AG (Geanonimiseerd) (1)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AG (Geanonimiseerd) (1).pdf"
-s3_etag: "0ed9e6c8f5f4b9357ad4d59c3a535442"
-date: 2026-12-18
+title: 28725-2017AG (Geanonimiseerd) (1)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AG (Geanonimiseerd) (1).pdf
+s3_etag: 0ed9e6c8f5f4b9357ad4d59c3a535442
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden en Peter van Dijk Coevorden B.V. sloten een
+  planschadeverhaalsovereenkomst voor de afwijking van het bestemmingsplan die
+  nodig is om het voormalige postkantoor aan Kasteel 4 te renoveren en te
+  herontwikkelen tot vijf appartementen. De gemeente brengt de planologische
+  maatregel in procedure, terwijl de verzoeker eventuele planschade,
+  advieskosten en wettelijke rente vergoedt; de gemeente behoudt haar
+  publiekrechtelijke beslissingsbevoegdheid.
+milestones: []
+ai_processed_at: '2026-12-18T06:25:15.344Z'
+ai_status: done
 ---
 
 dd. 06 Aub. 2018 nr…

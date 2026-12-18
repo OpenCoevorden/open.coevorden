@@ -1,9 +1,26 @@
 ---
-title: "Veiligheidsplan Waterschapsgebouw Coevorden - 01 (002) (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Veiligheidsplan Waterschapsgebouw Coevorden - 01 (002) (Geanonimiseerd).pdf"
-s3_etag: "9ad6ce9e82b19f45f743815e5a1a946f"
-date: 2026-12-18
+title: Veiligheidsplan Waterschapsgebouw Coevorden - 01 (002) (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Veiligheidsplan Waterschapsgebouw Coevorden - 01 (002)
+  (Geanonimiseerd).pdf
+s3_etag: 9ad6ce9e82b19f45f743815e5a1a946f
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het veiligheidsplan beschrijft de verbouwing van het voormalige
+  waterschapsgebouw aan Kasteel 4 in Coevorden, uitgevoerd door Totaal Groep
+  Groningen voor vergunninghouder Peter van Dijk Coevorden BV. Het plan
+  behandelt maatregelen om risico’s voor omwonenden en gebruikers van de
+  openbare ruimte te beperken, waaronder steigers, kraangebruik, werktijden en
+  bouwplaatsinrichting; een goedkeuringsuitkomst staat niet vermeld.
+milestones: []
+ai_processed_at: '2026-12-18T07:34:43.950Z'
+ai_status: done
 ---
 
 Totaal Groep | Groningen

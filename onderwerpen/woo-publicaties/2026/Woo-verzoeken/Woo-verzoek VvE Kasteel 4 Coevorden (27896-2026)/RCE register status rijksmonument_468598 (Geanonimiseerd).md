@@ -1,9 +1,24 @@
 ---
-title: "RCE register status rijksmonument_468598 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/RCE register status rijksmonument_468598 (Geanonimiseerd).pdf"
-s3_etag: "400618513f1f27ec0a618d44ac0200a2"
-date: 2026-12-18
+title: RCE register status rijksmonument_468598 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/RCE register status rijksmonument_468598 (Geanonimiseerd).pdf
+s3_etag: 400618513f1f27ec0a618d44ac0200a2
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document beschrijft het voormalige postkantoor aan Kasteel 4 in Coevorden,
+  ontworpen door rijksbouwmeester C.H. Peters, gebouwd in 1892 en rond 1900
+  uitgebreid. Het gebouw is sinds 1994 een rijksmonument vanwege zijn
+  cultuurhistorische en architectuurhistorische waarde; de naoorlogse
+  uitbreiding en het gewijzigde interieur vallen buiten de bescherming.
+milestones: []
+ai_processed_at: '2026-12-18T07:31:45.550Z'
+ai_status: done
 ---
 
 Smallepad 5

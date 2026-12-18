@@ -1,9 +1,27 @@
 ---
-title: "Revisietekeningen 2022 met opmerkingen in relatie tot RCE rapport.pdf D2022-086445 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Revisietekeningen 2022 met opmerkingen in relatie tot RCE rapport.pdf D2022-086445 (Geanonimiseerd).pdf"
-s3_etag: "46f43be62676e9a82552bb74038171f8"
-date: 2026-12-18
+title: >-
+  Revisietekeningen 2022 met opmerkingen in relatie tot RCE rapport.pdf
+  D2022-086445 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Revisietekeningen 2022 met opmerkingen in relatie tot RCE
+  rapport.pdf D2022-086445 (Geanonimiseerd).pdf
+s3_etag: 46f43be62676e9a82552bb74038171f8
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Het document bevat revisietekeningen van pdb design voor de verbouwing van
+  Kasteel 4 in Coevorden, in opdracht van Peter van Dijk Projects. De tekeningen
+  betreffen plattegronden, gevelaanzichten en bouwkundige details van
+  vensterbanken, dakkapel en nokvorst, bestemd voor de aanvraag van een
+  omgevingsvergunning.
+milestones: []
+ai_processed_at: '2026-12-18T07:33:07.160Z'
+ai_status: done
 ---
 
 Projectnummer:

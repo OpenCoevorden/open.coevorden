@@ -1,9 +1,26 @@
 ---
-title: "31002-2018EJ (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018EJ (Geanonimiseerd).pdf"
-s3_etag: "4a82756fd69c828cf4649d4742867649"
-date: 2026-12-18
+title: 31002-2018EJ (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018EJ (Geanonimiseerd).pdf
+s3_etag: 4a82756fd69c828cf4649d4742867649
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Een beleidsmedewerker Verkeer en Vervoer van de gemeente Coevorden beoordeelt
+  de parkeerbehoefte voor het plan van een initiatiefnemer om 10 appartementen
+  te realiseren aan Kasteel 4. Bij de norm voor dure appartementen zijn 16
+  autoparkeerplaatsen nodig, waarvan 3 voor bezoekers; de 16 plaatsen in de
+  parkeerkelder en 2 plaatsen op eigen terrein voldoen daaraan, en als
+  fietsadvies worden 15 stallingsplaatsen voor bewoners en 5 tot 10 voor
+  bezoekers genoemd.
+milestones: []
+ai_processed_at: '2026-12-18T07:13:29.647Z'
+ai_status: done
 ---
 
 Van: De

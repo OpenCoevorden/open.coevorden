@@ -1,9 +1,25 @@
 ---
-title: "28725-2017BC (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017BC (Geanonimiseerd).pdf"
-s3_etag: "f59d945d8faf4b53da5879b40e64eeea"
-date: 2026-12-18
+title: 28725-2017BC (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017BC (Geanonimiseerd).pdf
+s3_etag: f59d945d8faf4b53da5879b40e64eeea
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Veiligheidsregio Drenthe adviseert de gemeente Coevorden over gewijzigde
+  stukken voor de omgevingsvergunning voor de verbouwing van het voormalige
+  postkantoor aan Kasteel 4 tot vijf appartementen. De gekozen WBDBO is akkoord,
+  maar de stukken moeten nog worden aangevuld of aangepast voor onder meer de
+  brandoverslagberekening, vluchtroutes, noodverlichting, rookmelders en
+  sleutelvrije deuren in gemeenschappelijke vluchtroutes.
+milestones: []
+ai_processed_at: '2026-12-18T06:32:20.822Z'
+ai_status: done
 ---
 
 \, BRANDWEER

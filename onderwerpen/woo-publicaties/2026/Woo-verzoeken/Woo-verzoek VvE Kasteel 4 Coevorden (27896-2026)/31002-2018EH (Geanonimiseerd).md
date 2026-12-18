@@ -1,9 +1,24 @@
 ---
-title: "31002-2018EH (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018EH (Geanonimiseerd).pdf"
-s3_etag: "88d78789691ec73c7e8e02dd8c6a550e"
-date: 2026-12-18
+title: 31002-2018EH (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018EH (Geanonimiseerd).pdf
+s3_etag: 88d78789691ec73c7e8e02dd8c6a550e
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Groenewold Bedrijfsmakelaars informeert Peter van Dijk Coevorden B.V. over de
+  kantorenmarkt in Coevorden en stelt dat er nauwelijks transacties zijn en
+  vrijwel geen vraag is naar kantoorruimte van circa 1.000 m². De makelaar
+  beveelt daarom aan de gebouwen te herontwikkelen tot woonappartementen als
+  enige geschikte manier van hergebruik.
+milestones: []
+ai_processed_at: '2026-12-18T07:13:12.009Z'
+ai_status: done
 ---
 
 GROENEWOLD

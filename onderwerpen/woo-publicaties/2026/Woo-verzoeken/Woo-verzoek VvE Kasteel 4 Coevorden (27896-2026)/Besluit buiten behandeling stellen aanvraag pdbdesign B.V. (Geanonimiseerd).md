@@ -1,9 +1,29 @@
 ---
-title: "Besluit buiten behandeling stellen aanvraag pdbdesign B.V. (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/Besluit buiten behandeling stellen aanvraag pdbdesign B.V. (Geanonimiseerd).pdf"
-s3_etag: "5afac21053ef4aa2a5eb0670a4a99b3f"
-date: 2026-12-18
+title: Besluit buiten behandeling stellen aanvraag pdbdesign B.V. (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/Besluit buiten behandeling stellen aanvraag pdbdesign B.V.
+  (Geanonimiseerd).pdf
+s3_etag: 5afac21053ef4aa2a5eb0670a4a99b3f
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden besloot de aanvraag van Peter van Dijk Coevorden B.V.
+  voor bouw-, sloop- en monumentenwerkzaamheden aan Kasteel 4 niet in
+  behandeling te nemen, omdat na een verzoek om aanvullende gegevens de aanvraag
+  onvolledig bleef. De aanvrager moet een nieuwe, complete aanvraag indienen;
+  niet-vergunde werkzaamheden mogen niet worden uitgevoerd, behalve voegwerk.
+milestones:
+  - date: '2022-02-15'
+    event: Aanvraag omgevingsvergunning ingediend.
+  - date: '2022-06-23'
+    event: Aanvraag buiten behandeling gesteld.
+ai_processed_at: '2026-12-18T07:23:23.525Z'
+ai_status: done
 ---
 
 Postadres:

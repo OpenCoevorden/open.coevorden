@@ -1,9 +1,25 @@
 ---
-title: "tmp6844 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmp6844 (Geanonimiseerd).pdf"
-s3_etag: "4c45f4a830428d98f2e1c182873362ce"
-date: 2026-12-18
+title: tmp6844 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmp6844 (Geanonimiseerd).pdf
+s3_etag: 4c45f4a830428d98f2e1c182873362ce
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De e-mails gaan over de verbouwing van Kasteel 4 in Coevorden: vanwege het
+  coronavirus is de geplande openingshandeling vervallen, maar de aannemer
+  bereidt de start van de werkzaamheden voor. Omdat de betrokken
+  gemeenteambtenaren zijn vertrokken, wordt binnen de gemeente een nieuw
+  aanspreekpunt gezocht; een medewerker biedt aan hierbij te helpen en dit wordt
+  teruggekoppeld.
+milestones: []
+ai_processed_at: '2026-12-18T07:45:31.442Z'
+ai_status: done
 ---
 
 Van: MN <o coevorden.nl> (geanonimiseerd) (geanonimiseerd) (geanonimiseerd) (geanonimiseerd)

@@ -1,9 +1,24 @@
 ---
-title: "tmpE918 (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/tmpE918 (Geanonimiseerd).pdf"
-s3_etag: "481a6d4cf30f933f5acc5f6617214e4a"
-date: 2026-12-18
+title: tmpE918 (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/tmpE918 (Geanonimiseerd).pdf
+s3_etag: 481a6d4cf30f933f5acc5f6617214e4a
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Totaal Groep Groningen stemt met de gemeente Coevorden, BCN en Rens
+  Architecten af over de verbouwing en renovatie van het Waterschapsgebouw en
+  het Postkantoor aan Kasteel 4; de steigers rond het Waterschapsgebouw worden
+  opgebouwd. Er wordt voorgesteld op 8 april om 13.30 uur op locatie bijeen te
+  komen, voorafgaand aan een afspraak om 14.30 uur.
+milestones: []
+ai_processed_at: '2026-12-18T07:51:03.953Z'
+ai_status: done
 ---
 
 (geanonimiseerd) (geanonimiseerd) Van: MM eotaalgroepgroningen.nl>

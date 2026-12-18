@@ -1,9 +1,26 @@
 ---
-title: "28725-2017AV (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/28725-2017AV (Geanonimiseerd).pdf"
-s3_etag: "4737ef0f24fa5e97892103a4da47e472"
-date: 2026-12-18
+title: 28725-2017AV (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/28725-2017AV (Geanonimiseerd).pdf
+s3_etag: 4737ef0f24fa5e97892103a4da47e472
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  Medewerkers van de gemeente Coevorden bespreken bij de ontwikkeling van
+  Kasteel 4 de omzetting van kantoorruimte naar woningen, waaronder de benodigde
+  onderbouwing volgens het bestemmingsplan, de woningcapaciteit en de
+  parkeerbehoefte. Er wordt uitgegaan van maximaal 16 appartementen bij Kasteel
+  4 en 12 bij de Citadelpunt; voor het onderzoek wordt een onderbouwing
+  aangeleverd en parkeren moet worden beoordeeld met inachtneming van de
+  bestaande parkeergarage en kantoorfunctie.
+milestones: []
+ai_processed_at: '2026-12-18T06:30:00.969Z'
+ai_status: done
 ---
 
 Verzonden: maandag 18 december 2017 12:00

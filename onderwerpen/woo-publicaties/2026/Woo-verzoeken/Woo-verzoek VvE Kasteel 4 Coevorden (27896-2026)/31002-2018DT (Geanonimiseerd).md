@@ -1,9 +1,32 @@
 ---
-title: "31002-2018DT (Geanonimiseerd)"
-maps: ["woo-publicaties","2026","Woo-verzoeken","Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)"]
-source: "woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)/31002-2018DT (Geanonimiseerd).pdf"
-s3_etag: "6d18337e1e7afb67b3787d49079f0d50"
-date: 2026-12-18
+title: 31002-2018DT (Geanonimiseerd)
+maps:
+  - woo-publicaties
+  - '2026'
+  - Woo-verzoeken
+  - Woo-verzoek VvE Kasteel 4 Coevorden (27896-2026)
+source: >-
+  woo-publicaties/2026/Woo-verzoeken/Woo-verzoek VvE Kasteel 4 Coevorden
+  (27896-2026)/31002-2018DT (Geanonimiseerd).pdf
+s3_etag: 6d18337e1e7afb67b3787d49079f0d50
+date: 2026-12-18T00:00:00.000Z
+summary: >-
+  De gemeente Coevorden behandelt de omgevingsvergunningaanvraag van Peter van
+  Dijk Coevorden B.V. voor de renovatie en herontwikkeling van het voormalige
+  waterschapsgebouw aan Kasteel 4 tot vijf appartementen. De gemeente verlengde
+  de termijn voor het aanleveren van ontbrekende gegevens tot 1 februari 2019;
+  de beslistermijn blijft opgeschort totdat de gegevens zijn ontvangen en de
+  aanvraag kan buiten behandeling worden gesteld als ze niet tijdig volledig
+  worden aangeleverd.
+milestones:
+  - date: '2018-10-23'
+    event: Aanvraag omgevingsvergunning ingediend.
+  - date: '2019-01-24'
+    event: >-
+      Termijn voor het aanleveren van aanvullende gegevens verlengd tot
+      2019-02-01.
+ai_processed_at: '2026-12-18T07:08:09.209Z'
+ai_status: done
 ---
 
 ARCRIEFEKEMPLAAR
