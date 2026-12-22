@@ -11,7 +11,7 @@ source: >-
 s3_etag: ff3c8e14bf8531ba86b194af2bfee90a
 date: 2026-12-18T00:00:00.000Z
 ai_status: no_content
-ai_processed_at: '2026-12-21T06:42:34.577Z'
+ai_processed_at: '2026-12-22T07:13:43.284Z'
 ---
 
 architecten bna
