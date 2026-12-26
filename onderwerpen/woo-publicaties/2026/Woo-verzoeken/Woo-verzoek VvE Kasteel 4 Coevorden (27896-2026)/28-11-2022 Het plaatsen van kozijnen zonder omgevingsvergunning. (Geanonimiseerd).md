@@ -14,7 +14,7 @@ source: >-
 s3_etag: d6fc42158e31575432997a5c3fc3b3f9
 date: 2026-12-18T00:00:00.000Z
 ai_status: no_content
-ai_processed_at: '2026-12-25T07:16:30.515Z'
+ai_processed_at: '2026-12-26T06:54:09.899Z'
 ---
 
 Netwerk:28 nov. 2022 08:50:06 CET

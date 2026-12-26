@@ -11,7 +11,7 @@ source: >-
 s3_etag: 0419a33ebe37b27ddbc8b03bcf2438b4
 date: 2026-12-18T00:00:00.000Z
 ai_status: no_content
-ai_processed_at: '2026-12-25T07:16:30.527Z'
+ai_processed_at: '2026-12-26T06:54:09.912Z'
 ---
 
 Voorgevel 20m - .
