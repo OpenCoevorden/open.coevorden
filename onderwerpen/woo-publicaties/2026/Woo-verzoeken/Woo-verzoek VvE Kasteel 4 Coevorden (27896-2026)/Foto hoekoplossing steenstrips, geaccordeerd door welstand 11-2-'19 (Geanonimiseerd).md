@@ -14,7 +14,7 @@ source: >-
 s3_etag: 9c8956941b6a5ef8553343bf22d0c7ef
 date: 2026-12-18T00:00:00.000Z
 ai_status: no_content
-ai_processed_at: '2026-12-27T06:46:54.633Z'
+ai_processed_at: '2026-12-28T07:37:44.169Z'
 ---
 
 
