@@ -38,8 +38,9 @@
                                 builds), en filters[] (welke Pagefind-filters).
       Vertalingen/labels      → het TRANSLATIONS-object (onderin <script>).
       Zoekgedrag              → er wordt ALTIJD exact gezocht (processTerm in
-                                ensureInit()). De term voor de knop "Alle
-                                Woo-dossiers" staat in ALLE_WOO_TERM.
+                                ensureInit()). Uitzondering: de knop "Alle
+                                dossiers" (ALLE_TERM) toont altijd alle
+                                documenten van het onderwerp.
       Inventarislijst bovenaan→ VOORRANG_WOORD. Zie "Voorrang in de
                                 resultaten" in het <script>.
     =========================================================================
@@ -570,7 +571,7 @@
                     <div class="search-options">
                         <div id="search-mode-buttons" class="search-mode-buttons hidden">
                             <button type="button" class="search-mode-button active" id="btn-zoeken">Zoeken</button>
-                            <button type="button" class="search-mode-button" id="btn-alle-woo">Alle Woo-dossiers</button>
+                            <button type="button" class="search-mode-button" id="btn-alle">Alle dossiers</button>
                         </div>
                     </div>
 
@@ -656,8 +657,16 @@
             
         ];
 
-        // Zoekterm die de knop "Alle Woo-dossiers" invult.
-        const ALLE_WOO_TERM = "woo";
+        // Term van de knop "Alle dossiers". Dit is GEEN zoekopdracht: staat
+        // precies deze term in de zoekbalk, dan toont Pagefind alle documenten
+        // van het onderwerp (zie voorrangBovenaan). Geldt voor elk onderwerp.
+        const ALLE_TERM = "Alle dossiers";
+
+        // Staat de alles-term in deze tekst? Quotes en hoofdletters tellen niet
+        // mee (processTerm zet de term tussen "…" voordat Pagefind zoekt).
+        function isAlleTerm(tekst) {
+            return String(tekst || "").replace(/"/g, "").trim().toLowerCase() === ALLE_TERM.toLowerCase();
+        }
 
         // Resultaten met dit woord in de titel komen bovenaan (hoofdletters
         // maken niet uit). Leeg ("") = uit, dan blijft alles zoals Pagefind het geeft.
@@ -793,13 +802,16 @@
             started.add(subject.id);
         }
 
-        /* ── Voorrang in de resultaten (Inventarislijst bovenaan) ─────
-           Pagefind UI heeft geen instelling om resultaten te herschikken.
-           Daarom zetten we een klein tussenstuk tussen de UI en Pagefind:
-           een import map laat de UI ons tussenstuk laden in plaats van
-           <bundel>/pagefind.js. Dat tussenstuk geeft alles ongewijzigd door,
-           behalve search(): daar gaan de resultaten eerst door
-           voorrangBovenaan().
+        /* ── "Alle dossiers" en voorrang (Inventarislijst bovenaan) ───
+           Pagefind UI heeft geen instelling om alles te tonen of om
+           resultaten te herschikken. Daarom zetten we een klein tussenstuk
+           tussen de UI en Pagefind: een import map laat de UI ons tussenstuk
+           laden in plaats van <bundel>/pagefind.js. Dat tussenstuk geeft alles
+           ongewijzigd door, behalve search(): die gaat via voorrangBovenaan().
+
+           "Alle dossiers": staat ALLE_TERM in de zoekbalk, dan zoeken we met
+           term null. Pagefind geeft dan ALLE documenten van het onderwerp
+           terug (binnen eventuele filters), los van de tekst.
 
            voorrangBovenaan() zet resultaten met VOORRANG_WOORD in de titel
            vooraan; de rest blijft in de volgorde van Pagefind. Er komen geen
@@ -812,11 +824,11 @@
            check — dat laadt per document de volledige tekst (kan honderden
            KB per stuk zijn) en maakt het zoeken traag.
 
-           Gaat er iets mis, of kent de browser geen import maps, dan krijg
-           je gewoon de normale Pagefind-volgorde. Moet vóór loadPagefind()
-           draaien (zie Start onderaan). */
+           Kent de browser geen import maps (zeer oude browsers), dan krijg je
+           de normale Pagefind-volgorde en wordt "Alle dossiers" gewoon als
+           tekst gezocht. Moet vóór loadPagefind() draaien (zie Start onderaan). */
         function installeerVoorrang() {
-            if (!VOORRANG_WOORD || !HTMLScriptElement.supports?.("importmap")) return;
+            if (!HTMLScriptElement.supports?.("importmap")) return;
             const imports = {};
             SUBJECTS.forEach(s => {
                 const pad = resolveBundles(s).find(b => b.primary).bundlePath;
@@ -836,6 +848,8 @@
         }
 
         window.voorrangBovenaan = async (pf, term, opts) => {
+            if (isAlleTerm(term)) term = null;   // "Alle dossiers" → alles tonen
+            if (!VOORRANG_WOORD) return pf.search(term, opts);
             // Beide zoekopdrachten tegelijk, zodat er geen wachttijd bijkomt.
             const hoofd = pf.search(term, opts);
             const titel = pf.search(VOORRANG_WOORD.toLowerCase(), { filters: opts?.filters || {} })
@@ -928,7 +942,7 @@
             if (pagefindReady) {
                 document.getElementById("search-mode-buttons").classList.remove("hidden");
                 afterInput(id, (input) => {
-                    setSearchButtons(isWooTerm(input));
+                    setSearchButtons(isAlleTerm(input.value));
                     input.focus();
                 });
             }
@@ -937,10 +951,10 @@
         /* ── Zoekknoppen ───────────────────────────────────────────
            Pagefind zoekt altijd exact (zie processTerm in ensureInit).
            De twee knoppen werken als schakelaar; er is er altijd één actief:
-             • "Alle Woo-dossiers" → vult ALLE_WOO_TERM in en zoekt daarop.
-             • "Zoeken"            → maakt de zoekbalk leeg.
+             • "Alle dossiers" → vult ALLE_TERM in; dat toont alle documenten.
+             • "Zoeken"        → maakt de zoekbalk leeg.
            Welke knop actief is, volgt uit wat er ECHT in de zoekbalk staat.
-           Typt iemand zelf iets anders dan 'woo', dan springt de knop
+           Typt iemand zelf iets anders dan ALLE_TERM, dan springt de knop
            vanzelf terug naar "Zoeken". */
         function activeInput() {
             if (!currentSubjectId) return null;
@@ -963,20 +977,14 @@
             input.dispatchEvent(new Event("input", { bubbles: true }));
         }
 
-        // Staat de woo-term in de zoekbalk? Dan is "Alle Woo-dossiers" actief.
-        function isWooTerm(input) {
-            const v = ((input && input.value) || "").trim().toLowerCase();
-            return v === ALLE_WOO_TERM.toLowerCase();
-        }
-
         // Zet de aan/uit-stand van beide knoppen (ook voor schermlezers).
-        function setSearchButtons(wooActief) {
+        function setSearchButtons(alleActief) {
             const zoekBtn = document.getElementById("btn-zoeken");
-            const wooBtn = document.getElementById("btn-alle-woo");
-            zoekBtn.classList.toggle("active", !wooActief);
-            wooBtn.classList.toggle("active", wooActief);
-            zoekBtn.setAttribute("aria-pressed", String(!wooActief));
-            wooBtn.setAttribute("aria-pressed", String(wooActief));
+            const alleBtn = document.getElementById("btn-alle");
+            zoekBtn.classList.toggle("active", !alleActief);
+            alleBtn.classList.toggle("active", alleActief);
+            zoekBtn.setAttribute("aria-pressed", String(!alleActief));
+            alleBtn.setAttribute("aria-pressed", String(alleActief));
         }
 
         function setupSearchModeButtons() {
@@ -988,11 +996,11 @@
                 setSearchButtons(false);
             });
 
-            // "Alle Woo-dossiers": woo invullen en zoeken.
-            document.getElementById("btn-alle-woo").addEventListener("click", () => {
+            // "Alle dossiers": ALLE_TERM invullen → alle documenten tonen.
+            document.getElementById("btn-alle").addEventListener("click", () => {
                 const input = activeInput();
                 if (!input) return;
-                zoekMet(input, ALLE_WOO_TERM);
+                zoekMet(input, ALLE_TERM);
                 setSearchButtons(true);
             });
 
@@ -1002,7 +1010,7 @@
                 if (!t.classList || !t.classList.contains("pagefind-ui__search-input")) return;
                 if (!currentSubjectId) return;
                 const container = document.getElementById(`search-${currentSubjectId}`);
-                if (container && container.contains(t)) setSearchButtons(isWooTerm(t));
+                if (container && container.contains(t)) setSearchButtons(isAlleTerm(t.value));
             });
 
             setSearchButtons(false);
