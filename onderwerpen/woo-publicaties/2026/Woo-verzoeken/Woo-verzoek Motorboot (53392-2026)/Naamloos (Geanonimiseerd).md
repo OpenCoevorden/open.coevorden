@@ -11,7 +11,7 @@ source: >-
 s3_etag: b6ff22d722f4721986f4b31b7e85cbe4
 date: 2026-12-15T00:00:00.000Z
 ai_status: no_content
-ai_processed_at: '2026-12-28T07:37:44.201Z'
+ai_processed_at: '2026-12-29T07:50:37.677Z'
 ---
 
 Van:
