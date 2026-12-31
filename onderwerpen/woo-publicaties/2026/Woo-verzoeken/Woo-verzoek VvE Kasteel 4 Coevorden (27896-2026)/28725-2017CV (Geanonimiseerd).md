@@ -11,7 +11,7 @@ source: >-
 s3_etag: 81b1fe5c3d67b5c36fe9fad987b81908
 date: 2026-12-18T00:00:00.000Z
 ai_status: no_content
-ai_processed_at: '2026-12-30T07:31:35.882Z'
+ai_processed_at: '2026-12-31T07:35:48.550Z'
 ---
 
 Interieur eetkamer appartement 1
