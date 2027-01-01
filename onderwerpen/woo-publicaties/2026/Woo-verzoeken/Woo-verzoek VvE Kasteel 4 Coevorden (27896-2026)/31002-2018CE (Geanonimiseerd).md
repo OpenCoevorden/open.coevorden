@@ -11,7 +11,7 @@ source: >-
 s3_etag: f54b2b517a74ba1825f9547813099dcb
 date: 2026-12-18T00:00:00.000Z
 ai_status: no_content
-ai_processed_at: '2026-12-31T07:35:48.565Z'
+ai_processed_at: '2027-01-01T07:47:53.808Z'
 ---
 
 Isometrisch Rechttsachter

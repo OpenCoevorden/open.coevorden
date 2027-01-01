@@ -11,7 +11,7 @@ source: >-
 s3_etag: 4c99a0319e52f12321a745f345b4f78f
 date: 2026-12-18T00:00:00.000Z
 ai_status: no_content
-ai_processed_at: '2026-12-31T07:35:48.582Z'
+ai_processed_at: '2027-01-01T07:47:53.850Z'
 ---
 
 voorgevel
