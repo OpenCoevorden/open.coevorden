@@ -11,7 +11,7 @@ source: >-
 s3_etag: 0c9c9fd9892bbfb99c5f612f9c7b0827
 date: 2026-12-18T00:00:00.000Z
 ai_status: no_content
-ai_processed_at: '2027-01-01T07:47:53.808Z'
+ai_processed_at: '2027-01-02T07:25:00.560Z'
 ---
 
 20 verdieping
